@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>بوابة معهد الدراسات القضائية</title>
+<meta name="description" content="نموذج أولي لبوابة إلكترونية عامة لمعهد الدراسات القضائية والقانونية في مملكة البحرين: البرامج التدريبية، الخطة السنوية، التسجيل والسداد الإلكتروني، ومتابعة الطلبات على مدار الساعة.">
+<meta name="theme-color" content="#8C1D2C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- رموز SVG المشتركة: الشعار المؤقت للمعهد وشعار الجهة الحكومية (placeholders) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="emb" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#8C1D2C"/><circle cx="32" cy="32" r="26.5" fill="none" stroke="#C29A52" stroke-width="2"/><g stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M32 15v30M22 47h20M18 22h28"/><path d="M18 22l-6 12a6 6 0 0 0 12 0z"/><path d="M46 22l-6 12a6 6 0 0 0 12 0z"/></g><circle cx="32" cy="15" r="2.4" fill="#C29A52"/></symbol>
+    <symbol id="gov" viewBox="0 0 64 64"><path d="M32 3l24 9v18c0 16-11 26-24 31C19 56 8 46 8 30V12z" fill="#fff" stroke="#8C1D2C" stroke-width="2.5"/><path d="M8 12l24-9v58C19 56 8 46 8 30z" fill="#8C1D2C"/><path d="M32 3l-5 6 5 6-5 6 5 6-5 6 5 6-5 6 5 6" fill="none" stroke="#fff" stroke-width="2"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main" data-i18n="skip">تخطَّ إلى المحتوى الرئيسي</a>
+
+<header class="site-header" id="top">
+  <span class="proto-tag" data-i18n="protoTag">نموذج أولي · شعارات مؤقتة وبيانات افتراضية</span>
+  <div class="wrap">
+    <div class="logos">
+      <a class="inst" href="#home" aria-label="الصفحة الرئيسية" data-i18n-aria="homeAria">
+        <svg class="inst-emb" width="70" height="70" aria-hidden="true"><use href="#emb"/></svg>
+        <span class="rule" aria-hidden="true"></span>
+        <span class="txt"><b data-i18n="instName">معهد الدراسات القضائية والقانونية</b><span data-i18n="instAlt">INSTITUTE OF JUDICIAL &amp; LEGAL STUDIES</span></span>
+      </a>
+      <div class="logos-left">
+      <div class="tools">
+        <div class="user-area" id="userArea"></div>
+        <button class="icon-btn" id="searchToggle" type="button" aria-controls="searchPanel" aria-expanded="false" aria-label="البحث" data-i18n-aria="search">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <button class="pill" id="langBtn" type="button" lang="en">English</button>
+      </div>
+      <span class="gov-rule" aria-hidden="true"></span>
+      <div class="gov" aria-label="مملكة البحرين">
+        <span class="txt"><span data-i18n="kingdom">مملكة البحرين</span><small data-i18n="kingdomAlt">KINGDOM OF BAHRAIN</small></span>
+        <svg width="58" height="58" aria-hidden="true"><use href="#gov"/></svg>
+      </div>
+      </div>
+    </div>
+    <div class="navrow">
+      <div class="nav-right">
+        <button class="burger" id="burgerBtn" type="button" aria-controls="drawer" aria-expanded="false" aria-label="القائمة الكاملة" data-i18n-aria="menu"><i></i><i></i><i></i></button>
+        <nav class="main-nav" aria-label="التنقل الرئيسي" data-i18n-aria="mainNav">
+          <ul id="mainNav">
+            <li><a href="#home" data-route="home" data-i18n="nav.home">الرئيسية</a></li>
+            <li><button type="button" class="nav-btn" data-mega="about" data-route="about" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.about">عن المعهد</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
+            <li><button type="button" class="nav-btn" data-mega="programs" data-route="programs" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.programs">البرامج والخطة السنوية</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
+            <li><button type="button" class="nav-btn" data-mega="services" data-route="services" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.services">الخدمات الإلكترونية</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
+            <li><button type="button" class="nav-btn" data-mega="library" data-route="library" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.library">المكتبة والإصدارات</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
+            <li><button type="button" class="nav-btn" data-mega="news" data-route="news" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.news">المركز الإعلامي</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
+            <li><a href="#contact" data-route="contact" data-i18n="nav.contact">تواصل معنا</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="mega" id="mega" role="region" aria-label="القائمة الفرعية" data-i18n-aria="submenu"><div class="wrap mega-inner" id="megaInner"></div></div>
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="wrap">
+      <form id="searchForm" role="search" autocomplete="off">
+        <label for="q" class="sr" data-i18n="searchLabel">ابحث في البوابة</label>
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" data-i18n-ph="searchPh" placeholder="ابحث في البرامج والخدمات والإصدارات والأخبار..." aria-describedby="qHint" aria-controls="instantResults">
+        <button type="submit" class="btn btn-primary btn-sm" data-i18n="searchGo">بحث</button>
+      </form>
+      <p id="qHint" class="hint" data-i18n="searchHint">تظهر النتائج فوراً أثناء الكتابة. اضغط Enter لعرض كل النتائج.</p>
+      <div id="instantResults" class="instant" role="listbox" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<!-- القائمة الجانبية (خريطة الموقع المختصرة) -->
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="drawer" id="drawer" aria-label="القائمة الكاملة" data-i18n-aria="menu" aria-hidden="true">
+  <div class="drawer-head">
+    <b data-i18n="menu">القائمة الكاملة</b>
+    <button class="icon-btn" type="button" id="drawerClose" aria-label="إغلاق" data-i18n-aria="close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div id="drawerBody"></div>
+</aside>
+
+<main id="main" tabindex="-1"></main>
+
+<!-- أدوات جانبية عائمة: إمكانية الوصول + التواصل الاجتماعي + العودة للأعلى -->
+<button class="a11y-fab" id="a11yBtn" type="button" aria-controls="a11yPanel" aria-expanded="false" aria-label="أدوات إمكانية الوصول" data-i18n-aria="a11y">
+  <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M5 8l7 1 7-1M12 9v5l-3 7M12 14l3 7"/></svg>
+</button>
+<div class="a11y-panel" id="a11yPanel" role="dialog" aria-labelledby="a11yTitle" hidden>
+  <h2 id="a11yTitle" data-i18n="a11y">أدوات إمكانية الوصول</h2>
+  <div class="a11y-row">
+    <span data-i18n="fontSize">حجم الخط</span>
+    <div class="seg">
+      <button type="button" data-font="-1" aria-label="تصغير الخط" data-i18n-aria="fontDown">A−</button>
+      <button type="button" data-font="0" aria-label="الحجم الافتراضي" data-i18n-aria="fontReset">A</button>
+      <button type="button" data-font="1" aria-label="تكبير الخط" data-i18n-aria="fontUp">A+</button>
+    </div>
+  </div>
+  <label class="switch"><input type="checkbox" id="hcToggle"><span data-i18n="contrast">التباين العالي</span></label>
+  <label class="switch"><input type="checkbox" id="linksToggle"><span data-i18n="underline">تمييز الروابط</span></label>
+  <label class="switch"><input type="checkbox" id="motionToggle"><span data-i18n="stopMotion">إيقاف الحركة والعرض التلقائي</span></label>
+  <p class="hint" data-i18n="wcagNote">صُممت البوابة وفق إرشادات WCAG 2.1 (المستوى AA): تباين ألوان كافٍ، تنقل كامل بلوحة المفاتيح، ونصوص بديلة.</p>
+</div>
+<nav class="social-bar" aria-label="حسابات التواصل الاجتماعي" data-i18n-aria="social">
+  <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+  <a href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+  <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+  <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z"/></svg></a>
+  <a href="https://wa.me/97333000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 20z"/></svg></a>
+</nav>
+<button class="totop" id="toTop" type="button" aria-label="العودة إلى الأعلى" data-i18n-aria="toTop" hidden>
+  <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<footer class="site-footer">
+  <div class="goldrule" aria-hidden="true"></div>
+  <div class="wrap footer-grid">
+    <div>
+      <div class="f-brand">
+        <svg width="50" height="50" aria-hidden="true"><use href="#emb"/></svg>
+        <div><b data-i18n="instName">معهد الدراسات القضائية والقانونية</b><span data-i18n="kingdom">مملكة البحرين</span></div>
+      </div>
+      <ul class="f-contact" id="footerContact"></ul>
+    </div>
+    <div>
+      <h2 data-i18n="f.quick">روابط سريعة</h2>
+      <ul>
+        <li><a href="#programs" data-i18n="f.plan">الخطة التدريبية السنوية</a></li>
+        <li><a href="#register" data-i18n="f.register">التسجيل والترشح</a></li>
+        <li><a href="#payment" data-i18n="f.pay">سداد الرسوم</a></li>
+        <li><a href="#requests" data-i18n="f.requests">متابعة طلباتي</a></li>
+        <li><a href="#services" data-i18n="f.verify">التحقق من الشهادات</a></li>
+        <li><a href="#sitemap" data-i18n="f.sitemap">خريطة الموقع</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 data-i18n="f.hours">ساعات العمل والدعم</h2>
+      <ul id="footerHours"></ul>
+    </div>
+    <div>
+      <h2 data-i18n="f.related">جهات ذات صلة</h2>
+      <ul id="footerRelated"></ul>
+    </div>
+  </div>
+  <div class="legal">
+    <div class="wrap">
+      <span data-i18n="f.copy">© 2026 معهد الدراسات القضائية والقانونية — نموذج أولي غير رسمي لأغراض العرض</span>
+      <span class="legal-links"><a href="#sitemap" data-i18n="f.sitemap">خريطة الموقع</a> · <a href="#about" data-i18n="f.a11yStmt">بيان إمكانية الوصول</a> · <span data-i18n="f.updated">آخر تحديث: 2 ديسمبر 2026</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- نافذة منبثقة عامة (تفاصيل البرامج، الدخول، الإيصالات، الشهادات) -->
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+    <button class="icon-btn modal-close" type="button" id="modalClose" aria-label="إغلاق" data-i18n-aria="close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast-region" id="toasts" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="illus.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
