@@ -12,8 +12,8 @@
     silver: { t: "#F7F7F9", l: "#D8D8DD", r: "#B9B9C0" },
     white:  { t: "#FFFFFF", l: "#EEEEF1", r: "#DADADF" },
     dark:   { t: "#8F8E95", l: "#706F76", r: "#5A5960" },
-    crimson:{ t: "#C8475A", l: "#A8283A", r: "#7E1A29" },
-    gold:   { t: "#E6C789", l: "#C29A52", r: "#9C7836" },
+    crimson:{ t: "#7C8B99", l: "#60707F", r: "#46535F" },
+    gold:   { t: "#D6C9B3", l: "#C2B39C", r: "#85754E" },
     ink:    { t: "#5B5A61", l: "#45444A", r: "#36353A" }
   };
 
@@ -113,7 +113,7 @@
     sc.box(x - 2, y - 2, z + 6, 4, 4, height, PAL.dark);
     var a = [x - 26, y + 26, z + height], b = [x + 26, y - 26, z + height];
     sc.line(a, b, "#5A5960", 3);
-    sc.circle(x, y, z + height + 3, 4, "#C29A52");
+    sc.circle(x, y, z + height + 3, 4, "#C2B39C");
     [a, b].forEach(function (e) {
       var top = sc.p(e[0], e[1], e[2]), bot = sc.p(e[0], e[1], e[2] - 30);
       var s = sc.s;
@@ -146,9 +146,9 @@
     sc.poly([[36, 30, 105], [87, 30, 128], [87, 102, 128], [36, 102, 105]], "#DCDBDF");
     sc.poly([[87, 30, 128], [138, 30, 105], [138, 102, 105], [87, 102, 128]], "#BEBDC3");
     sc.poly([[36, 102, 105], [138, 102, 105], [87, 102, 128]], W.l);
-    sc.circle(87, 102, 113, 5.5, "#B42E41");
+    sc.circle(87, 102, 113, 5.5, "#60707F");
     // الميزان
-    scales(sc, -10, 168, 0, 92, "#B42E41");
+    scales(sc, -10, 168, 0, 92, "#60707F");
   }
 
   /* 2) القانونيون والمجتمع: باحث على مكتب مع حاسوب وكتب */
@@ -164,14 +164,14 @@
     sc.box(36, 48, 70, 5, 6, 18, PAL.grey);
     sc.box(30, 12, 86, 6, 78, 52, PAL.dark);
     sc.poly([[36.2, 16, 90], [36.2, 86, 90], [36.2, 86, 134], [36.2, 16, 134]], "#FDFDFE");
-    sc.poly([[36.4, 22, 122], [36.4, 50, 122], [36.4, 50, 128], [36.4, 22, 128]], "#B42E41");
+    sc.poly([[36.4, 22, 122], [36.4, 50, 122], [36.4, 50, 128], [36.4, 22, 128]], "#60707F");
     for (var k = 0; k < 4; k++) sc.poly([[36.4, 22, 96 + k * 6], [36.4, 80 - k * 6, 96 + k * 6], [36.4, 80 - k * 6, 99 + k * 6], [36.4, 22, 99 + k * 6]], "#D9D8DD");
-    sc.poly([[36.4, 58, 108], [36.4, 80, 108], [36.4, 80, 128], [36.4, 58, 128]], "#E9E1D0");
+    sc.poly([[36.4, 58, 108], [36.4, 80, 108], [36.4, 80, 128], [36.4, 58, 128]], "#EFE9DF");
     // لوحة المفاتيح والفأرة
     sc.box(70, 22, 67, 28, 58, 2, PAL.grey);
     sc.box(80, 92 - 16, 67, 9, 6, 3, PAL.dark);
     // ميزان صغير
-    scales(new Scene(svg, 205, 150, 0.62), 25, 15, 108, 62, "#B42E41");
+    scales(new Scene(svg, 205, 150, 0.62), 25, 15, 108, 62, "#60707F");
     // كومة الكتب
     sc.box(8, 104 - 30, 67, 34, 18, 7, PAL.crimson);
     sc.box(10, 104 - 30, 74, 30, 17, 6, PAL.gold);
@@ -187,7 +187,7 @@
     // أرجل المكتب الأمامية
     sc.box(168, 88, 0, 5, 5, 62, PAL.grey);
     // فقاعة
-    bubble(svg, 300, 70, 46, 34, "#B42E41", "lines");
+    bubble(svg, 300, 70, 46, 34, "#60707F", "lines");
   }
 
   /* 3) الضبطية القضائية: طاولة تحقيق ومطرقة وشخصان */
@@ -217,8 +217,8 @@
     sc.box(-34, 104, 0, 5, 5, 30, PAL.grey);
     sc.person(-30, 98, 36, PAL.crimson, { dir: 1, hair: "#3A3236" });
     // فقاعات
-    bubble(svg, 50, 70, 52, 26, "#B42E41", "dots");
-    bubble(svg, 340, 50, 46, 52, "#C29A52", "lines");
+    bubble(svg, 50, 70, 52, 26, "#60707F", "dots");
+    bubble(svg, 340, 50, 46, 52, "#C2B39C", "lines");
   }
 
   /* صورة البانر: مبنى محكمة فضي داخل حلقة نجوم ذهبية */
@@ -226,13 +226,13 @@
     var c = 260;
     var g = document.createElementNS(NS, "g");
     svg.appendChild(g);
-    var ring = function (r, sw, op) { var e = document.createElementNS(NS, "circle"); e.setAttribute("cx", c); e.setAttribute("cy", c); e.setAttribute("r", r); e.setAttribute("fill", "none"); e.setAttribute("stroke", "#E6C789"); e.setAttribute("stroke-width", sw); e.setAttribute("opacity", op); g.appendChild(e); };
+    var ring = function (r, sw, op) { var e = document.createElementNS(NS, "circle"); e.setAttribute("cx", c); e.setAttribute("cy", c); e.setAttribute("r", r); e.setAttribute("fill", "none"); e.setAttribute("stroke", "#C2B39C"); e.setAttribute("stroke-width", sw); e.setAttribute("opacity", op); g.appendChild(e); };
     ring(238, 3, 0.55); ring(176, 2, 0.35);
     var glow = document.createElementNS(NS, "circle"); glow.setAttribute("cx", c); glow.setAttribute("cy", c); glow.setAttribute("r", 175); glow.setAttribute("fill", "rgba(255,255,255,.06)"); g.appendChild(glow);
     for (var i = 0; i < 30; i++) {
       var a = (i / 30) * Math.PI * 2, x = c + Math.cos(a) * 207, y = c + Math.sin(a) * 207;
       var st = document.createElementNS(NS, "path");
-      st.setAttribute("d", star(x, y, 6.5, 2.8)); st.setAttribute("fill", "#E6C789"); st.setAttribute("opacity", 0.75);
+      st.setAttribute("d", star(x, y, 6.5, 2.8)); st.setAttribute("fill", "#C2B39C"); st.setAttribute("opacity", 0.75);
       g.appendChild(st);
     }
     judiciary(svg, PAL.silver, 1.25, 272, 190);
@@ -245,7 +245,7 @@
 
   /* صور الأخبار التوضيحية */
   function newsArt(svg, kind) {
-    var bgs = { ceremony: ["#8C1D2C", "#5E0F1B"], lecture: ["#3B3F44", "#24262A"], digital: ["#7A6A3A", "#4F4424"] };
+    var bgs = { ceremony: ["#192431", "#0F1720"], lecture: ["#60707F", "#3E4A55"], digital: ["#85754E", "#5C5136"] };
     var b = bgs[kind] || bgs.ceremony, id = "g" + Math.random().toString(36).slice(2);
     var defs = document.createElementNS(NS, "defs");
     defs.innerHTML = '<linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + b[0] + '"/><stop offset="1" stop-color="' + b[1] + '"/></linearGradient>';
@@ -258,14 +258,14 @@
       [20, 60, 100].forEach(function (x, i) { sc.person(x, 20, 22, i === 1 ? PAL.gold : PAL.ink, { standing: true }); sc.box(x - 4, 16, 22 + 102, 24, 30, 4, PAL.ink); });
     } else if (kind === "lecture") {
       sc.box(0, -60, 0, 6, 150, 110, { t: "#fff", l: "#EDEDEF", r: "#F7F7F9" });
-      sc.poly([[6.2, -40, 30], [6.2, 70, 30], [6.2, 70, 95], [6.2, -40, 95]], "#B42E41");
+      sc.poly([[6.2, -40, 30], [6.2, 70, 30], [6.2, 70, 95], [6.2, -40, 95]], "#60707F");
       sc.box(70, 40, 0, 30, 34, 60, light);
       sc.person(78, 46, 60, PAL.ink, { standing: true });
     } else {
       sc.box(20, 0, 0, 12, 80, 150, PAL.ink);
       sc.poly([[32.2, 6, 10], [32.2, 74, 10], [32.2, 74, 140], [32.2, 6, 140]], "#FFFFFF");
-      sc.poly([[32.4, 14, 100], [32.4, 66, 100], [32.4, 66, 128], [32.4, 14, 128]], "#B42E41");
-      sc.poly([[32.4, 14, 40], [32.4, 66, 40], [32.4, 66, 56], [32.4, 14, 56]], "#C29A52");
+      sc.poly([[32.4, 14, 100], [32.4, 66, 100], [32.4, 66, 128], [32.4, 14, 128]], "#60707F");
+      sc.poly([[32.4, 14, 40], [32.4, 66, 40], [32.4, 66, 56], [32.4, 14, 56]], "#C2B39C");
       sc.box(70, 40, 0, 60, 40, 4, PAL.gold);
     }
   }

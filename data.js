@@ -1,473 +1,418 @@
 /* =====================================================================
-   data.js — البيانات التجريبية لبوابة معهد الدراسات القضائية والقانونية
-   نموذج أولي (Prototype) — جميع البيانات افتراضية لأغراض العرض فقط.
+   data.js — بيانات موقع معهد الدراسات القضائية والقانونية (نموذج أولي)
+   -------------------------------------------------------------------
+   كل ما يحمل العلامة  pending: true  أو النص «يُزوَّد من المعهد» بيانات
+   مؤقتة تنتظر البيانات الفعلية من المعهد (انظر README.md — «بيانات مطلوبة»).
+   بيانات التواصل الخاصة بقسم التدريب معتمدة من المعهد.
    في التطبيق النهائي على Oracle APEX 24.2 تُستبدل هذه المصفوفات بجداول
-   قاعدة البيانات (انظر README.md — قسم نموذج البيانات).
+   قاعدة البيانات (انظر README.md — نموذج البيانات).
    ===================================================================== */
 
 window.PORTAL_DATA = {
 
   /* ---------- معلومات المعهد ---------- */
   institute: {
-    name: { ar: "معهد الدراسات القضائية والقانونية", en: "Institute of Judicial & Legal Studies" },
+    name: { ar: "معهد الدراسات القضائية والقانونية", en: "Judicial & Legal Studies Institute" },
     country: { ar: "مملكة البحرين", en: "Kingdom of Bahrain" },
     vision: {
-      ar: "الريادة إقليمياً في التأهيل القضائي والقانوني، وبناء منظومة عدالة كفؤة ومعرفة قانونية متاحة للجميع.",
-      en: "Regional leadership in judicial and legal training, building an efficient justice system and legal knowledge accessible to all."
+      ar: "الريادة في التدريب القضائي والقانوني، وبناء كفاءات عدلية متميزة ومعرفة قانونية متاحة للجميع.",
+      en: "Leadership in judicial and legal training, building outstanding justice professionals and legal knowledge accessible to all."
     },
     mission: {
-      ar: "إعداد وتأهيل أعضاء السلطة القضائية والعاملين في الحقل القانوني وفق أفضل الممارسات، وإجراء البحوث القانونية، ونشر الثقافة القانونية في المجتمع البحريني عبر برامج نوعية وخدمات رقمية متاحة على مدار الساعة.",
-      en: "To prepare and qualify members of the judiciary and legal professionals according to best practice, conduct legal research, and spread legal awareness in Bahraini society through quality programmes and round-the-clock digital services."
+      ar: "تأهيل وتدريب أعضاء السلطة القضائية والمحامين وأصحاب المهن القانونية وفق أفضل الممارسات، ودعم البحث القانوني، ونشر الثقافة القانونية في المجتمع البحريني.",
+      en: "To qualify and train members of the judiciary, lawyers and legal professionals to best practice, support legal research and spread legal awareness in Bahraini society."
     },
+    textPending: true,
     values: [
       { icon: "scale", t: { ar: "النزاهة والحياد", en: "Integrity & impartiality" }, d: { ar: "الالتزام بأعلى معايير الأمانة والاستقلال في كل ما نقدمه.", en: "Upholding the highest standards of honesty and independence." } },
-      { icon: "award", t: { ar: "التميز المهني", en: "Professional excellence" }, d: { ar: "برامج مبنية على الكفاءات ومعايير الجودة والاعتماد.", en: "Competency-based programmes built on quality and accreditation standards." } },
-      { icon: "lightbulb", t: { ar: "الابتكار", en: "Innovation" }, d: { ar: "توظيف التقنية الحديثة في التدريب والخدمات والتقاضي.", en: "Using modern technology in training, services and litigation." } },
+      { icon: "award", t: { ar: "التميز المهني", en: "Professional excellence" }, d: { ar: "برامج مبنية على الكفاءات ومعايير الجودة.", en: "Competency-based programmes built on quality standards." } },
+      { icon: "lightbulb", t: { ar: "الابتكار", en: "Innovation" }, d: { ar: "تطوير أساليب التدريب ومحتواه باستمرار.", en: "Continuously improving training methods and content." } },
       { icon: "users", t: { ar: "الشراكة", en: "Partnership" }, d: { ar: "التكامل مع الجهات القضائية والأكاديمية محلياً ودولياً.", en: "Working with judicial and academic bodies locally and internationally." } },
-      { icon: "eye", t: { ar: "الشفافية", en: "Transparency" }, d: { ar: "وضوح الإجراءات والرسوم والمعايير لجميع المستفيدين.", en: "Clear procedures, fees and criteria for every beneficiary." } },
+      { icon: "eye", t: { ar: "الشفافية", en: "Transparency" }, d: { ar: "وضوح الشروط والرسوم والمعايير لجميع المستفيدين.", en: "Clear conditions, fees and criteria for every beneficiary." } },
       { icon: "heart", t: { ar: "خدمة المجتمع", en: "Community service" }, d: { ar: "إتاحة المعرفة القانونية للجمهور بلغة واضحة.", en: "Making legal knowledge available to the public in plain language." } }
     ],
-    competencies: [
-      { ar: "إعداد وتأهيل المرشحين لشغل الوظائف القضائية ووظائف النيابة العامة.", en: "Preparing and qualifying candidates for judicial and public prosecution posts." },
-      { ar: "التدريب المستمر للقضاة وأعضاء النيابة العامة ورفع كفاءتهم المهنية.", en: "Continuous training of judges and prosecutors to raise their professional competence." },
-      { ar: "تأهيل المحامين المتدربين وتنظيم اختبارات القيد بالتنسيق مع الجهات المختصة.", en: "Qualifying trainee lawyers and organising admission exams with the competent authorities." },
-      { ar: "تدريب مأموري الضبط القضائي والعاملين في الجهات الحكومية على الجوانب القانونية.", en: "Training judicial law-enforcement officers and government staff on legal matters." },
-      { ar: "إجراء الدراسات والبحوث القانونية والقضائية ونشرها.", en: "Conducting and publishing legal and judicial studies and research." },
-      { ar: "نشر الثقافة القانونية في المجتمع عبر المحاضرات والإصدارات التوعوية.", en: "Spreading legal culture in society through lectures and awareness publications." },
-      { ar: "عقد الشراكات مع المعاهد القضائية والجامعات ومراكز البحث الإقليمية والدولية.", en: "Partnering with judicial institutes, universities and research centres regionally and internationally." }
+
+    /* مجلس الأمناء — الأسماء والمناصب تُزوَّد من المعهد */
+    board: {
+      pending: true,
+      intro: {
+        ar: "يتولى مجلس الأمناء رسم السياسة العامة للمعهد واعتماد خططه وبرامجه السنوية ومتابعة تنفيذها.",
+        en: "The Board of Trustees sets the Institute's general policy, approves its annual plans and programmes and oversees their delivery."
+      },
+      members: [
+        { role: { ar: "رئيس مجلس الأمناء", en: "Chair of the Board" }, lead: true },
+        { role: { ar: "نائب رئيس مجلس الأمناء", en: "Vice-Chair" }, lead: true },
+        { role: { ar: "عضو مجلس الأمناء", en: "Board member" } },
+        { role: { ar: "عضو مجلس الأمناء", en: "Board member" } },
+        { role: { ar: "عضو مجلس الأمناء", en: "Board member" } },
+        { role: { ar: "عضو مجلس الأمناء", en: "Board member" } },
+        { role: { ar: "عضو مجلس الأمناء", en: "Board member" } },
+        { role: { ar: "أمين سر المجلس", en: "Board secretary" } }
+      ]
+    },
+
+    /* التشريعات — العناوين والأرقام والنصوص تُستكمل من المعهد */
+    legislation: [
+      { kind: { ar: "مرسوم", en: "Decree" }, t: { ar: "المرسوم الخاص بإنشاء معهد الدراسات القضائية والقانونية وتنظيمه", en: "Decree establishing and organising the Judicial & Legal Studies Institute" } },
+      { kind: { ar: "مرسوم بقانون", en: "Decree-Law" }, t: { ar: "قانون السلطة القضائية", en: "Judicial Authority Law" } },
+      { kind: { ar: "قانون", en: "Law" }, t: { ar: "قانون المحاماة", en: "Advocacy Law" } },
+      { kind: { ar: "قوانين وقرارات", en: "Laws & resolutions" }, t: { ar: "التشريعات المنظمة للمهن القانونية: المنفذ الخاص، وكاتب العدل الخاص، والخبراء", en: "Legislation regulating legal professions: private enforcement officers, private notaries and experts" } },
+      { kind: { ar: "قرار", en: "Resolution" }, t: { ar: "القرار المنظم للبرامج التدريبية ورسومها", en: "Resolution regulating training programmes and their fees" } },
+      { kind: { ar: "لائحة", en: "Regulation" }, t: { ar: "لائحة شؤون المتدربين", en: "Trainee affairs regulation" } }
     ],
+    lawPortal: "https://www.lloc.gov.bh",
+
     org: {
-      top: { ar: "مجلس الإدارة", en: "Board of Directors" },
-      head: { ar: "المدير العام", en: "Director General" },
+      pending: true,
+      top: { ar: "مجلس الأمناء", en: "Board of Trustees" },
+      head: { ar: "المدير التنفيذي", en: "Executive Director" },
       offices: [
-        { ar: "مكتب الجودة والاعتماد الأكاديمي", en: "Quality & Accreditation Office" },
+        { ar: "مكتب الجودة", en: "Quality Office" },
         { ar: "مكتب الاتصال المؤسسي", en: "Corporate Communication Office" }
       ],
       departments: [
-        { ar: "إدارة التأهيل والتدريب القضائي", en: "Judicial Training Directorate" },
-        { ar: "إدارة البرامج القانونية والتوعية", en: "Legal Programmes & Awareness Directorate" },
-        { ar: "إدارة البحوث والنشر والمكتبة", en: "Research, Publishing & Library Directorate" },
-        { ar: "إدارة الخدمات الإلكترونية وتقنية المعلومات", en: "e-Services & IT Directorate" },
-        { ar: "إدارة الشؤون الإدارية والمالية", en: "Administration & Finance Directorate" }
+        { ar: "إدارة التدريب القضائي", en: "Judicial Training" },
+        { ar: "إدارة التدريب القانوني", en: "Legal Training" },
+        { ar: "إدارة البحوث والنشر والمكتبة", en: "Research, Publishing & Library" },
+        { ar: "قسم التدريب", en: "Training Section" },
+        { ar: "إدارة الشؤون الإدارية والمالية", en: "Administration & Finance" }
       ]
     },
-    roles: [
-      { icon: "gavel", t: { ar: "التأهيل القضائي", en: "Judicial qualification" }, d: { ar: "برامج تأسيسية للمرشحين للقضاء والنيابة العامة تجمع بين المعرفة النظرية والتطبيق العملي في المحاكم.", en: "Foundation programmes for judicial and prosecution candidates combining theory with court practice." } },
-      { icon: "grad", t: { ar: "التدريب المستمر", en: "Continuous training" }, d: { ar: "ورش وبرامج تخصصية لتطوير مهارات القضاة وأعضاء النيابة والمحامين ومأموري الضبط.", en: "Specialist workshops for judges, prosecutors, lawyers and law-enforcement officers." } },
-      { icon: "book", t: { ar: "البحث والنشر", en: "Research & publishing" }, d: { ar: "مجلة علمية محكّمة وأدلة إجرائية وأبحاث تخدم تطوير التشريع والممارسة القضائية.", en: "A peer-reviewed journal, procedural guides and research supporting legislation and judicial practice." } },
-      { icon: "megaphone", t: { ar: "الثقافة القانونية للمجتمع", en: "Legal awareness" }, d: { ar: "محاضرات مفتوحة ومحتوى مبسّط يعرّف أفراد المجتمع بحقوقهم وواجباتهم.", en: "Open lectures and plain-language content that inform people of their rights and duties." } }
-    ],
+
+    /* الإحصائيات — أرقام مؤقتة إلى حين تزويدنا بالأرقام الفعلية */
+    statsPending: true,
     stats: [
-      { n: 126, suffix: "", t: { ar: "برنامجاً في الخطة السنوية", en: "programmes in the annual plan" } },
-      { n: 4850, suffix: "+", t: { ar: "متدرباً ومستفيداً سنوياً", en: "trainees & beneficiaries a year" } },
-      { n: 38, suffix: "", t: { ar: "إصداراً وبحثاً منشوراً", en: "publications & studies" } },
-      { n: 24, suffix: "/7", t: { ar: "خدمات إلكترونية متاحة", en: "online services availability" } }
+      { n: 120, pre: "", t: { ar: "برنامجاً تدريبياً في خطة 2027", en: "training programmes in the 2027 plan" }, icon: "calendar" },
+      { n: 3500, pre: "+", t: { ar: "متدرب ومستفيد سنوياً", en: "trainees & beneficiaries a year" }, icon: "users" },
+      { n: 18000, pre: "", t: { ar: "ساعة تدريبية", en: "training hours" }, icon: "clock" },
+      { n: 40, pre: "+", t: { ar: "إصداراً وبحثاً منشوراً", en: "publications & studies" }, icon: "book" }
     ],
+
+    /* بيانات التواصل — قسم التدريب (معتمدة من المعهد) */
     contact: {
-      address: { ar: "مبنى المعهد، طريق 2803، ضاحية السيف، المنامة، مملكة البحرين (عنوان افتراضي)", en: "Institute Building, Road 2803, Seef District, Manama, Kingdom of Bahrain (sample address)" },
-      phone: "+973 1700 0000",
-      whatsapp: "+973 3300 0000",
-      email: "info@jsli-prototype.example",
-      pobox: { ar: "ص.ب 0000، المنامة", en: "P.O. Box 0000, Manama" },
-      hours: { ar: "الأحد – الخميس: 7:30 ص – 2:30 م", en: "Sunday – Thursday: 7:30 AM – 2:30 PM" },
-      support: { ar: "الخدمات الإلكترونية والمساعد الرقمي: على مدار الساعة 24/7", en: "Online services & digital assistant: 24/7" }
+      trainingEmail: "training.jlsi@moj.gov.bh",
+      trainingPhone: "17111546",
+      address: { ar: "المنامة، مملكة البحرين (العنوان التفصيلي يُزوَّد من المعهد)", en: "Manama, Kingdom of Bahrain (full address to be provided by the Institute)" },
+      hours: { ar: "الأحد – الخميس (ساعات العمل تُزوَّد من المعهد)", en: "Sunday – Thursday (working hours to be provided)" }
+    },
+    social: {
+      instagram: "https://www.instagram.com/",
+      linkedin: "https://www.linkedin.com/",
+      pending: true
     },
     related: [
       { name: { ar: "المجلس الأعلى للقضاء", en: "Supreme Judicial Council" }, url: "https://www.sjc.bh" },
       { name: { ar: "وزارة العدل والشؤون الإسلامية والأوقاف", en: "Ministry of Justice, Islamic Affairs & Waqf" }, url: "https://www.moj.gov.bh" },
       { name: { ar: "النيابة العامة", en: "Public Prosecution" }, url: "https://www.ppo.gov.bh" },
+      { name: { ar: "هيئة التشريع والرأي القانوني", en: "Legislation & Legal Opinion Commission" }, url: "https://www.lloc.gov.bh" },
       { name: { ar: "البوابة الوطنية لمملكة البحرين", en: "Bahrain National Portal" }, url: "https://www.bahrain.bh" }
     ]
   },
 
-  /* ---------- القوائم المرجعية ---------- */
-  audiences: {
-    judges:     { ar: "القضاة", en: "Judges" },
-    prosecution:{ ar: "أعضاء النيابة العامة", en: "Public prosecutors" },
-    candidates: { ar: "المرشحون للقضاء والنيابة", en: "Judicial candidates" },
-    lawyers:    { ar: "المحامون", en: "Lawyers" },
-    trainees:   { ar: "المحامون المتدربون", en: "Trainee lawyers" },
-    officers:   { ar: "مأمورو الضبط القضائي", en: "Law-enforcement officers" },
-    government: { ar: "موظفو الجهات الحكومية والمحاكم", en: "Government & court staff" },
-    public:     { ar: "الجمهور والباحثون والطلاب", en: "Public, researchers & students" }
-  },
-  types: {
-    diploma:  { ar: "دبلوم", en: "Diploma" },
-    program:  { ar: "برنامج تدريبي", en: "Training programme" },
-    workshop: { ar: "ورشة عمل", en: "Workshop" },
-    exam:     { ar: "اختبار", en: "Exam" },
-    awareness:{ ar: "محاضرة / ندوة توعوية", en: "Awareness lecture / seminar" }
-  },
+  /* ---------- دليل الخطة السنوية 2027 ----------
+     ضع ملف الدليل في المجلد نفسه باسم annual-plan-2027.pdf
+     ثم غيّر available إلى true ليصبح زر التحميل فعّالاً. */
+  planGuide: { available: false, file: "annual-plan-2027.pdf", year: 2027 },
+
+  /* ---------- فئات البرامج التدريبية (حسب تصنيف المعهد) ---------- */
+  categories: [
+    { id: "judiciary", icon: "gavel", viewOnly: true,
+      t: { ar: "البرامج التدريبية المستمرة لأعضاء السلطة القضائية", en: "Continuous Training for Members of the Judiciary" },
+      short: { ar: "أعضاء السلطة القضائية", en: "Members of the judiciary" },
+      subs: [ { id: "judges", t: { ar: "القضاة", en: "Judges" } }, { id: "prosecution", t: { ar: "النيابة العامة", en: "Public Prosecution" } } ] },
+    { id: "lawyersCont", icon: "briefcase",
+      t: { ar: "برامج التدريب المستمر للمحامين", en: "Continuing Training for Lawyers" },
+      short: { ar: "التدريب المستمر للمحامين", en: "Lawyers – continuing" }, subs: [] },
+    { id: "lawyersBasic", icon: "grad",
+      t: { ar: "برامج التدريب الأساسية للمحامين", en: "Foundation Training for Lawyers" },
+      short: { ar: "التدريب الأساسي للمحامين", en: "Lawyers – foundation" },
+      subs: [ { id: "newLawyers", t: { ar: "المحامون الجدد", en: "New lawyers" } }, { id: "plpc", t: { ar: "البرنامج التدريبي الأساسي للمحامين (PLPC)", en: "Professional Legal Practice Course (PLPC)" } } ] },
+    { id: "professions", icon: "scale",
+      t: { ar: "المهن القانونية", en: "Legal Professions" },
+      short: { ar: "المهن القانونية", en: "Legal professions" },
+      subs: [ { id: "enforcer", t: { ar: "المنفذ الخاص", en: "Private enforcement officer" } }, { id: "notary", t: { ar: "كاتب العدل الخاص", en: "Private notary" } }, { id: "experts", t: { ar: "الخبراء الفنيون", en: "Technical experts" } } ] },
+    { id: "researchers", icon: "search",
+      t: { ar: "الباحثون القانونيون", en: "Legal Researchers" },
+      short: { ar: "الباحثون القانونيون", en: "Legal researchers" }, subs: [] },
+    { id: "officers", icon: "shield",
+      t: { ar: "الضبطية القضائية", en: "Judicial Law Enforcement" },
+      short: { ar: "الضبطية القضائية", en: "Law enforcement" }, subs: [] },
+    { id: "awareness", icon: "megaphone",
+      t: { ar: "البرامج التوعوية", en: "Awareness Programmes" },
+      short: { ar: "البرامج التوعوية", en: "Awareness" },
+      subs: [ { id: "electures", t: { ar: "المحاضرات الإلكترونية", en: "Online lectures" } }, { id: "seminars", t: { ar: "الندوات التوعوية", en: "Awareness seminars" } } ] }
+  ],
+
   modes: {
     onsite: { ar: "حضوري", en: "On-site" },
     online: { ar: "عن بُعد", en: "Online" },
     blended:{ ar: "مدمج", en: "Blended" }
   },
 
-  /* ---------- البرامج التدريبية والخطة السنوية 2027 ---------- */
+  /* ---------- البرامج التدريبية 2027 ----------
+     جميعها برامج توضيحية (pending) إلى حين اعتماد دليل الخطة السنوية 2027.
+     viewOnly يُستمد من الفئة: برامج القضاة والنيابة العامة للاطلاع فقط. */
+  programsPending: true,
   programs: [
-    {
-      id: "P-2701", code: "JD-101", type: "diploma", audience: ["candidates"], mode: "onsite",
-      title: { ar: "الدبلوم العالي في العلوم القضائية", en: "Higher Diploma in Judicial Sciences" },
-      summary: { ar: "برنامج تأهيلي متكامل لإعداد المرشحين لشغل الوظائف القضائية ووظائف النيابة العامة.", en: "A comprehensive programme preparing candidates for judicial and prosecution posts." },
-      objectives: [
-        { ar: "إكساب المرشحين المعارف القانونية والقضائية المتخصصة.", en: "Give candidates specialist legal and judicial knowledge." },
-        { ar: "تنمية مهارات إدارة الجلسات وتسبيب الأحكام.", en: "Develop hearing management and reasoning of judgments." },
-        { ar: "ترسيخ قيم الاستقلال والحياد وأخلاقيات العمل القضائي.", en: "Instil independence, impartiality and judicial ethics." }
-      ],
-      axes: [
-        { ar: "فقه المرافعات المدنية والتجارية", en: "Civil & commercial procedure" },
-        { ar: "الإجراءات الجنائية وحقوق الدفاع", en: "Criminal procedure & defence rights" },
-        { ar: "صياغة الأحكام والقرارات القضائية", en: "Drafting judgments & decisions" },
-        { ar: "التطبيق العملي في المحاكم", en: "Court practicum" }
-      ],
-      duration: { ar: "9 أشهر (720 ساعة تدريبية)", en: "9 months (720 training hours)" },
-      hours: 720,
-      start: "2027-01-17", end: "2027-09-30",
-      conditions: [
-        { ar: "أن يكون المتقدم بحريني الجنسية.", en: "Applicant must be a Bahraini national." },
-        { ar: "الحصول على درجة البكالوريوس في الحقوق بتقدير جيد جداً على الأقل.", en: "LLB with a minimum grade of Very Good." },
-        { ar: "اجتياز الاختبار التحريري والمقابلة الشخصية.", en: "Pass the written exam and personal interview." },
-        { ar: "الترشيح من المجلس الأعلى للقضاء أو النيابة العامة.", en: "Nomination by the Supreme Judicial Council or Public Prosecution." }
-      ],
-      fee: 0, seats: 30, seatsLeft: 6, location: { ar: "مقر المعهد – المنامة", en: "Institute HQ – Manama" }
-    },
-    {
-      id: "P-2702", code: "LW-210", type: "diploma", audience: ["lawyers", "trainees"], mode: "blended",
-      title: { ar: "دبلوم الدراسات القانونية التطبيقية للمحامين", en: "Applied Legal Studies Diploma for Lawyers" },
-      summary: { ar: "دبلوم مهني يطوّر مهارات الترافع والصياغة وإدارة القضايا لدى المحامين.", en: "A professional diploma developing advocacy, drafting and case-management skills." },
-      objectives: [
-        { ar: "رفع كفاءة الترافع الشفهي والمكتوب.", en: "Improve oral and written advocacy." },
-        { ar: "إتقان صياغة اللوائح والمذكرات والعقود.", en: "Master drafting of pleadings, memoranda and contracts." },
-        { ar: "التعرف على منظومة التقاضي الإلكتروني في المحاكم البحرينية.", en: "Understand e-litigation in Bahraini courts." }
-      ],
-      axes: [
-        { ar: "فن الترافع أمام المحاكم", en: "Courtroom advocacy" },
-        { ar: "صياغة العقود التجارية", en: "Commercial contract drafting" },
-        { ar: "التقاضي الإلكتروني", en: "Electronic litigation" },
-        { ar: "أخلاقيات مهنة المحاماة", en: "Legal professional ethics" }
-      ],
-      duration: { ar: "6 أشهر (180 ساعة)", en: "6 months (180 hours)" },
-      hours: 180,
-      start: "2027-02-07", end: "2027-07-29",
-      conditions: [
-        { ar: "القيد في جدول المحامين المشتغلين أو المتدربين.", en: "Registered as a practising or trainee lawyer." },
-        { ar: "إرفاق صورة بطاقة القيد والهوية الذكية.", en: "Attach bar registration card and smart ID." }
-      ],
-      fee: 650, seats: 40, seatsLeft: 14, location: { ar: "مقر المعهد + منصة التعلم عن بُعد", en: "Institute HQ + online platform" }
-    },
-    {
-      id: "P-2703", code: "JT-305", type: "workshop", audience: ["judges", "prosecution"], mode: "onsite",
+    /* أعضاء السلطة القضائية — للاطلاع فقط */
+    { id: "P-2701", code: "JD-301", cat: "judiciary", sub: "judges", mode: "onsite",
       title: { ar: "مهارات تسبيب الأحكام القضائية", en: "Reasoning of Judicial Decisions" },
-      summary: { ar: "ورشة متقدمة حول بناء الحكم القضائي وتسبيبه وفق مبادئ محكمة التمييز.", en: "An advanced workshop on structuring and reasoning judgments in line with Court of Cassation principles." },
-      objectives: [
-        { ar: "تحليل نماذج من أحكام محكمة التمييز.", en: "Analyse Court of Cassation rulings." },
-        { ar: "تجنب أوجه القصور الشائعة في التسبيب.", en: "Avoid common reasoning defects." }
-      ],
-      axes: [
-        { ar: "عناصر الحكم القضائي", en: "Elements of a judgment" },
-        { ar: "التسبيب الواقعي والقانوني", en: "Factual & legal reasoning" },
-        { ar: "تطبيقات عملية", en: "Practical exercises" }
-      ],
-      duration: { ar: "3 أيام (15 ساعة)", en: "3 days (15 hours)" },
-      hours: 15,
-      start: "2027-03-14", end: "2027-03-16",
-      conditions: [{ ar: "ترشيح من المجلس الأعلى للقضاء أو النيابة العامة.", en: "Nomination by the SJC or Public Prosecution." }],
-      fee: 0, seats: 25, seatsLeft: 9, location: { ar: "قاعة المحاكاة القضائية", en: "Moot court hall" }
-    },
-    {
-      id: "P-2704", code: "LE-120", type: "program", audience: ["officers", "government"], mode: "onsite",
-      title: { ar: "إجراءات الضبط القضائي والتحقيق الأولي", en: "Judicial Law-Enforcement & Preliminary Investigation" },
-      summary: { ar: "برنامج يعرّف مأموري الضبط القضائي بصلاحياتهم وضمانات المتهم وإجراءات تحرير المحاضر.", en: "Introduces law-enforcement officers to their powers, suspects' safeguards and report writing." },
-      objectives: [
-        { ar: "التعريف بحدود سلطات مأمور الضبط القضائي.", en: "Clarify the limits of officers' powers." },
-        { ar: "إتقان تحرير محاضر جمع الاستدلالات.", en: "Master writing evidence-gathering reports." },
-        { ar: "احترام ضمانات حقوق الإنسان أثناء الإجراءات.", en: "Respect human-rights safeguards during procedures." }
-      ],
-      axes: [
-        { ar: "قانون الإجراءات الجنائية البحريني", en: "Bahrain Criminal Procedure Law" },
-        { ar: "القبض والتفتيش والضبط", en: "Arrest, search and seizure" },
-        { ar: "تحرير المحاضر", en: "Report writing" }
-      ],
-      duration: { ar: "5 أيام (25 ساعة)", en: "5 days (25 hours)" },
-      hours: 25,
-      start: "2027-04-11", end: "2027-04-15",
-      conditions: [{ ar: "ترشيح مؤسسي من جهة العمل الحكومية.", en: "Institutional nomination by the employing government body." }],
-      fee: 120, seats: 35, seatsLeft: 20, location: { ar: "مقر المعهد – المنامة", en: "Institute HQ – Manama" }
-    },
-    {
-      id: "P-2705", code: "AD-140", type: "program", audience: ["lawyers", "government", "public"], mode: "blended",
-      title: { ar: "الوساطة والتسوية الودية للمنازعات", en: "Mediation & Amicable Dispute Settlement" },
-      summary: { ar: "برنامج معتمد يؤهل المشاركين لإدارة جلسات الوساطة وفق التشريعات البحرينية.", en: "An accredited programme preparing participants to run mediation sessions under Bahraini law." },
-      objectives: [
-        { ar: "فهم الإطار القانوني للوساطة في البحرين.", en: "Understand Bahrain's legal framework for mediation." },
-        { ar: "اكتساب مهارات التفاوض وإدارة النزاع.", en: "Gain negotiation and conflict-management skills." }
-      ],
-      axes: [
-        { ar: "مبادئ الوساطة", en: "Mediation principles" },
-        { ar: "مهارات التفاوض", en: "Negotiation skills" },
-        { ar: "محاكاة جلسات الوساطة", en: "Mediation simulations" }
-      ],
-      duration: { ar: "4 أيام (20 ساعة)", en: "4 days (20 hours)" },
-      hours: 20,
-      start: "2027-05-09", end: "2027-05-12",
-      conditions: [{ ar: "مؤهل جامعي في القانون أو خبرة مهنية ذات صلة.", en: "Law degree or relevant professional experience." }],
-      fee: 150, seats: 30, seatsLeft: 11, location: { ar: "مقر المعهد + عن بُعد", en: "Institute HQ + online" }
-    },
-    {
-      id: "P-2706", code: "LG-220", type: "program", audience: ["government"], mode: "onsite",
-      title: { ar: "أساسيات الصياغة التشريعية", en: "Fundamentals of Legislative Drafting" },
-      summary: { ar: "يعرّف موظفي الجهات الحكومية بأصول صياغة القوانين واللوائح والقرارات.", en: "Teaches government staff how to draft laws, regulations and decisions." },
-      objectives: [
-        { ar: "إتقان قواعد الصياغة التشريعية السليمة.", en: "Master sound legislative drafting rules." },
-        { ar: "تجنب التعارض والغموض في النصوص.", en: "Avoid conflict and ambiguity in texts." }
-      ],
-      axes: [
-        { ar: "هيكل التشريع", en: "Structure of legislation" },
-        { ar: "لغة النص القانوني", en: "Language of legal texts" },
-        { ar: "مراجعة مشروعات اللوائح", en: "Reviewing draft regulations" }
-      ],
-      duration: { ar: "5 أيام (25 ساعة)", en: "5 days (25 hours)" },
-      hours: 25,
-      start: "2027-06-06", end: "2027-06-10",
-      conditions: [{ ar: "موظف في جهة حكومية ويعمل في الشؤون القانونية.", en: "Government employee working in legal affairs." }],
-      fee: 180, seats: 30, seatsLeft: 17, location: { ar: "مقر المعهد – المنامة", en: "Institute HQ – Manama" }
-    },
-    {
-      id: "P-2707", code: "CY-310", type: "workshop", audience: ["prosecution", "officers", "judges"], mode: "onsite",
-      title: { ar: "الجرائم الإلكترونية والأدلة الرقمية", en: "Cybercrime & Digital Evidence" },
-      summary: { ar: "ورشة تخصصية في التعامل مع الدليل الرقمي وإثبات الجرائم المعلوماتية.", en: "A specialist workshop on handling digital evidence and proving cybercrime." },
-      objectives: [
-        { ar: "فهم أنواع الجرائم المعلوماتية في التشريع البحريني.", en: "Understand cybercrime types under Bahraini law." },
-        { ar: "التعرف على سلسلة حفظ الدليل الرقمي.", en: "Learn the digital-evidence chain of custody." }
-      ],
-      axes: [
-        { ar: "قانون جرائم تقنية المعلومات", en: "IT Crimes Law" },
-        { ar: "الأدلة الجنائية الرقمية", en: "Digital forensics" },
-        { ar: "دراسات حالة", en: "Case studies" }
-      ],
-      duration: { ar: "3 أيام (15 ساعة)", en: "3 days (15 hours)" },
-      hours: 15,
-      start: "2027-09-19", end: "2027-09-21",
-      conditions: [{ ar: "ترشيح مؤسسي.", en: "Institutional nomination." }],
-      fee: 0, seats: 25, seatsLeft: 12, location: { ar: "مختبر التدريب الرقمي", en: "Digital training lab" }
-    },
-    {
-      id: "P-2708", code: "EX-010", type: "exam", audience: ["trainees"], mode: "onsite",
-      title: { ar: "اختبار القيد في جدول المحامين المشتغلين", en: "Bar Admission Exam (Practising Lawyers Roll)" },
-      summary: { ar: "اختبار تحريري للمحامين المتدربين المستوفين لمدة التدريب المقررة.", en: "A written exam for trainee lawyers who completed the required training period." },
-      objectives: [
-        { ar: "قياس جاهزية المتدرب لممارسة المهنة.", en: "Assess readiness to practise." }
-      ],
-      axes: [
-        { ar: "القانون المدني والتجاري", en: "Civil & commercial law" },
-        { ar: "قانون المرافعات", en: "Procedure law" },
-        { ar: "قانون العقوبات والإجراءات الجنائية", en: "Criminal law & procedure" },
-        { ar: "قانون المحاماة وآدابها", en: "Advocates law & ethics" }
-      ],
-      duration: { ar: "يوم واحد (3 ساعات)", en: "One day (3 hours)" },
-      hours: 3,
-      start: "2027-03-28", end: "2027-03-28",
-      conditions: [
-        { ar: "إتمام مدة التدريب المقررة قانوناً.", en: "Completion of the statutory training period." },
-        { ar: "إرفاق شهادة إتمام التدريب من المكتب المشرف.", en: "Attach training completion letter from the supervising firm." }
-      ],
-      fee: 50, seats: 120, seatsLeft: 48, location: { ar: "قاعة الاختبارات – مقر المعهد", en: "Exam hall – Institute HQ" }
-    },
-    {
-      id: "P-2709", code: "AW-001", type: "awareness", audience: ["public"], mode: "online",
-      title: { ar: "اعرف حقوقك: عقد العمل في القطاع الأهلي", en: "Know Your Rights: Private-Sector Employment Contracts" },
-      summary: { ar: "محاضرة توعوية مفتوحة للجمهور حول حقوق العامل وصاحب العمل.", en: "An open awareness lecture on employee and employer rights." },
-      objectives: [
-        { ar: "تبسيط أحكام قانون العمل للجمهور.", en: "Explain labour-law provisions in plain language." }
-      ],
-      axes: [
-        { ar: "إبرام العقد وإنهاؤه", en: "Concluding and ending a contract" },
-        { ar: "الإجازات ومكافأة نهاية الخدمة", en: "Leave and end-of-service benefits" }
-      ],
-      duration: { ar: "ساعتان", en: "2 hours" },
-      hours: 2,
-      start: "2027-01-26", end: "2027-01-26",
-      conditions: [{ ar: "مفتوحة للجميع دون شروط.", en: "Open to everyone." }],
-      fee: 0, seats: 500, seatsLeft: 312, location: { ar: "بث مباشر عبر منصة المعهد", en: "Live stream on the Institute platform" }
-    },
-    {
-      id: "P-2710", code: "TR-150", type: "program", audience: ["trainees"], mode: "blended",
-      title: { ar: "برنامج تأهيل المحامين المتدربين", en: "Trainee Lawyers Qualification Programme" },
-      summary: { ar: "برنامج إلزامي يغطي المهارات الأساسية لممارسة المحاماة قبل اختبار القيد.", en: "A mandatory programme covering core advocacy skills before the bar exam." },
-      objectives: [
-        { ar: "تأسيس المعرفة الإجرائية للمتدرب.", en: "Build trainees' procedural knowledge." },
-        { ar: "التهيئة لاختبار القيد.", en: "Prepare for the bar exam." }
-      ],
-      axes: [
-        { ar: "إجراءات رفع الدعوى", en: "Filing proceedings" },
-        { ar: "التنفيذ القضائي", en: "Enforcement of judgments" },
-        { ar: "الصياغة القانونية", en: "Legal drafting" }
-      ],
-      duration: { ar: "12 أسبوعاً (96 ساعة)", en: "12 weeks (96 hours)" },
-      hours: 96,
-      start: "2027-10-03", end: "2027-12-23",
-      conditions: [{ ar: "القيد في جدول المحامين المتدربين.", en: "Registered on the trainee lawyers roll." }],
-      fee: 300, seats: 60, seatsLeft: 33, location: { ar: "مقر المعهد + عن بُعد", en: "Institute HQ + online" }
-    },
-    {
-      id: "P-2711", code: "AR-260", type: "workshop", audience: ["lawyers", "judges"], mode: "onsite",
+      summary: { ar: "برنامج متقدم حول بناء الحكم القضائي وتسبيبه وفق المبادئ المستقرة لمحكمة التمييز.", en: "An advanced programme on structuring and reasoning judgments in line with Court of Cassation principles." },
+      objectives: [ { ar: "تحليل نماذج من أحكام محكمة التمييز.", en: "Analyse Court of Cassation rulings." }, { ar: "تجنب أوجه القصور الشائعة في التسبيب.", en: "Avoid common reasoning defects." } ],
+      axes: [ { ar: "عناصر الحكم القضائي", en: "Elements of a judgment" }, { ar: "التسبيب الواقعي والقانوني", en: "Factual & legal reasoning" }, { ar: "تطبيقات عملية", en: "Practical exercises" } ],
+      duration: { ar: "3 أيام (15 ساعة)", en: "3 days (15 hours)" }, start: "2027-03-14", end: "2027-03-16",
+      location: { ar: "مقر المعهد", en: "Institute premises" } },
+    { id: "P-2702", code: "JD-305", cat: "judiciary", sub: "judges", mode: "onsite",
+      title: { ar: "إدارة الدعوى المدنية والجلسات", en: "Civil Case and Hearing Management" },
+      summary: { ar: "أدوات عملية لإدارة الدعوى المدنية من القيد حتى الحكم وتقليل مدد التقاضي.", en: "Practical tools for managing a civil case from filing to judgment and reducing case duration." },
+      objectives: [ { ar: "تطبيق أساليب إدارة الدعوى الحديثة.", en: "Apply modern case-management methods." } ],
+      axes: [ { ar: "التحضير للجلسات", en: "Preparing hearings" }, { ar: "إدارة الوقت والجدولة", en: "Time and scheduling" } ],
+      duration: { ar: "يومان (10 ساعات)", en: "2 days (10 hours)" }, start: "2027-02-21", end: "2027-02-22",
+      location: { ar: "مقر المعهد", en: "Institute premises" } },
+    { id: "P-2703", code: "PP-210", cat: "judiciary", sub: "prosecution", mode: "onsite",
+      title: { ar: "التحقيق في الجرائم الاقتصادية وغسل الأموال", en: "Investigating Economic Crime and Money Laundering" },
+      summary: { ar: "برنامج تخصصي لأعضاء النيابة العامة في تتبع الأموال وإثبات الجرائم الاقتصادية.", en: "A specialist programme for prosecutors on tracing assets and proving economic crime." },
+      objectives: [ { ar: "فهم أنماط غسل الأموال.", en: "Understand money-laundering typologies." }, { ar: "إتقان أساليب التحقيق المالي.", en: "Master financial investigation techniques." } ],
+      axes: [ { ar: "الإطار التشريعي", en: "Legal framework" }, { ar: "التحقيق المالي", en: "Financial investigation" }, { ar: "التعاون الدولي", en: "International cooperation" } ],
+      duration: { ar: "4 أيام (20 ساعة)", en: "4 days (20 hours)" }, start: "2027-04-18", end: "2027-04-21",
+      location: { ar: "مقر المعهد", en: "Institute premises" } },
+    { id: "P-2704", code: "PP-215", cat: "judiciary", sub: "prosecution", mode: "onsite",
+      title: { ar: "الجرائم الإلكترونية والأدلة الرقمية", en: "Cybercrime and Digital Evidence" },
+      summary: { ar: "التعامل مع الدليل الرقمي وإثبات الجرائم المعلوماتية أمام القضاء.", en: "Handling digital evidence and proving cybercrime in court." },
+      objectives: [ { ar: "التعرف على سلسلة حفظ الدليل الرقمي.", en: "Learn the digital-evidence chain of custody." } ],
+      axes: [ { ar: "الجرائم المعلوماتية", en: "Cybercrime offences" }, { ar: "الأدلة الجنائية الرقمية", en: "Digital forensics" } ],
+      duration: { ar: "3 أيام (15 ساعة)", en: "3 days (15 hours)" }, start: "2027-09-19", end: "2027-09-21",
+      location: { ar: "مقر المعهد", en: "Institute premises" } },
+
+    /* التدريب المستمر للمحامين */
+    { id: "P-2705", code: "LC-120", cat: "lawyersCont", mode: "blended", fee: 120, seats: 40, seatsLeft: 14, regOpen: true, deadline: "2027-01-31",
+      title: { ar: "فن الترافع أمام المحاكم", en: "Courtroom Advocacy" },
+      summary: { ar: "يطوّر مهارات الترافع الشفهي والمكتوب وبناء الحجة القانونية أمام المحاكم البحرينية.", en: "Develops oral and written advocacy and legal argument before Bahraini courts." },
+      objectives: [ { ar: "رفع كفاءة الترافع الشفهي والمكتوب.", en: "Improve oral and written advocacy." }, { ar: "بناء حجة قانونية متماسكة.", en: "Build a coherent legal argument." } ],
+      axes: [ { ar: "إعداد المذكرات", en: "Preparing briefs" }, { ar: "المرافعة الشفهية", en: "Oral pleading" }, { ar: "محاكاة الجلسات", en: "Moot hearings" } ],
+      duration: { ar: "4 أيام (16 ساعة)", en: "4 days (16 hours)" }, start: "2027-02-07", end: "2027-02-10",
+      location: { ar: "مقر المعهد + عن بُعد", en: "Institute premises + online" },
+      conditions: [ { ar: "القيد في جدول المحامين المشتغلين.", en: "Registered as a practising lawyer." }, { ar: "إرفاق صورة بطاقة القيد.", en: "Attach a copy of the bar card." } ] },
+    { id: "P-2706", code: "LC-140", cat: "lawyersCont", mode: "onsite", fee: 150, seats: 30, seatsLeft: 11, regOpen: true, deadline: "2027-02-28",
+      title: { ar: "صياغة العقود التجارية", en: "Commercial Contract Drafting" },
+      summary: { ar: "أصول صياغة العقود التجارية وتجنب الثغرات الشائعة مع تطبيقات عملية.", en: "Principles of drafting commercial contracts and avoiding common gaps, with practical exercises." },
+      objectives: [ { ar: "إتقان هيكلة العقد وبنوده الجوهرية.", en: "Master contract structure and key clauses." } ],
+      axes: [ { ar: "بنود المسؤولية والتعويض", en: "Liability and indemnity" }, { ar: "تسوية المنازعات", en: "Dispute resolution" } ],
+      duration: { ar: "3 أيام (12 ساعة)", en: "3 days (12 hours)" }, start: "2027-03-07", end: "2027-03-09",
+      location: { ar: "مقر المعهد", en: "Institute premises" },
+      conditions: [ { ar: "القيد في جدول المحامين.", en: "Registered on the lawyers' roll." } ] },
+    { id: "P-2707", code: "LC-160", cat: "lawyersCont", mode: "onsite", fee: 250, seats: 30, seatsLeft: 30, regOpen: false,
       title: { ar: "التحكيم التجاري الدولي", en: "International Commercial Arbitration" },
-      summary: { ar: "ورشة حول إجراءات التحكيم وتنفيذ أحكام التحكيم الأجنبية في البحرين.", en: "Arbitration procedure and enforcement of foreign awards in Bahrain." },
-      objectives: [
-        { ar: "الإلمام بقواعد التحكيم الدولية.", en: "Know international arbitration rules." },
-        { ar: "فهم إجراءات الاعتراف بالأحكام الأجنبية وتنفيذها.", en: "Understand recognition and enforcement of foreign awards." }
-      ],
-      axes: [
-        { ar: "اتفاق التحكيم", en: "Arbitration agreement" },
-        { ar: "إدارة الإجراءات", en: "Managing proceedings" },
-        { ar: "تنفيذ الأحكام", en: "Enforcing awards" }
-      ],
-      duration: { ar: "4 أيام (20 ساعة)", en: "4 days (20 hours)" },
-      hours: 20,
-      start: "2027-11-07", end: "2027-11-10",
-      conditions: [{ ar: "خبرة مهنية لا تقل عن 3 سنوات.", en: "At least 3 years of professional experience." }],
-      fee: 250, seats: 30, seatsLeft: 22, location: { ar: "مقر المعهد – المنامة", en: "Institute HQ – Manama" }
-    },
-    {
-      id: "P-2712", code: "AW-014", type: "awareness", audience: ["public", "lawyers", "judges"], mode: "blended",
+      summary: { ar: "إجراءات التحكيم وتنفيذ أحكام التحكيم الأجنبية في مملكة البحرين.", en: "Arbitration procedure and enforcement of foreign awards in Bahrain." },
+      objectives: [ { ar: "الإلمام بقواعد التحكيم الدولية.", en: "Know international arbitration rules." } ],
+      axes: [ { ar: "اتفاق التحكيم", en: "Arbitration agreement" }, { ar: "تنفيذ الأحكام", en: "Enforcing awards" } ],
+      duration: { ar: "4 أيام (20 ساعة)", en: "4 days (20 hours)" }, start: "2027-11-07", end: "2027-11-10",
+      location: { ar: "مقر المعهد", en: "Institute premises" },
+      conditions: [ { ar: "خبرة مهنية لا تقل عن 3 سنوات.", en: "At least 3 years of professional experience." } ] },
+
+    /* التدريب الأساسي للمحامين */
+    { id: "P-2708", code: "NL-101", cat: "lawyersBasic", sub: "newLawyers", mode: "onsite", fee: 100, seats: 60, seatsLeft: 23, regOpen: true, deadline: "2027-01-14",
+      title: { ar: "البرنامج التعريفي للمحامين الجدد", en: "Induction Programme for New Lawyers" },
+      summary: { ar: "يعرّف المحامين الجدد بإجراءات التقاضي وأخلاقيات المهنة والتعامل مع المحاكم والجهات العدلية.", en: "Introduces new lawyers to litigation procedure, professional ethics and dealing with courts and justice bodies." },
+      objectives: [ { ar: "تأسيس المعرفة الإجرائية.", en: "Build procedural knowledge." }, { ar: "ترسيخ أخلاقيات المهنة.", en: "Instil professional ethics." } ],
+      axes: [ { ar: "إجراءات رفع الدعوى", en: "Filing proceedings" }, { ar: "أخلاقيات المحاماة", en: "Legal ethics" } ],
+      duration: { ar: "أسبوعان (30 ساعة)", en: "2 weeks (30 hours)" }, start: "2027-01-24", end: "2027-02-04",
+      location: { ar: "مقر المعهد", en: "Institute premises" },
+      conditions: [ { ar: "القيد في جدول المحامين تحت التمرين.", en: "Registered on the trainee lawyers' roll." } ] },
+    { id: "P-2709", code: "PLPC-27", cat: "lawyersBasic", sub: "plpc", mode: "blended", fee: 650, seats: 40, seatsLeft: 9, regOpen: true, deadline: "2027-01-28",
+      title: { ar: "البرنامج التدريبي الأساسي للمحامين (PLPC)", en: "Professional Legal Practice Course (PLPC)" },
+      summary: { ar: "برنامج أساسي متكامل يغطي المهارات العملية لممارسة مهنة المحاماة: الصياغة والترافع وإدارة القضايا.", en: "A comprehensive foundation course covering the practical skills of legal practice: drafting, advocacy and case management." },
+      objectives: [ { ar: "إكساب المتدرب المهارات العملية الأساسية للمهنة.", en: "Give trainees the core practical skills of the profession." }, { ar: "التهيئة لممارسة المهنة باحترافية.", en: "Prepare for professional practice." } ],
+      axes: [ { ar: "الصياغة القانونية", en: "Legal drafting" }, { ar: "الترافع", en: "Advocacy" }, { ar: "إدارة القضايا والعملاء", en: "Case and client management" }, { ar: "التنفيذ القضائي", en: "Enforcement" } ],
+      duration: { ar: "6 أشهر (180 ساعة)", en: "6 months (180 hours)" }, start: "2027-02-14", end: "2027-07-29",
+      location: { ar: "مقر المعهد + عن بُعد", en: "Institute premises + online" },
+      conditions: [ { ar: "القيد في جدول المحامين.", en: "Registered on the lawyers' roll." }, { ar: "إرفاق صورة بطاقة القيد والمؤهل العلمي.", en: "Attach the bar card and qualification." } ] },
+
+    /* المهن القانونية */
+    { id: "P-2710", code: "PE-110", cat: "professions", sub: "enforcer", mode: "onsite", fee: 300, seats: 25, seatsLeft: 12, regOpen: true, deadline: "2027-03-25",
+      title: { ar: "البرنامج التأهيلي للمنفذ الخاص", en: "Qualification Programme for Private Enforcement Officers" },
+      summary: { ar: "يؤهل المرشحين لمزاولة مهنة المنفذ الخاص وفق التشريعات المنظمة للتنفيذ.", en: "Prepares candidates to practise as private enforcement officers under enforcement legislation." },
+      objectives: [ { ar: "فهم إجراءات التنفيذ وضماناته.", en: "Understand enforcement procedure and safeguards." } ],
+      axes: [ { ar: "قانون التنفيذ", en: "Enforcement law" }, { ar: "إجراءات الحجز والبيع", en: "Attachment and sale" } ],
+      duration: { ar: "5 أيام (25 ساعة)", en: "5 days (25 hours)" }, start: "2027-04-04", end: "2027-04-08",
+      location: { ar: "مقر المعهد", en: "Institute premises" },
+      conditions: [ { ar: "استيفاء شروط الترخيص المقررة.", en: "Meet the licensing requirements." } ] },
+    { id: "P-2711", code: "PN-120", cat: "professions", sub: "notary", mode: "onsite", fee: 300, seats: 25, seatsLeft: 17, regOpen: true, deadline: "2027-04-22",
+      title: { ar: "البرنامج التأهيلي لكاتب العدل الخاص", en: "Qualification Programme for Private Notaries" },
+      summary: { ar: "يعرّف المرشحين بأحكام التوثيق وإجراءاته ومسؤوليات كاتب العدل الخاص.", en: "Introduces candidates to notarisation rules, procedures and the duties of a private notary." },
+      objectives: [ { ar: "إتقان إجراءات التوثيق.", en: "Master notarisation procedure." } ],
+      axes: [ { ar: "أحكام التوثيق", en: "Notarisation rules" }, { ar: "المسؤولية المهنية", en: "Professional liability" } ],
+      duration: { ar: "5 أيام (25 ساعة)", en: "5 days (25 hours)" }, start: "2027-05-02", end: "2027-05-06",
+      location: { ar: "مقر المعهد", en: "Institute premises" },
+      conditions: [ { ar: "استيفاء شروط الترخيص المقررة.", en: "Meet the licensing requirements." } ] },
+    { id: "P-2712", code: "PX-130", cat: "professions", sub: "experts", mode: "onsite", fee: 180, seats: 30, seatsLeft: 19, regOpen: true, deadline: "2027-05-27",
+      title: { ar: "إعداد تقارير الخبرة الفنية أمام المحاكم", en: "Preparing Technical Expert Reports for Courts" },
+      summary: { ar: "يرفع كفاءة الخبراء في إعداد تقارير الخبرة وفق المتطلبات الإجرائية للمحاكم.", en: "Improves experts' reports in line with court procedural requirements." },
+      objectives: [ { ar: "إعداد تقرير خبرة سليم شكلاً وموضوعاً.", en: "Produce sound expert reports." } ],
+      axes: [ { ar: "مهمة الخبير", en: "The expert's mandate" }, { ar: "هيكل التقرير", en: "Report structure" } ],
+      duration: { ar: "3 أيام (15 ساعة)", en: "3 days (15 hours)" }, start: "2027-06-06", end: "2027-06-08",
+      location: { ar: "مقر المعهد", en: "Institute premises" },
+      conditions: [ { ar: "القيد في جدول الخبراء أو التقدم للقيد.", en: "Registered as, or applying to be, a court expert." } ] },
+
+    /* الباحثون القانونيون */
+    { id: "P-2713", code: "LR-150", cat: "researchers", mode: "online", fee: 80, seats: 50, seatsLeft: 26, regOpen: true, deadline: "2027-03-10",
+      title: { ar: "مناهج البحث القانوني والكتابة العلمية", en: "Legal Research Methods and Academic Writing" },
+      summary: { ar: "يعرّف الباحثين بمناهج البحث القانوني والتوثيق والنشر في المجلات المحكّمة.", en: "Introduces researchers to legal research methods, citation and peer-reviewed publishing." },
+      objectives: [ { ar: "إتقان منهجية البحث القانوني.", en: "Master legal research methodology." } ],
+      axes: [ { ar: "مصادر البحث", en: "Research sources" }, { ar: "التوثيق والإحالة", en: "Citation" }, { ar: "النشر العلمي", en: "Academic publishing" } ],
+      duration: { ar: "4 لقاءات (8 ساعات)", en: "4 sessions (8 hours)" }, start: "2027-03-15", end: "2027-03-18",
+      location: { ar: "عن بُعد", en: "Online" },
+      conditions: [ { ar: "مؤهل جامعي في القانون.", en: "A law degree." } ] },
+
+    /* الضبطية القضائية */
+    { id: "P-2714", code: "LE-120", cat: "officers", mode: "onsite", fee: 0, seats: 35, seatsLeft: 20, regOpen: true, deadline: "2027-04-01", nomination: true,
+      title: { ar: "إجراءات الضبط القضائي والتحقيق الأولي", en: "Judicial Law Enforcement and Preliminary Investigation" },
+      summary: { ar: "يعرّف مأموري الضبط القضائي بصلاحياتهم وضمانات المتهم وإجراءات تحرير المحاضر.", en: "Introduces law-enforcement officers to their powers, suspects' safeguards and report writing." },
+      objectives: [ { ar: "التعريف بحدود سلطات مأمور الضبط القضائي.", en: "Clarify the limits of officers' powers." }, { ar: "إتقان تحرير المحاضر.", en: "Master report writing." } ],
+      axes: [ { ar: "القبض والتفتيش", en: "Arrest and search" }, { ar: "تحرير المحاضر", en: "Report writing" } ],
+      duration: { ar: "5 أيام (25 ساعة)", en: "5 days (25 hours)" }, start: "2027-04-11", end: "2027-04-15",
+      location: { ar: "مقر المعهد", en: "Institute premises" },
+      conditions: [ { ar: "إرفاق خطاب ترشيح من جهة العمل.", en: "Attach a nomination letter from the employer." } ] },
+
+    /* البرامج التوعوية */
+    { id: "P-2715", code: "AW-001", cat: "awareness", sub: "electures", mode: "online", fee: 0, seats: 500, seatsLeft: 312, regOpen: true, deadline: "2027-01-25",
+      title: { ar: "اعرف حقوقك: عقد العمل في القطاع الخاص", en: "Know Your Rights: Private-Sector Employment Contracts" },
+      summary: { ar: "محاضرة إلكترونية مفتوحة للجمهور حول حقوق العامل وصاحب العمل.", en: "An open online lecture on employee and employer rights." },
+      objectives: [ { ar: "تبسيط أحكام قانون العمل للجمهور.", en: "Explain labour-law provisions in plain language." } ],
+      axes: [ { ar: "إبرام العقد وإنهاؤه", en: "Concluding and ending a contract" }, { ar: "الإجازات ومكافأة نهاية الخدمة", en: "Leave and end-of-service benefits" } ],
+      duration: { ar: "ساعتان", en: "2 hours" }, start: "2027-01-26", end: "2027-01-26",
+      location: { ar: "محاضرة إلكترونية مباشرة", en: "Live online lecture" },
+      conditions: [ { ar: "مفتوحة للجميع.", en: "Open to everyone." } ] },
+    { id: "P-2716", code: "AW-014", cat: "awareness", sub: "seminars", mode: "blended", fee: 0, seats: 250, seatsLeft: 97, regOpen: true, deadline: "2027-02-21",
       title: { ar: "ندوة: الذكاء الاصطناعي ومستقبل العدالة", en: "Seminar: Artificial Intelligence and the Future of Justice" },
-      summary: { ar: "ندوة عامة يشارك فيها خبراء قضائيون وتقنيون حول توظيف الذكاء الاصطناعي في المحاكم.", en: "A public seminar with judicial and tech experts on AI in the courts." },
-      objectives: [
-        { ar: "استشراف أثر الذكاء الاصطناعي على العمل القضائي.", en: "Explore AI's impact on judicial work." }
-      ],
-      axes: [
-        { ar: "التقاضي الرقمي", en: "Digital litigation" },
-        { ar: "الضمانات الأخلاقية والقانونية", en: "Ethical and legal safeguards" }
-      ],
-      duration: { ar: "يوم واحد (4 ساعات)", en: "One day (4 hours)" },
-      hours: 4,
-      start: "2027-02-23", end: "2027-02-23",
-      conditions: [{ ar: "التسجيل المسبق مطلوب.", en: "Prior registration required." }],
-      fee: 0, seats: 250, seatsLeft: 97, location: { ar: "مركز المؤتمرات + بث مباشر", en: "Conference centre + live stream" }
-    }
+      summary: { ar: "ندوة توعوية يشارك فيها خبراء قضائيون وتقنيون حول توظيف الذكاء الاصطناعي في المحاكم.", en: "An awareness seminar with judicial and tech experts on AI in the courts." },
+      objectives: [ { ar: "استشراف أثر الذكاء الاصطناعي على العمل القضائي.", en: "Explore AI's impact on judicial work." } ],
+      axes: [ { ar: "التقاضي الرقمي", en: "Digital litigation" }, { ar: "الضمانات الأخلاقية والقانونية", en: "Ethical and legal safeguards" } ],
+      duration: { ar: "4 ساعات", en: "4 hours" }, start: "2027-02-23", end: "2027-02-23",
+      location: { ar: "مقر المعهد + بث مباشر", en: "Institute premises + live stream" },
+      conditions: [ { ar: "التسجيل المسبق مطلوب.", en: "Prior registration required." } ] },
+    { id: "P-2717", code: "AW-020", cat: "awareness", sub: "electures", mode: "online", fee: 0, seats: 500, seatsLeft: 405, regOpen: true, deadline: "2027-01-11",
+      title: { ar: "حماية المستهلك في التجارة الإلكترونية", en: "Consumer Protection in E-commerce" },
+      summary: { ar: "محاضرة إلكترونية توعوية حول حقوق المستهلك عند الشراء عبر الإنترنت.", en: "An online awareness lecture on consumer rights when shopping online." },
+      objectives: [ { ar: "التعريف بحقوق المستهلك وآليات الشكوى.", en: "Explain consumer rights and complaint channels." } ],
+      axes: [ { ar: "حقوق المستهلك", en: "Consumer rights" }, { ar: "الاسترجاع والاستبدال", en: "Returns and exchanges" } ],
+      duration: { ar: "ساعة ونصف", en: "90 minutes" }, start: "2027-01-12", end: "2027-01-12",
+      location: { ar: "محاضرة إلكترونية مباشرة", en: "Live online lecture" },
+      conditions: [ { ar: "مفتوحة للجميع.", en: "Open to everyone." } ] }
   ],
 
-  /* ---------- الإصدارات والمكتبة الرقمية ---------- */
+  /* ---------- المكتبة والإصدارات ----------
+     section: elibrary (المكتبة الإلكترونية) | journal (المجلة العلمية المحكّمة) | pubs (الإصدارات) */
   pubTypes: {
-    journal: { ar: "مجلة علمية", en: "Journal" },
-    research:{ ar: "بحث", en: "Research" },
-    guide:   { ar: "دليل", en: "Guide" },
     book:    { ar: "كتاب", en: "Book" },
+    reference:{ ar: "مرجع", en: "Reference" },
+    issue:   { ar: "عدد", en: "Issue" },
+    guide:   { ar: "دليل", en: "Guide" },
+    booklet: { ar: "كتيّب توعوي", en: "Awareness booklet" },
     report:  { ar: "تقرير", en: "Report" }
   },
+  publicationsPending: true,
   publications: [
-    { id: "B-01", type: "journal", year: 2026, pages: 214, color: "#8C1D2C",
-      title: { ar: "مجلة المعهد للدراسات القضائية – العدد 18", en: "Institute Journal of Judicial Studies – Issue 18" },
+    { id: "J-18", section: "journal", type: "issue", year: 2026, pages: 214, color: "#192431",
+      title: { ar: "المجلة العلمية المحكّمة – العدد 18", en: "Peer-reviewed Journal – Issue 18" },
       author: { ar: "هيئة التحرير", en: "Editorial board" },
-      abstract: { ar: "يتضمن العدد دراسات محكّمة حول التقاضي الإلكتروني، وضمانات المحاكمة العادلة، وتطبيقات قانون الإفلاس الجديد.", en: "Peer-reviewed studies on e-litigation, fair-trial guarantees and the new insolvency law." } },
-    { id: "B-02", type: "guide", year: 2026, pages: 64, color: "#5A4A2F",
+      abstract: { ar: "دراسات محكّمة حول التقاضي الإلكتروني وضمانات المحاكمة العادلة.", en: "Peer-reviewed studies on e-litigation and fair-trial guarantees." } },
+    { id: "J-17", section: "journal", type: "issue", year: 2025, pages: 198, color: "#60707F",
+      title: { ar: "المجلة العلمية المحكّمة – العدد 17", en: "Peer-reviewed Journal – Issue 17" },
+      author: { ar: "هيئة التحرير", en: "Editorial board" },
+      abstract: { ar: "أبحاث في التحكيم والوساطة وقانون الشركات.", en: "Research on arbitration, mediation and company law." } },
+    { id: "J-16", section: "journal", type: "issue", year: 2025, pages: 186, color: "#5E5C60",
+      title: { ar: "المجلة العلمية المحكّمة – العدد 16", en: "Peer-reviewed Journal – Issue 16" },
+      author: { ar: "هيئة التحرير", en: "Editorial board" },
+      abstract: { ar: "دراسات في الإجراءات الجنائية والعدالة الإصلاحية.", en: "Studies on criminal procedure and restorative justice." } },
+    { id: "E-01", section: "elibrary", type: "book", year: 2025, pages: 386, color: "#192431",
+      title: { ar: "شرح قانون الإجراءات الجنائية – الجزء الأول", en: "Commentary on Criminal Procedure Law – Part I" },
+      author: { ar: "يُزوَّد من المعهد", en: "To be provided" },
+      abstract: { ar: "شرح منهجي لأحكام الدعوى الجنائية مع المبادئ القضائية.", en: "A systematic commentary on criminal proceedings with judicial principles." } },
+    { id: "E-02", section: "elibrary", type: "reference", year: 2026, pages: 240, color: "#85754E",
+      title: { ar: "مجموعة المبادئ القضائية المختارة", en: "Selected Judicial Principles" },
+      author: { ar: "يُزوَّد من المعهد", en: "To be provided" },
+      abstract: { ar: "مرجع مصنف لأبرز المبادئ القضائية.", en: "A classified reference of key judicial principles." } },
+    { id: "E-03", section: "elibrary", type: "book", year: 2024, pages: 310, color: "#60707F",
+      title: { ar: "الوجيز في قانون المرافعات المدنية والتجارية", en: "Concise Civil & Commercial Procedure" },
+      author: { ar: "يُزوَّد من المعهد", en: "To be provided" },
+      abstract: { ar: "مرجع مختصر لطلبة القانون والمحامين الجدد.", en: "A concise reference for law students and new lawyers." } },
+    { id: "E-04", section: "elibrary", type: "reference", year: 2026, pages: 120, color: "#5E5C60",
+      title: { ar: "معجم المصطلحات القانونية (عربي – إنجليزي)", en: "Legal Terms Glossary (Arabic – English)" },
+      author: { ar: "يُزوَّد من المعهد", en: "To be provided" },
+      abstract: { ar: "مصطلحات قانونية شائعة مع مقابلها الإنجليزي.", en: "Common legal terms with English equivalents." } },
+    { id: "B-01", section: "pubs", type: "guide", year: 2026, pages: 64, color: "#192431",
       title: { ar: "الدليل الإرشادي لإجراءات التقاضي المدني", en: "Guide to Civil Litigation Procedures" },
-      author: { ar: "إدارة البرامج القانونية", en: "Legal Programmes Directorate" },
-      abstract: { ar: "دليل مبسّط يشرح مراحل الدعوى المدنية من القيد حتى التنفيذ مع نماذج استرشادية.", en: "A plain guide to the civil case lifecycle from filing to enforcement, with sample forms." } },
-    { id: "B-03", type: "research", year: 2026, pages: 48, color: "#2F3A4A",
-      title: { ar: "التحكيم الإلكتروني: الإطار القانوني والتحديات العملية", en: "E-Arbitration: Legal Framework and Practical Challenges" },
-      author: { ar: "د. فاطمة عيسى الدوسري", en: "Dr. Fatima Isa Al-Dosari" },
-      abstract: { ar: "بحث يناقش مدى صلاحية الإجراءات الإلكترونية في التحكيم ومدى حجيتها أمام القضاء البحريني.", en: "Examines the validity of electronic arbitration procedures before Bahraini courts." } },
-    { id: "B-04", type: "guide", year: 2025, pages: 40, color: "#8C1D2C",
+      author: { ar: "المعهد", en: "The Institute" },
+      abstract: { ar: "دليل مبسّط لمراحل الدعوى المدنية من القيد حتى التنفيذ.", en: "A plain guide to the civil case lifecycle from filing to enforcement." } },
+    { id: "B-02", section: "pubs", type: "booklet", year: 2026, pages: 28, color: "#85754E",
+      title: { ar: "سلسلة الثقافة القانونية: عقد الإيجار", en: "Legal Awareness Series: Leases" },
+      author: { ar: "المعهد", en: "The Institute" },
+      abstract: { ar: "كتيّب توعوي يوضح حقوق والتزامات المؤجر والمستأجر.", en: "A booklet on landlord and tenant rights and duties." } },
+    { id: "B-03", section: "pubs", type: "guide", year: 2025, pages: 40, color: "#60707F",
       title: { ar: "دليل حقوق المتهم في مرحلة الاستدلال والتحقيق", en: "Guide to Suspects' Rights in Investigation" },
-      author: { ar: "إدارة التأهيل والتدريب القضائي", en: "Judicial Training Directorate" },
-      abstract: { ar: "يعرض الضمانات الدستورية والقانونية المقررة للمتهم ودور مأمور الضبط في احترامها.", en: "Sets out the constitutional and legal safeguards for suspects and officers' duties." } },
-    { id: "B-05", type: "book", year: 2025, pages: 386, color: "#3B3F44",
-      title: { ar: "شرح قانون الإجراءات الجنائية البحريني – الجزء الأول", en: "Commentary on the Bahraini Criminal Procedure Law – Part I" },
-      author: { ar: "د. يوسف إبراهيم المطوع", en: "Dr. Yousif Ibrahim Al-Mutawa" },
-      abstract: { ar: "شرح منهجي لأحكام الدعوى الجنائية ومرحلة جمع الاستدلالات مع أحدث المبادئ القضائية.", en: "A systematic commentary on criminal proceedings and evidence gathering with recent case law." } },
-    { id: "B-06", type: "guide", year: 2026, pages: 28, color: "#7A6A3A",
-      title: { ar: "سلسلة الثقافة القانونية: عقد الإيجار وحقوق المستأجر", en: "Legal Awareness Series: Leases and Tenants' Rights" },
-      author: { ar: "إدارة البرامج القانونية والتوعية", en: "Legal Awareness Directorate" },
-      abstract: { ar: "كتيّب توعوي للجمهور يوضح حقوق والتزامات المؤجر والمستأجر وفق قانون الإيجارات.", en: "A public booklet on landlord and tenant rights under the Leases Law." } },
-    { id: "B-07", type: "report", year: 2026, pages: 72, color: "#4A2F35",
+      author: { ar: "المعهد", en: "The Institute" },
+      abstract: { ar: "الضمانات الدستورية والقانونية المقررة للمتهم.", en: "Constitutional and legal safeguards for suspects." } },
+    { id: "AR-2025", section: "pubs", type: "report", year: 2026, pages: 72, color: "#5E5C60", annualReport: true,
       title: { ar: "التقرير السنوي للمعهد 2025", en: "Institute Annual Report 2025" },
-      author: { ar: "مكتب الجودة والاعتماد", en: "Quality & Accreditation Office" },
-      abstract: { ar: "حصيلة البرامج والمؤشرات والإنجازات خلال عام 2025.", en: "Programmes, indicators and achievements in 2025." } },
-    { id: "B-08", type: "research", year: 2025, pages: 36, color: "#2F4A44",
-      title: { ar: "العدالة الناجزة وأثر التقاضي عن بُعد على سرعة الفصل", en: "Speedy Justice: The Effect of Remote Hearings on Case Duration" },
-      author: { ar: "أ. حسن علي الشهابي", en: "Hasan Ali Al-Shehabi" },
-      abstract: { ar: "دراسة إحصائية مقارنة لمتوسط مدة الفصل في القضايا قبل وبعد تطبيق الجلسات المرئية.", en: "A comparative statistical study of case durations before and after video hearings." } }
+      author: { ar: "المعهد", en: "The Institute" },
+      abstract: { ar: "حصيلة البرامج والمؤشرات والإنجازات خلال عام 2025 (يُزوَّد من المعهد).", en: "Programmes, indicators and achievements in 2025 (to be provided)." } }
   ],
 
-  /* ---------- الأخبار والفعاليات ---------- */
-  news: [
-    { id: "N-01", date: "2026-11-30", kind: "news", img: "ceremony",
-      title: { ar: "تخريج الدفعة السادسة من الدبلوم العالي في العلوم القضائية", en: "Sixth cohort graduates from the Higher Diploma in Judicial Sciences" },
-      body: { ar: "احتفل المعهد بتخريج 28 من المرشحين للعمل القضائي بعد إتمامهم 720 ساعة تدريبية نظرية وعملية.", en: "The Institute celebrated 28 judicial candidates completing 720 hours of theory and practice." } },
-    { id: "N-02", date: "2026-11-18", kind: "news", img: "mou",
-      title: { ar: "مذكرة تفاهم مع جامعة بحرينية لتطوير البحث القانوني", en: "MoU with a Bahraini university to advance legal research" },
-      body: { ar: "تهدف المذكرة إلى تبادل الخبرات وإصدار أبحاث مشتركة وإتاحة المكتبة الرقمية لطلبة الحقوق.", en: "The MoU covers expertise exchange, joint research and digital-library access for law students." } },
-    { id: "N-03", date: "2026-12-15", kind: "event", img: "lecture",
-      title: { ar: "محاضرة عامة: حماية المستهلك في التجارة الإلكترونية", en: "Public lecture: Consumer protection in e-commerce" },
-      body: { ar: "محاضرة مفتوحة للجمهور تُعقد حضورياً وعن بُعد، والتسجيل متاح عبر البوابة.", en: "An open lecture held on-site and online; registration is open on the portal." } },
-    { id: "N-04", date: "2026-11-05", kind: "news", img: "digital",
-      title: { ar: "إطلاق خدمة الدفع الإلكتروني لرسوم البرامج والاختبارات", en: "Online payment launched for programme and exam fees" },
-      body: { ar: "أصبح بإمكان المستفيدين سداد الرسوم عبر بنفت وبطاقات الدفع واستلام إيصال رقمي فوري.", en: "Beneficiaries can now pay via BENEFIT and payment cards and receive an instant digital receipt." } },
-    { id: "N-05", date: "2027-01-26", kind: "event", img: "lecture",
-      title: { ar: "اعرف حقوقك: عقد العمل في القطاع الأهلي", en: "Know your rights: private-sector employment contracts" },
-      body: { ar: "أولى محاضرات سلسلة الثقافة القانونية لعام 2027، بث مباشر مجاني.", en: "The first legal-awareness lecture of 2027, streamed free of charge." } },
-    { id: "N-06", date: "2026-10-22", kind: "news", img: "ceremony",
-      title: { ar: "المعهد يحصل على اعتماد دولي لبرامجه التدريبية", en: "Institute's programmes receive international accreditation" },
-      body: { ar: "حصل المعهد على اعتماد جودة التدريب من جهة دولية مستقلة لمدة أربع سنوات.", en: "An independent international body accredited the Institute's training quality for four years." } }
-  ],
-
-  /* ---------- الخدمات الإلكترونية ---------- */
-  services: [
-    { id: "register", icon: "edit", route: "register", t: { ar: "التسجيل والترشح للبرامج", en: "Register for programmes" }, d: { ar: "تقديم فردي أو ترشيح مؤسسي مع إرفاق المستندات.", en: "Individual applications or institutional nominations with documents." } },
-    { id: "pay", icon: "card", route: "payment", t: { ar: "سداد الرسوم إلكترونياً", en: "Pay fees online" }, d: { ar: "سداد رسوم البرامج والاختبارات عبر بنفت وسداد.", en: "Pay programme and exam fees via BENEFIT and Sadad." } },
-    { id: "track", icon: "list", route: "requests", t: { ar: "متابعة طلباتي", en: "Track my requests" }, d: { ar: "حالة الطلبات والإشعارات في لوحة واحدة.", en: "Request status and notifications in one place." } },
-    { id: "certs", icon: "award", route: "services", anchor: "certs", t: { ar: "الشهادات والإفادات", en: "Certificates & letters" }, d: { ar: "تحميل شهادات الحضور وإفادات المشاركة.", en: "Download attendance certificates and letters." } },
-    { id: "plan", icon: "calendar", route: "programs", t: { ar: "الخطة التدريبية السنوية", en: "Annual training plan" }, d: { ar: "تقويم البرامج لعام 2027 قابل للفلترة.", en: "Filterable calendar of 2027 programmes." } },
-    { id: "verify", icon: "shield", route: "services", anchor: "verify", t: { ar: "التحقق من الشهادات", en: "Verify a certificate" }, d: { ar: "تحقق فوري من صحة شهادة صادرة عن المعهد.", en: "Instantly check a certificate issued by the Institute." } },
-    { id: "library", icon: "book", route: "library", t: { ar: "المكتبة الرقمية", en: "Digital library" }, d: { ar: "الإصدارات والأبحاث والأدلة القانونية.", en: "Publications, research and legal guides." } },
-    { id: "inquiry", icon: "help", route: "services", anchor: "inquiry", t: { ar: "الاستعلام والدعم 24/7", en: "Inquiries & 24/7 support" }, d: { ar: "استعلام عن طلب دون تسجيل دخول، ومساعد رقمي.", en: "Look up a request without signing in, plus a digital assistant." } }
-  ],
-
-  /* ---------- الأسئلة الشائعة (يستخدمها المساعد الرقمي أيضاً) ---------- */
-  faqs: [
-    { k: ["تسجيل","ترشح","register","apply","تقديم"], q: { ar: "كيف أسجل في برنامج تدريبي؟", en: "How do I register for a programme?" }, a: { ar: "سجّل الدخول بالمفتاح الإلكتروني eKey، ثم اختر البرنامج من الخطة السنوية واضغط «سجّل الآن»، أو افتح خدمة «التسجيل والترشح». ستصلك رسالة بالرقم المرجعي فور الإرسال.", en: "Sign in with eKey, pick a programme from the annual plan and press “Register now”, or open the “Register” service. You get a reference number as soon as you submit." } },
-    { k: ["مؤسسي","جهة","ترشيح","nomination","institution"], q: { ar: "هل يمكن لجهة العمل ترشيح أكثر من موظف؟", en: "Can an employer nominate several staff?" }, a: { ar: "نعم. اختر «ترشيح مؤسسي» في نموذج التسجيل وأضف بيانات المرشحين وأرفق خطاب الترشيح الرسمي.", en: "Yes. Choose “Institutional nomination” on the form, add the nominees and attach the official letter." } },
-    { k: ["دفع","سداد","رسوم","بنفت","pay","fee","benefit","sadad"], q: { ar: "ما وسائل سداد الرسوم المتاحة؟", en: "How can I pay fees?" }, a: { ar: "BenefitPay، وبطاقة الخصم عبر بوابة بنفت، والبطاقات الائتمانية، وخدمة سداد للمدفوعات. يصدر إيصال رقمي فوراً بعد السداد.", en: "BenefitPay, debit cards via the BENEFIT gateway, credit cards, and Sadad. A digital receipt is issued instantly." } },
-    { k: ["استرداد","إلغاء","refund","cancel"], q: { ar: "هل يمكن استرداد الرسوم؟", en: "Can fees be refunded?" }, a: { ar: "تسترد الرسوم كاملة إذا أُلغي الطلب قبل بدء البرنامج بسبعة أيام عمل على الأقل، أو إذا ألغى المعهد البرنامج.", en: "Fees are refunded in full if you cancel at least seven working days before the start, or if the Institute cancels the programme." } },
-    { k: ["شهادة","إفادة","certificate","letter"], q: { ar: "متى تصدر شهادة الحضور؟", en: "When is the certificate issued?" }, a: { ar: "تصدر إلكترونياً خلال ثلاثة أيام عمل من انتهاء البرنامج بشرط حضور 80٪ من الساعات، ويمكن تحميلها من «الشهادات والإفادات».", en: "Within three working days after the programme ends, provided you attended 80% of hours. Download it from “Certificates & letters”." } },
-    { k: ["حالة","طلب","متابعة","status","track"], q: { ar: "كيف أتابع حالة طلبي؟", en: "How do I track my request?" }, a: { ar: "من لوحة «طلباتي» بعد تسجيل الدخول، أو بإدخال الرقم المرجعي ورقمك الشخصي في خدمة الاستعلام دون تسجيل دخول.", en: "From “My requests” after signing in, or by entering the reference and CPR number in the inquiry service." } },
-    { k: ["ساعات","دوام","تواصل","hours","contact"], q: { ar: "ما ساعات العمل وكيف أتواصل مع المعهد؟", en: "What are the opening hours?" }, a: { ar: "الأحد إلى الخميس من 7:30 صباحاً حتى 2:30 ظهراً. أما الخدمات الإلكترونية فمتاحة على مدار الساعة.", en: "Sunday to Thursday, 7:30 AM to 2:30 PM. Online services are available 24/7." } }
-  ],
-
-  /* ---------- مستخدم تجريبي (محاكاة المفتاح الإلكتروني eKey 2.0) ---------- */
-  demoUser: {
-    cpr: "900512345",
-    name: { ar: "مريم خالد المناعي", en: "Maryam Khalid Al-Mannai" },
-    email: "maryam.example@mail.example",
-    mobile: "36001234",
-    employer: { ar: "مكتب محاماة خاص", en: "Private law firm" },
-    role: "lawyers"
+  /* المجلة العلمية المحكّمة — البيانات الرسمية تُزوَّد من المعهد */
+  journal: {
+    pending: true,
+    name: { ar: "مجلة معهد الدراسات القضائية والقانونية", en: "Journal of the Judicial & Legal Studies Institute" },
+    about: { ar: "مجلة علمية محكّمة تُعنى بنشر البحوث والدراسات القانونية والقضائية الأصيلة باللغتين العربية والإنجليزية.", en: "A peer-reviewed journal publishing original legal and judicial research in Arabic and English." },
+    facts: [
+      { k: { ar: "الدورية", en: "Frequency" }, v: { ar: "نصف سنوية", en: "Biannual" } },
+      { k: { ar: "الرقم الدولي ISSN", en: "ISSN" }, v: { ar: "يُزوَّد من المعهد", en: "To be provided" } },
+      { k: { ar: "لغة النشر", en: "Languages" }, v: { ar: "العربية والإنجليزية", en: "Arabic & English" } }
+    ]
   },
 
-  /* ---------- طلبات مسبقة للمستخدم التجريبي ---------- */
-  seedRequests: [
-    { ref: "JSLI-2026-004417", programId: "P-2705", kind: "individual", status: "completed", created: "2026-05-02T09:14:00", fee: 150, paid: true, receipt: "RCPT-2026-118204", cert: "CERT-2026-04417",
-      history: [
-        { s: "review", at: "2026-05-02T09:14:00" }, { s: "accepted", at: "2026-05-04T11:20:00" }, { s: "pending_payment", at: "2026-05-04T11:20:00" }, { s: "completed", at: "2026-05-04T18:42:00" }
-      ] },
-    { ref: "JSLI-2026-005128", programId: "P-2702", kind: "individual", status: "pending_payment", created: "2026-11-24T10:05:00", fee: 650, paid: false,
-      history: [ { s: "review", at: "2026-11-24T10:05:00" }, { s: "accepted", at: "2026-11-27T08:40:00" }, { s: "pending_payment", at: "2026-11-27T08:40:00" } ] },
-    { ref: "JSLI-2026-005301", programId: "P-2712", kind: "individual", status: "review", created: "2026-12-01T16:30:00", fee: 0, paid: false,
-      history: [ { s: "review", at: "2026-12-01T16:30:00" } ] }
+  /* أعضاء هيئة التحرير — الأسماء تُزوَّد من المعهد */
+  editorial: {
+    pending: true,
+    members: [
+      { role: { ar: "رئيس هيئة التحرير", en: "Editor-in-Chief" }, lead: true },
+      { role: { ar: "مدير التحرير", en: "Managing Editor" }, lead: true },
+      { role: { ar: "عضو هيئة التحرير", en: "Editorial board member" } },
+      { role: { ar: "عضو هيئة التحرير", en: "Editorial board member" } },
+      { role: { ar: "عضو هيئة التحرير", en: "Editorial board member" } },
+      { role: { ar: "عضو هيئة التحرير", en: "Editorial board member" } }
+    ]
+  },
+
+  /* ---------- المركز الإعلامي ---------- */
+  news: [
+    { id: "N-01", date: "2026-11-30", kind: "news", img: "ceremony",
+      title: { ar: "تخريج دفعة جديدة من البرنامج التدريبي الأساسي للمحامين", en: "New cohort graduates from the Professional Legal Practice Course" },
+      body: { ar: "احتفل المعهد بتخريج دفعة جديدة من المحامين بعد إتمامهم البرنامج التدريبي الأساسي (خبر توضيحي).", en: "The Institute celebrated a new cohort of lawyers completing the foundation course (sample news)." } },
+    { id: "N-02", date: "2026-11-18", kind: "news", img: "mou",
+      title: { ar: "مذكرة تفاهم لتطوير البحث القانوني", en: "MoU to advance legal research" },
+      body: { ar: "تهدف المذكرة إلى تبادل الخبرات وإصدار أبحاث مشتركة (خبر توضيحي).", en: "The MoU covers expertise exchange and joint research (sample news)." } },
+    { id: "N-03", date: "2027-01-12", kind: "event", img: "lecture", programId: "P-2717",
+      title: { ar: "محاضرة إلكترونية: حماية المستهلك في التجارة الإلكترونية", en: "Online lecture: Consumer protection in e-commerce" },
+      body: { ar: "محاضرة توعوية مفتوحة للجمهور، والتسجيل متاح من صفحة البرنامج مباشرة.", en: "An open awareness lecture; registration is on the programme page." } },
+    { id: "N-04", date: "2026-11-05", kind: "news", img: "digital",
+      title: { ar: "التسجيل والسداد مباشرة من صفحات البرامج", en: "Register and pay directly from programme pages" },
+      body: { ar: "أصبح التسجيل في البرامج المفتوحة وسداد رسومها إلكترونياً من الموقع مباشرة دون الحاجة إلى حساب.", en: "Open programmes can now be booked and paid for directly on the website, no account needed." } },
+    { id: "N-05", date: "2027-01-26", kind: "event", img: "lecture", programId: "P-2715",
+      title: { ar: "اعرف حقوقك: عقد العمل في القطاع الخاص", en: "Know your rights: private-sector employment contracts" },
+      body: { ar: "أولى المحاضرات الإلكترونية لعام 2027، مجانية ومفتوحة للجميع.", en: "The first online lecture of 2027, free and open to all." } },
+    { id: "N-06", date: "2026-10-22", kind: "news", img: "ceremony",
+      title: { ar: "المعهد يعتمد الخطة التدريبية لعام 2027", en: "Institute approves the 2027 training plan" },
+      body: { ar: "تتضمن الخطة برامج لأعضاء السلطة القضائية والمحامين والمهن القانونية والبرامج التوعوية (خبر توضيحي).", en: "The plan covers the judiciary, lawyers, legal professions and awareness programmes (sample news)." } }
   ],
 
-  seedNotifications: [
-    { id: "n3", at: "2026-12-01T16:31:00", read: false, t: { ar: "تم استلام طلبك JSLI-2026-005301 وهو الآن قيد المراجعة.", en: "Request JSLI-2026-005301 received and under review." } },
-    { id: "n2", at: "2026-11-27T08:41:00", read: false, t: { ar: "تم قبول طلبك JSLI-2026-005128. يرجى سداد الرسوم (650.000 د.ب) لتأكيد المقعد.", en: "Request JSLI-2026-005128 accepted. Please pay BHD 650.000 to confirm your seat." } },
-    { id: "n1", at: "2026-05-07T09:00:00", read: true, t: { ar: "شهادتك CERT-2026-04417 جاهزة للتحميل.", en: "Your certificate CERT-2026-04417 is ready to download." } }
-  ],
-
-  /* سجل شهادات صادرة — للتحقق العام من صحة الشهادات */
-  certificates: [
-    { no: "CERT-2026-04417", holder: { ar: "مريم خالد المناعي", en: "Maryam Khalid Al-Mannai" }, programId: "P-2705", issued: "2026-05-15", hours: 20 },
-    { no: "CERT-2026-03980", holder: { ar: "عبدالرحمن جاسم البنعلي", en: "Abdulrahman Jasim Al-Binali" }, programId: "P-2704", issued: "2026-04-20", hours: 25 },
-    { no: "CERT-2025-11202", holder: { ar: "نوف أحمد الزياني", en: "Nouf Ahmed Al-Zayani" }, programId: "P-2706", issued: "2025-06-12", hours: 25 }
+  /* ---------- الأسئلة الشائعة ---------- */
+  faqs: [
+    { q: { ar: "كيف أسجل في برنامج تدريبي؟", en: "How do I register for a programme?" }, a: { ar: "افتح صفحة البرنامج واضغط «سجّل الآن»، ثم عبّئ بياناتك وأرفق المستندات المطلوبة. لا تحتاج إلى حساب أو اسم مستخدم أو كلمة مرور.", en: "Open the programme page and press “Register now”, fill in your details and attach the required documents. No account, username or password is needed." } },
+    { q: { ar: "ماذا يصلني بعد التسجيل؟", en: "What do I receive after registering?" }, a: { ar: "تحصل فوراً على رقم مرجعي، ويصلك تأكيد على بريدك الإلكتروني يتضمن إيصال السداد إن كان البرنامج برسوم، ورابط المحاضرة إن كانت عن بُعد.", en: "You instantly get a reference number and an email confirmation that includes the payment receipt (if the programme has fees) and the lecture link (if it is online)." } },
+    { q: { ar: "ما وسائل سداد الرسوم؟", en: "How can I pay?" }, a: { ar: "BenefitPay، وبطاقة الخصم عبر بوابة بنفت، والبطاقات الائتمانية. يتم السداد في الخطوة التالية للتسجيل مباشرة.", en: "BenefitPay, debit card via the BENEFIT gateway, or credit card — right after you register." } },
+    { q: { ar: "هل يمكنني التسجيل في برامج القضاة والنيابة العامة؟", en: "Can I register for judges' and prosecutors' programmes?" }, a: { ar: "برامج القضاة والنيابة العامة معروضة للاطلاع فقط، وتُنفَّذ بالتنسيق مع المجلس الأعلى للقضاء والنيابة العامة، فلا يتم التسجيل فيها عبر الموقع.", en: "These programmes are listed for information only and are arranged with the Supreme Judicial Council and the Public Prosecution, so there is no online registration." } },
+    { q: { ar: "هل يمكن استرداد الرسوم؟", en: "Can fees be refunded?" }, a: { ar: "وفق سياسة الاسترداد المعتمدة لدى المعهد (تُزوَّد من المعهد).", en: "According to the Institute's refund policy (to be provided)." } },
+    { q: { ar: "كيف أتواصل مع قسم التدريب؟", en: "How do I contact the Training Section?" }, a: { ar: "عبر البريد الإلكتروني training.jlsi@moj.gov.bh أو الهاتف 17111546.", en: "Email training.jlsi@moj.gov.bh or call 17111546." } }
   ]
 };
