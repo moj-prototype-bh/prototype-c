@@ -1156,3 +1156,16 @@ html.hc .bottom-bar { background: #000; border-top-color: #fff; }
 
 /* التركيز البرمجي على القسم المستهدف لا يرسم إطاراً */
 [tabindex="-1"]:focus { outline: none; }
+
+/* طيّ القائمة الرئيسية تلقائياً عند ضيق المساحة (يضبطه app.js) */
+.site-header.nav-collapsed .hdr-row .main-nav { display: none; }
+.site-header.nav-collapsed .hdr-row .burger { display: inline-flex; }
+.site-header.nav-collapsed .mega { display: none; }
+@media (max-width: 640px) { .site-header.nav-collapsed .hdr-row .burger { display: none; } }
+.hdr-row .logos-left { flex: none; }
+html[lang="en"] .main-nav ul { gap: 16px; }
+html[lang="en"] .main-nav a, html[lang="en"] .nav-btn { font-size: .8rem; font-weight: 600; }
+@media (max-width: 900px) {
+  .hdr-row .inst { flex: 0 1 auto; min-width: 0; }
+  .hdr-row .inst .txt b { white-space: normal; }
+}

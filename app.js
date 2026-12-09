@@ -507,6 +507,7 @@
     $("#langBtn").textContent = lang === "ar" ? "English" : "العربية";
     $("#langBtn").setAttribute("lang", lang === "ar" ? "en" : "ar");
     applyStatic(); renderDrawer(); renderFooter(); render();
+    if (typeof setHdrH === "function") setHdrH();
   }
   function applyStatic() {
     $$("[data-i18n]").forEach(function (e) { e.textContent = T(e.getAttribute("data-i18n")); });
@@ -520,6 +521,7 @@
     h.classList.toggle("hc", !!S.hc);
     h.classList.toggle("links", !!S.links);
     h.classList.toggle("nomotion", !!S.nomotion);
+    if (typeof setHdrH === "function") setHdrH();
     $("#hcToggle").checked = !!S.hc; $("#linksToggle").checked = !!S.links; $("#motionToggle").checked = !!S.nomotion;
   }
 
@@ -1302,8 +1304,28 @@
   $("#toTop").addEventListener("click", function () { window.scrollTo({ top: 0, behavior: S.nomotion ? "auto" : "smooth" }); $("#main").focus({ preventScroll: true }); });
   function onScroll() { $("#toTop").hidden = window.scrollY < 500; document.body.classList.toggle("scrolled", window.scrollY > 8); }
   window.addEventListener("scroll", onScroll, { passive: true });
-  function setHdrH() { var h = $(".site-header"); if (h) document.documentElement.style.setProperty("--hdr-h", h.offsetHeight + "px"); }
-  window.addEventListener("resize", setHdrH); setHdrH(); onScroll();
+  // حماية الترويسة من التداخل: إذا لم تتسع القائمة الرئيسية بجانب الشعار (بسبب عرض الشاشة
+  // أو تكبير الخط أو اللغة) تُطوى تلقائياً إلى زر «القائمة».
+  function rectsOverlap(a, b) { return a.width && b.width && a.left < b.right - 1 && b.left < a.right - 1; }
+  function fitHeader() {
+    var hd = $(".site-header"); if (!hd) return;
+    hd.classList.remove("nav-collapsed");
+    var nav = $(".hdr-row .main-nav"), ul = $("#mainNav");
+    if (nav && ul && getComputedStyle(nav).display !== "none") {
+      var nr = ul.getBoundingClientRect();
+      var tight = ul.scrollWidth > ul.clientWidth + 1 ||
+        rectsOverlap(nr, $(".hdr-row .inst").getBoundingClientRect()) ||
+        rectsOverlap(nr, $(".hdr-row .logos-left").getBoundingClientRect()) ||
+        $(".hdr-row").scrollWidth > $(".hdr-row").clientWidth + 1;
+      if (tight) { hd.classList.add("nav-collapsed"); closeMega(); }
+    }
+    document.documentElement.style.setProperty("--hdr-h", hd.offsetHeight + "px");
+  }
+  var fitT = null;
+  function setHdrH() { if (fitT) cancelAnimationFrame(fitT); fitT = requestAnimationFrame(fitHeader); }
+  window.addEventListener("resize", setHdrH); fitHeader(); onScroll();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(setHdrH);
+  window.addEventListener("load", setHdrH);
   $("#bbMenu").addEventListener("click", function () { openDrawer(true); });
   window.addEventListener("hashchange", function () {
     // عند الانتقال إلى برنامج آخر أو العودة إلى نموذج مكتمل، يبدأ تسجيل جديد
