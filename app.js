@@ -32,17 +32,18 @@
       contrast: "التباين العالي", underline: "تمييز الروابط", stopMotion: "إيقاف الحركة والعرض التلقائي",
       wcagNote: "صُمم الموقع وفق إرشادات WCAG 2.1 (المستوى AA): تباين ألوان كافٍ، تنقل كامل بلوحة المفاتيح، ونصوص بديلة.",
       social: "حسابات المعهد في التواصل الاجتماعي", toTop: "العودة إلى الأعلى",
-      "f.quick": "روابط سريعة", "f.plan": "دليل الخطة السنوية 2027", "f.open": "برامج متاحة للتسجيل", "f.elib": "المكتبة الإلكترونية", "f.journal": "المجلة العلمية المحكّمة",
+      "f.quick": "روابط سريعة", "f.plan": "دليل الخطة السنوية 2027", "f.open": "برامج متاحة للتسجيل", "f.elib": "مكتبة المعهد", "f.journal": "المجلة العلمية المحكّمة",
       "f.laws": "التشريعات", "f.sitemap": "خريطة الموقع", "f.programs": "البرامج التدريبية", "f.related": "جهات ذات صلة",
-      "f.copy": "© 2026 معهد الدراسات القضائية والقانونية — نموذج أولي غير رسمي لأغراض العرض", "f.updated": "آخر تحديث: 8 ديسمبر 2026",
+      "f.copy": "© 2026 معهد الدراسات القضائية والقانونية — نموذج أولي غير رسمي لأغراض العرض", "f.updated": "آخر تحديث: 9 ديسمبر 2026",
       "f.newsletter": "اشترك في القائمة البريدية للمعهد", "f.newsletterP": "تصلك مواعيد البرامج الجديدة والإصدارات والفعاليات على بريدك.", subscribe: "اشتراك", emailPh: "name@example.com",
       subscribed: "تم الاشتراك بنجاح. ستصلك رسالة تأكيد على", "f.survey": "استبيان الرأي", "f.surveyP": "شاركنا رأيك في برامج المعهد وموقعه",
       "f.report": "التقرير السنوي للمعهد", "f.reportP": "حصيلة البرامج والمؤشرات والإنجازات", "f.follow": "تابعونا",
       pending: "يُزوَّد من المعهد", pendingNote: "بيانات توضيحية مؤقتة، تُستبدل بالبيانات الفعلية التي يزودنا بها المعهد.",
       // الرئيسية
       prev: "السابق", next: "التالي", pause: "إيقاف العرض", play: "تشغيل العرض", slide: "الشريحة",
+      "bb.home": "الرئيسية", "bb.open": "برامج متاحة للتسجيل", "bb.guide": "دليل الخطة 2027", "bb.lib": "مكتبة المعهد", "bb.lec": "المحاضرات الإلكترونية", "bb.contact": "تواصل معنا", "bb.menu": "القائمة", "bb.label": "قائمة سريعة", "bb.openS": "التسجيل", "bb.libS": "المكتبة",
       hsTitle: "ابحث في موقع المعهد", hsPopular: "عمليات بحث شائعة:",
-      "strip.laws": "التشريعات", "strip.guide": "دليل الخطة السنوية 2027", "strip.open": "برامج متاحة للتسجيل", "strip.elib": "المكتبة الإلكترونية", "strip.journal": "المجلة العلمية", "strip.training": "قسم التدريب",
+      "strip.laws": "التشريعات", "strip.guide": "دليل الخطة السنوية 2027", "strip.open": "برامج متاحة للتسجيل", "strip.elib": "مكتبة المعهد", "strip.journal": "المجلة العلمية", "strip.training": "قسم التدريب",
       progTitle: "البرامج التدريبية", progSub: "برامج المعهد في خطة 2027 مصنفة حسب الفئات المستهدفة",
       viewOnly: "للاطلاع فقط", regAvail: "متاح للتسجيل", programsN: "برامج", browse: "استعرض البرامج", openN: "متاح للتسجيل",
       guideTitle: "دليل الخطة السنوية لعام 2027", guideP: "الدليل الشامل لبرامج المعهد التدريبية لعام 2027: الفئات المستهدفة، والمواعيد، والرسوم، وشروط الالتحاق.",
@@ -96,8 +97,9 @@
       mOnsite: "يُرجى الحضور إلى مقر المعهد قبل بدء البرنامج بـ 15 دقيقة مع إبراز البطاقة الذكية.", mFooter: "للاستفسار: قسم التدريب",
       newReg: "تسجيل شخص آخر", backPrograms: "العودة إلى البرامج", noFeeConfirmed: "البرنامج بدون رسوم، وتم تأكيد تسجيلك.",
       // المكتبة
-      libHead: "المكتبة والإصدارات", libLead: "المكتبة الإلكترونية، والمجلة العلمية المحكّمة وهيئة تحريرها، وإصدارات المعهد.",
-      "lib.elibrary": "المكتبة الإلكترونية", "lib.journal": "المجلة العلمية المحكّمة", "lib.editorial": "أعضاء هيئة التحرير", "lib.pubs": "الإصدارات",
+      libHead: "المكتبة والإصدارات", libLead: "مكتبة المعهد، والمحاضرات الإلكترونية، والمجلة العلمية المحكّمة وهيئة تحريرها، وإصدارات المعهد.",
+      "lib.elibrary": "مكتبة المعهد", "lib.lectures": "المحاضرات الإلكترونية", "lib.journal": "المجلة العلمية المحكّمة", "lib.editorial": "هيئة التحرير",
+      lecturesP: "تسجيلات المحاضرات الإلكترونية السابقة، والمحاضرات القادمة المتاحة للتسجيل.", lecUpcoming: "محاضرات قادمة", lecRecorded: "تسجيلات المحاضرات", watch: "مشاهدة التسجيل", minutes: "دقيقة", speaker: "المحاضر", watchSim: "تشغيل تجريبي — يُربط بالتسجيل الفعلي لاحقاً.", "lib.pubs": "الإصدارات",
       elibP: "كتب ومراجع قانونية متاحة للاطلاع والتحميل.", journalIssues: "أعداد المجلة", submitGuide: "قواعد النشر وتقديم البحوث", editorialP: "تتولى هيئة التحرير تحكيم البحوث وإجازتها للنشر وفق معايير علمية محددة.",
       pubsP: "الأدلة الإرشادية وسلسلة الثقافة القانونية والتقارير.", pubType: "نوع الإصدار", all: "الكل",
       author: "المؤلف", read: "قراءة", download: "تحميل PDF", simDownload: "سيُتاح الملف للتحميل فور تزويد المعهد به.", cite: "نسخ التوثيق", year: "السنة",
@@ -136,16 +138,17 @@
       contrast: "High contrast", underline: "Underline links", stopMotion: "Stop motion and autoplay",
       wcagNote: "Designed to WCAG 2.1 AA: sufficient colour contrast, full keyboard navigation and text alternatives.",
       social: "Institute social media", toTop: "Back to top",
-      "f.quick": "Quick links", "f.plan": "2027 Annual Plan Guide", "f.open": "Programmes open for registration", "f.elib": "e-Library", "f.journal": "Peer-reviewed journal",
+      "f.quick": "Quick links", "f.plan": "2027 Annual Plan Guide", "f.open": "Programmes open for registration", "f.elib": "Institute Library", "f.journal": "Peer-reviewed journal",
       "f.laws": "Legislation", "f.sitemap": "Sitemap", "f.programs": "Training programmes", "f.related": "Related entities",
-      "f.copy": "© 2026 Judicial & Legal Studies Institute — unofficial prototype for demonstration", "f.updated": "Last updated: 8 December 2026",
+      "f.copy": "© 2026 Judicial & Legal Studies Institute — unofficial prototype for demonstration", "f.updated": "Last updated: 9 December 2026",
       "f.newsletter": "Join the Institute mailing list", "f.newsletterP": "Get new programme dates, publications and events by email.", subscribe: "Subscribe", emailPh: "name@example.com",
       subscribed: "Subscribed. A confirmation email is on its way to", "f.survey": "Feedback survey", "f.surveyP": "Tell us what you think of our programmes and website",
       "f.report": "Institute annual report", "f.reportP": "Programmes, indicators and achievements", "f.follow": "Follow us",
       pending: "To be provided by the Institute", pendingNote: "Temporary sample data, to be replaced with the Institute's actual data.",
       prev: "Previous", next: "Next", pause: "Pause slideshow", play: "Play slideshow", slide: "Slide",
+      "bb.home": "Home", "bb.open": "Open for registration", "bb.guide": "2027 Plan Guide", "bb.lib": "Institute Library", "bb.lec": "Online Lectures", "bb.contact": "Contact us", "bb.menu": "Menu", "bb.label": "Quick menu", "bb.openS": "Register", "bb.libS": "Library",
       hsTitle: "Search the Institute website", hsPopular: "Popular searches:",
-      "strip.laws": "Legislation", "strip.guide": "2027 Annual Plan Guide", "strip.open": "Open for registration", "strip.elib": "e-Library", "strip.journal": "Journal", "strip.training": "Training Section",
+      "strip.laws": "Legislation", "strip.guide": "2027 Annual Plan Guide", "strip.open": "Open for registration", "strip.elib": "Institute Library", "strip.journal": "Journal", "strip.training": "Training Section",
       progTitle: "Training Programmes", progSub: "The Institute's 2027 programmes, grouped by target audience",
       viewOnly: "For information only", regAvail: "Open for registration", programsN: "programmes", browse: "Browse programmes", openN: "open",
       guideTitle: "2027 Annual Plan Guide", guideP: "The complete guide to the Institute's 2027 training programmes: target groups, dates, fees and admission requirements.",
@@ -194,8 +197,9 @@
       mReceipt: "Payment receipt", mLink: "Online lecture link", mLinkNote: "The link opens 30 minutes before the lecture. (Sample link — replaced by the actual link the Institute sends)",
       mOnsite: "Please arrive at the Institute 15 minutes before the start and bring your smart ID.", mFooter: "Questions: Training Section",
       newReg: "Register someone else", backPrograms: "Back to programmes", noFeeConfirmed: "This programme is free and your registration is confirmed.",
-      libHead: "Library & Publications", libLead: "The e-Library, the peer-reviewed journal and its editorial board, and Institute publications.",
-      "lib.elibrary": "e-Library", "lib.journal": "Peer-reviewed Journal", "lib.editorial": "Editorial Board", "lib.pubs": "Publications",
+      libHead: "Library & Publications", libLead: "The Institute Library, online lectures, the peer-reviewed journal and its editorial board, and Institute publications.",
+      "lib.elibrary": "Institute Library", "lib.lectures": "Online Lectures", "lib.journal": "Peer-reviewed Journal", "lib.editorial": "Editorial Board",
+      lecturesP: "Recordings of past online lectures, and upcoming lectures open for registration.", lecUpcoming: "Upcoming lectures", lecRecorded: "Lecture recordings", watch: "Watch recording", minutes: "min", speaker: "Speaker", watchSim: "Demo playback — will link to the actual recording.", "lib.pubs": "Publications",
       elibP: "Legal books and references to read and download.", journalIssues: "Journal issues", submitGuide: "Author guidelines", editorialP: "The editorial board reviews and approves research for publication against set academic criteria.",
       pubsP: "Guides, the legal awareness series and reports.", pubType: "Type", all: "All",
       author: "Author", read: "Read", download: "Download PDF", simDownload: "The file will be available once the Institute provides it.", cite: "Copy citation", year: "Year",
@@ -370,7 +374,7 @@
     return [
       { r: "about", t: T("nav.about"), ic: "building", items: [["about", T("intro")], ["about/vision", T("vision") + " · " + T("mission")], ["about/values", T("values")], ["about/board", T("board")], ["about/legislation", T("legislation")], ["about/org", T("org")]] },
       { r: "programs", t: T("nav.programs"), ic: "calendar", items: [["programs/guide", T("guideTitle")], ["programs/open", T("openTitle")]].concat(D.categories.map(function (c) { return ["programs/" + c.id, L(c.short)]; })) },
-      { r: "library", t: T("nav.library"), ic: "book", items: [["library/elibrary", T("lib.elibrary")], ["library/journal", T("lib.journal")], ["library/editorial", T("lib.editorial")], ["library/pubs", T("lib.pubs")]] },
+      { r: "library", t: T("nav.library"), ic: "book", items: [["library/elibrary", T("lib.elibrary")], ["library/lectures", T("lib.lectures")], ["library/journal", T("lib.journal")], ["library/pubs", T("lib.pubs")]] },
       { r: "news", t: T("nav.news"), ic: "megaphone", items: [["news", T("nav.news")], ["news/news", T("newsOnly")], ["news/events", T("events")]] },
       { r: "contact", t: T("nav.contact"), ic: "mail", items: [["contact", T("contactInfo")], ["contact/faq", T("faq")], ["contact/survey", T("f.survey")], ["sitemap", T("f.sitemap")]] }
     ];
@@ -428,11 +432,11 @@
         f: { s: A("التسجيل مفتوح", "Registration open"), b: A("البرنامج التدريبي الأساسي للمحامين (PLPC)", "Professional Legal Practice Course (PLPC)"), x: A("يبدأ 14 فبراير 2027 · 180 ساعة", "Starts 14 February 2027 · 180 hours"), href: "#program/P-2709", c: A("التفاصيل والتسجيل", "Details & registration") }
       },
       library: {
-        t: A("المكتبة والإصدارات", "Library & publications"), p: A("المكتبة الإلكترونية والمجلة العلمية المحكّمة وهيئة تحريرها وإصدارات المعهد.", "The e-Library, the peer-reviewed journal and its editorial board, and Institute publications."),
+        t: A("المكتبة والإصدارات", "Library & publications"), p: A("مكتبة المعهد والمحاضرات الإلكترونية والمجلة العلمية المحكّمة وهيئة تحريرها وإصدارات المعهد.", "The Institute Library, online lectures, the peer-reviewed journal and its editorial board, and Institute publications."),
         links: [
-          MI("#library/elibrary", "book", A("المكتبة الإلكترونية", "e-Library"), A("كتب ومراجع قانونية", "Legal books and references")),
-          MI("#library/journal", "award", A("المجلة العلمية المحكّمة", "Peer-reviewed journal"), A("أعداد المجلة وقواعد النشر", "Issues and author guidelines")),
-          MI("#library/editorial", "users", A("أعضاء هيئة التحرير", "Editorial board"), A("رئيس التحرير والأعضاء", "Editor-in-chief and members")),
+          MI("#library/elibrary", "book", A("مكتبة المعهد", "Institute Library"), A("كتب ومراجع قانونية", "Legal books and references")),
+          MI("#library/lectures", "video", A("المحاضرات الإلكترونية", "Online lectures"), A("التسجيلات والمحاضرات القادمة", "Recordings and upcoming lectures")),
+          MI("#library/journal", "award", A("المجلة العلمية المحكّمة", "Peer-reviewed journal"), A("الأعداد وهيئة التحرير وقواعد النشر", "Issues, editorial board and guidelines")),
           MI("#library/pubs", "file", A("الإصدارات", "Publications"), A("أدلة وكتيبات وتقارير", "Guides, booklets and reports"))
         ],
         f: { s: A("أحدث عدد", "Latest issue"), b: A("المجلة العلمية المحكّمة – العدد 18", "Peer-reviewed Journal – Issue 18"), x: A("2026 · 214 صفحة", "2026 · 214 pages"), action: "open-pub", id: "J-18", c: A("تصفح", "Browse") }
@@ -571,6 +575,8 @@
     if (VIEWS[route.r].mount) VIEWS[route.r].mount(main, route);
     var navR = route.r === "program" ? "programs" : route.r;
     $$("#mainNav [data-route]").forEach(function (a) { if (a.getAttribute("data-route") === navR) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    var bbKey = route.r === "home" ? "home" : (route.r + (route.a ? "/" + route.a : ""));
+    $$("#bottomBar [data-bb]").forEach(function (a) { var k = a.getAttribute("data-bb"); if (k === bbKey || (k === "contact" && route.r === "contact")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     // القائمة الجانبية تُطوى تلقائياً على الشاشات الصغيرة
     var sn = $("#snWrap"); if (sn && window.matchMedia && window.matchMedia("(max-width: 900px)").matches) sn.open = false;
     if (drawerOpen()) openDrawer(false);
@@ -595,12 +601,8 @@
   /* ------------------------------------------------------------------
      9) الصفحة الرئيسية
      ------------------------------------------------------------------ */
-  var SLIDES = [
-    { art: "hero", l1: { ar: "يعلن معهد الدراسات القضائية والقانونية", en: "The Judicial & Legal Studies Institute announces" }, l2: { ar: "الخطة التدريبية 2027", en: "The 2027 Training Plan" }, l3: { ar: "برامج مصنفة لكل فئة من فئات المنظومة العدلية", en: "Programmes for every group in the justice sector" }, p: { ar: "برامج لأعضاء السلطة القضائية والمحامين والمهن القانونية والباحثين والضبطية القضائية، وبرامج توعوية للمجتمع.", en: "Programmes for the judiciary, lawyers, legal professions, researchers and law enforcement, plus public awareness programmes." }, c1: ["#programs/guide", { ar: "دليل الخطة السنوية 2027", en: "2027 Annual Plan Guide" }], c2: ["#programs/open", { ar: "برامج متاحة للتسجيل", en: "Open for registration" }] },
-    { art: "community", l1: { ar: "التسجيل مفتوح", en: "Registration is open" }, l2: { ar: "البرنامج التدريبي الأساسي للمحامين", en: "Professional Legal Practice Course" }, l3: { ar: "PLPC · 180 ساعة · يبدأ 14 فبراير 2027", en: "PLPC · 180 hours · starts 14 February 2027" }, p: { ar: "سجّل وادفع الرسوم إلكترونياً من صفحة البرنامج مباشرة، واحصل على رقم مرجعي وتأكيد على بريدك.", en: "Register and pay online on the programme page, and get a reference number and email confirmation." }, c1: ["#program/P-2709/register", { ar: "سجّل الآن", en: "Register now" }], c2: ["#programs/lawyersBasic", { ar: "برامج المحامين", en: "Lawyers' programmes" }] },
-    { art: "judiciary", l1: { ar: "التدريب المستمر", en: "Continuous training" }, l2: { ar: "لأعضاء السلطة القضائية", en: "For members of the judiciary" }, l3: { ar: "القضاة · النيابة العامة", en: "Judges · Public Prosecution" }, p: { ar: "برامج تخصصية تُنفَّذ بالتنسيق مع المجلس الأعلى للقضاء والنيابة العامة.", en: "Specialist programmes arranged with the Supreme Judicial Council and the Public Prosecution." }, c1: ["#programs/judiciary", { ar: "استعرض البرامج", en: "Browse programmes" }], c2: ["#about", { ar: "عن المعهد", en: "About the Institute" }] },
-    { art: "officers", l1: { ar: "البرامج التوعوية", en: "Awareness programmes" }, l2: { ar: "محاضرات إلكترونية مجانية", en: "Free online lectures" }, l3: { ar: "حماية المستهلك في التجارة الإلكترونية · 12 يناير", en: "Consumer protection in e-commerce · 12 January" }, p: { ar: "محاضرات وندوات مفتوحة للجمهور، ويصلك رابط المحاضرة على بريدك فور التسجيل.", en: "Open lectures and seminars; the lecture link arrives in your inbox as soon as you register." }, c1: ["#program/P-2717/register", { ar: "سجّل حضورك", en: "Register to attend" }], c2: ["#programs/awareness", { ar: "البرامج التوعوية", en: "Awareness programmes" }] }
-  ];
+  /* محتوى الشريط الإعلاني يُدار من data.js (slides) — في APEX: جدول JLSI_SLIDES */
+  var SLIDES = (D.slides || []).filter(function (s) { return s.active !== false; });
   var slideTimer = null, slidePaused = false, curIdx = 0, SLIDE_MS = 6500;
   function stopSlides() { if (slideTimer) { clearInterval(slideTimer); slideTimer = null; } }
   function wavesSvg() {
@@ -630,8 +632,7 @@
     var stats = I.stats.map(function (s) { return '<div class="stat"><span class="ic">' + icon(s.icon) + '</span><b class="num" data-count="' + s.n + '" data-pre="' + s.pre + '">' + s.pre + s.n.toLocaleString("en-US") + "</b><span>" + esc(L(s.t)) + "</span></div>"; }).join("");
     var pubs = D.publications.slice(0, 10).map(pubCard).join("");
     var news = D.news.slice().sort(function (a, b) { return b.date < a.date ? -1 : 1; }).filter(function (n) { return n.date <= "2026-12-31"; }).slice(0, 3).map(newsCard).join("");
-    var popular = ["PLPC", S.lang === "ar" ? "المحامين الجدد" : "new lawyers", S.lang === "ar" ? "كاتب العدل" : "notary", S.lang === "ar" ? "المجلة" : "journal"];
-
+    
     return '<section class="hero' + (slidePaused || S.nomotion ? " paused" : "") + '" aria-roledescription="carousel" aria-label="' + T("nav.home") + '" style="--slide-ms:' + SLIDE_MS + 'ms">' +
       '<div class="slides" id="slides" tabindex="0" aria-live="off">' + slides + "</div>" +
       '<button type="button" class="hero-arrow prev" data-slide="prev" aria-label="' + T("prev") + '">' + icon("chevL") + "</button>" +
@@ -639,10 +640,16 @@
       '<div class="hero-dots" role="group">' + SLIDES.map(function (s, i) { return '<button type="button" data-dot="' + i + '" aria-label="' + T("slide") + " " + (i + 1) + '"' + (i === curIdx ? ' aria-current="true"' : "") + "></button>"; }).join("") + "</div>" +
       '<button type="button" class="hero-pause" id="slidePause">' + (slidePaused || S.nomotion ? T("play") : T("pause")) + "</button></section>" +
 
-      // خانة بحث بارزة أعلى الصفحة الرئيسية
-      '<section class="home-search" aria-labelledby="hsT"><div class="wrap"><form class="hs-box" id="homeSearch" role="search" autocomplete="off"><h2 id="hsT">' + T("hsTitle") + '</h2><div class="hs-row">' + icon("search") +
-      '<label class="sr" for="hsQ">' + T("searchLabel") + '</label><input id="hsQ" type="search" placeholder="' + T("searchPh") + '" aria-controls="hsResults"><button type="submit" class="btn btn-primary">' + T("searchGo") + '</button></div>' +
-      '<div class="hs-tags"><span>' + T("hsPopular") + "</span>" + popular.map(function (w) { return '<button type="button" class="chip" data-hs="' + esc(w) + '">' + esc(w) + "</button>"; }).join("") + '</div><div class="instant" id="hsResults" role="listbox" aria-live="polite"></div></form></div></section>' +
+      // الإحصائيات مباشرة بعد الشريط الإعلاني
+      '<section class="stats-band" aria-labelledby="stT"><div class="wrap"><h2 id="stT">' + T("statsTitle") + '</h2><div class="stats">' + stats + '</div><p class="stats-note">' + icon("info") + T("statsNote") + "</p></div></section>" +
+
+      // برامج متاحة للتسجيل
+      '<section class="section"><div class="wrap"><div class="st"><h2>' + T("openTitle") + "</h2><p>" + T("openSub") + '</p></div><div class="filters" role="group" aria-label="' + T("category") + '">' + openChips + '</div><div class="cards" id="homeOpen"></div>' +
+      '<div class="more"><a class="btn btn-outline" href="#programs/open">' + icon("calendar") + T("allOpen") + "</a></div></div></section>" +
+
+      // البرامج التدريبية مصنفة حسب الفئات
+      '<section class="section alt"><div class="wrap"><div class="st"><h2>' + T("progTitle") + "</h2><p>" + T("progSub") + '</p></div><div class="cat-grid">' + catCards + "</div>" +
+      guideCard(true) + "</div></section>" +
 
       '<div class="strip"><div class="wrap"><ul>' +
       '<li><a href="#about/legislation">' + T("strip.laws") + "</a></li>" +
@@ -651,17 +658,6 @@
       '<li><a href="#library/elibrary">' + T("strip.elib") + "</a></li>" +
       '<li><a href="#library/journal">' + T("strip.journal") + "</a></li></ul>" +
       '<a class="contact" href="#contact">' + icon("phone") + "<span>" + T("strip.training") + ' <b dir="ltr">' + I.contact.trainingPhone + "</b></span></a></div></div>" +
-
-      // البرامج التدريبية مصنفة حسب الفئات
-      '<section class="section"><div class="wrap"><div class="st"><h2>' + T("progTitle") + "</h2><p>" + T("progSub") + '</p></div><div class="cat-grid">' + catCards + "</div>" +
-      guideCard(true) + "</div></section>" +
-
-      // برامج متاحة للتسجيل
-      '<section class="section alt"><div class="wrap"><div class="st"><h2>' + T("openTitle") + "</h2><p>" + T("openSub") + '</p></div><div class="filters" role="group" aria-label="' + T("category") + '">' + openChips + '</div><div class="cards" id="homeOpen"></div>' +
-      '<div class="more"><a class="btn btn-outline" href="#programs/open">' + icon("calendar") + T("allOpen") + "</a></div></div></section>" +
-
-      // الإحصائيات (في موضع الخدمات الإلكترونية الملغاة)
-      '<section class="stats-band" aria-labelledby="stT"><div class="wrap"><h2 id="stT">' + T("statsTitle") + '</h2><div class="stats">' + stats + '</div><p class="stats-note">' + icon("info") + T("statsNote") + "</p></div></section>" +
 
       '<section class="section"><div class="wrap"><div class="about-band"><div><div class="st" style="text-align:start;margin-bottom:16px"><h2 style="display:inline-block">' + T("aboutTitle") + "</h2></div><p>" + T("aboutLead") + '</p><div class="vm"><div><b>' + T("vision") + ": </b>" + esc(L(I.vision)) + "</div><div><b>" + T("mission") + ": </b>" + esc(L(I.mission)) + '</div></div><p style="margin-top:18px"><a class="btn btn-outline" href="#about">' + T("moreAbout") + "</a></p></div>" +
       '<div class="about-tiles">' + [["about/board", "users", T("board")], ["about/legislation", "scale", T("legislation")], ["about/values", "heart", T("values")], ["about/org", "list", T("org")]].map(function (x) { return '<a class="about-tile" href="#' + x[0] + '"><span class="ic">' + icon(x[1]) + "</span><b>" + esc(x[2]) + "</b>" + icon("chevL", "dir") + "</a>"; }).join("") + "</div></div></div></section>" +
@@ -675,12 +671,13 @@
     drawArt(main);
     renderHomeOpen();
     countUp(main);
-    // صور حقيقية اختيارية للبانر: slide-1.jpg ... slide-4.jpg في نفس المجلد
+    // صورة اختيارية لكل شريحة: الحقل img في data.js، أو slide-1.jpg ... في نفس المجلد
     $$(".slide", main).forEach(function (sl, i) {
       var img = new Image();
-      img.onload = function () { sl.classList.add("has-photo"); $(".slide-bg", sl).style.backgroundImage = "url('slide-" + (i + 1) + ".jpg')"; var art = $(".slide-art", sl); if (art) art.style.visibility = "hidden"; };
+      var src = (SLIDES[i] && SLIDES[i].img) || ("slide-" + (i + 1) + ".jpg");
+      img.onload = function () { sl.classList.add("has-photo"); $(".slide-bg", sl).style.backgroundImage = "url('" + src + "')"; var art = $(".slide-art", sl); if (art) art.style.visibility = "hidden"; };
       img.onerror = function () { /* لا توجد صورة: تبقى الرسومات */ };
-      img.src = "slide-" + (i + 1) + ".jpg";
+      img.src = src;
     });
     var hero = $(".hero", main), rail = $("#slides");
     hero.addEventListener("keydown", function (e) {
@@ -1054,15 +1051,22 @@
     var elib = D.publications.filter(function (b) { return b.section === "elibrary"; });
     var issues = D.publications.filter(function (b) { return b.section === "journal"; });
     var J = D.journal, E = D.editorial;
+    var upcoming = D.programs.filter(function (p) { return p.sub === "electures" && canReg(p); });
     var pubTypes = []; D.publications.forEach(function (b) { if (b.section === "pubs" && pubTypes.indexOf(b.type) < 0) pubTypes.push(b.type); });
     var typeChips = '<button type="button" class="chip" data-pubtype="" aria-pressed="' + (UI.pubType === "") + '">' + T("all") + "</button>" + pubTypes.map(function (k) { return '<button type="button" class="chip" data-pubtype="' + k + '" aria-pressed="' + (UI.pubType === k) + '">' + esc(L(D.pubTypes[k])) + "</button>"; }).join("");
     var crumbs = [[T("nav.library"), route.a ? "#library" : ""]]; if (route.a) crumbs.push([T("lib." + route.a)]);
     return pageHead(T("libHead"), T("libLead"), crumbs) + withSide(route,
       '<section class="lib-sec">' + secHead("elibrary", T("lib.elibrary"), T("elibP"), '<div class="sec-tools"><label class="sr" for="elQ">' + T("search") + '</label><input type="search" id="elQ" placeholder="' + T("search") + '..." value="' + esc(UI.elibQ) + '"></div>') + '<div class="lib-grid" id="elGrid">' + elib.map(pubCard).join("") + "</div>" + (D.publicationsPending ? '<p class="pend-note">' + icon("info") + T("pendingNote") + "</p>" : "") + "</section>" +
+      // المحاضرات الإلكترونية
+      '<section class="lib-sec">' + secHead("lectures", T("lib.lectures"), T("lecturesP")) +
+      (upcoming.length ? '<h3 class="sub-h">' + T("lecUpcoming") + '</h3><div class="lec-list">' + upcoming.map(function (p) { return '<a class="lec up" href="#program/' + p.id + '"><span class="lec-ic">' + icon("video") + '</span><span class="lec-b"><b>' + esc(L(p.title)) + "</b><small>" + fmtDate(p.start) + " · " + feeLabel(p.fee) + '</small></span><span class="btn btn-primary btn-sm">' + T("register") + "</span></a>"; }).join("") + "</div>" : "") +
+      '<h3 class="sub-h">' + T("lecRecorded") + '</h3><div class="lec-grid">' + (D.lectures || []).map(function (l) { return '<article class="lec-card"><button type="button" class="lec-thumb" data-action="watch" aria-label="' + T("watch") + ": " + esc(L(l.title)) + '">' + icon("video") + '<span class="dur">' + l.mins + " " + T("minutes") + '</span></button><div class="lec-body"><h4>' + esc(L(l.title)) + '</h4><small>' + T("speaker") + ": " + esc(L(l.speaker)) + " · " + fmtDate(l.date) + "</small></div></article>"; }).join("") + "</div>" +
+      (D.lecturesPending ? '<p class="pend-note">' + icon("info") + T("pendingNote") + "</p>" : "") + "</section>" +
       '<section class="lib-sec">' + secHead("journal", T("lib.journal"), "") +
       '<div class="journal"><div class="j-cover" aria-hidden="true"><svg width="44" height="44"><use href="#emb"/></svg><b>' + esc(L(J.name)) + "</b><small>ISSN · " + T("pending") + "</small></div><div><h3>" + esc(L(J.name)) + "</h3><p>" + esc(L(J.about)) + '</p><dl class="j-facts">' + J.facts.map(function (f) { return "<div><dt>" + esc(L(f.k)) + "</dt><dd>" + esc(L(f.v)) + "</dd></div>"; }).join("") + '</dl><div class="modal-actions" style="margin-top:12px"><button type="button" class="btn btn-outline btn-sm" data-action="sim-download">' + icon("file") + T("submitGuide") + "</button>" + (J.pending ? pend() : "") + "</div></div></div>" +
-      "<h3 class=\"sub-h\">" + T("journalIssues") + '</h3><div class="lib-grid">' + issues.map(pubCard).join("") + "</div></section>" +
-      '<section class="lib-sec">' + secHead("editorial", T("lib.editorial"), T("editorialP")) + '<div class="people">' + E.members.map(personCard).join("") + "</div>" + (E.pending ? '<p class="pend-note">' + icon("info") + T("pendingNote") + "</p>" : "") + "</section>" +
+      "<h3 class=\"sub-h\">" + T("journalIssues") + '</h3><div class="lib-grid">' + issues.map(pubCard).join("") + "</div>" +
+      // هيئة التحرير ضمن صفحة المجلة العلمية المحكّمة
+      '<div class="sub-sec" id="sec-editorial"><h3 class="sub-h">' + T("lib.editorial") + '</h3><p class="sec-p">' + T("editorialP") + '</p><div class="people">' + E.members.map(personCard).join("") + "</div>" + (E.pending ? '<p class="pend-note">' + icon("info") + T("pendingNote") + "</p>" : "") + "</div></section>" +
       '<section class="lib-sec">' + secHead("pubs", T("lib.pubs"), T("pubsP")) + '<div class="filters" role="group" aria-label="' + T("pubType") + '">' + typeChips + '</div><div class="lib-grid" id="pubGrid"></div></section>');
   };
   VIEWS.library.mount = function () { renderPubs(); renderElib(); };
@@ -1199,6 +1203,7 @@
       case "open-pub": e.preventDefault(); openPub(id); break;
       case "open-news": e.preventDefault(); openNews(id); break;
       case "close-modal": closeModal(); break;
+      case "watch": toast(T("watchSim")); break;
       case "sim-download": toast(T("simDownload"), "warn"); break;
       case "guide": toast(T("guideSoon"), "warn"); break;
       case "demo-link": e.preventDefault(); toast(T("mLinkNote"), "warn"); break;
@@ -1295,7 +1300,11 @@
   $("#modalBackdrop").addEventListener("click", function (e) { if (e.target === this) closeModal(); });
   $("#a11yBtn").addEventListener("click", function () { var p = $("#a11yPanel"); p.hidden = !p.hidden; this.setAttribute("aria-expanded", String(!p.hidden)); });
   $("#toTop").addEventListener("click", function () { window.scrollTo({ top: 0, behavior: S.nomotion ? "auto" : "smooth" }); $("#main").focus({ preventScroll: true }); });
-  window.addEventListener("scroll", function () { $("#toTop").hidden = window.scrollY < 500; }, { passive: true });
+  function onScroll() { $("#toTop").hidden = window.scrollY < 500; document.body.classList.toggle("scrolled", window.scrollY > 8); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  function setHdrH() { var h = $(".site-header"); if (h) document.documentElement.style.setProperty("--hdr-h", h.offsetHeight + "px"); }
+  window.addEventListener("resize", setHdrH); setHdrH(); onScroll();
+  $("#bbMenu").addEventListener("click", function () { openDrawer(true); });
   window.addEventListener("hashchange", function () {
     // عند الانتقال إلى برنامج آخر أو العودة إلى نموذج مكتمل، يبدأ تسجيل جديد
     var r = parseRoute();

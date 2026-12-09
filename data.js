@@ -10,6 +10,17 @@
 
 window.PORTAL_DATA = {
 
+  /* ---------- الشريط الإعلاني الرئيسي (قابل للإدارة) ----------
+     كل شريحة: active (إظهار/إخفاء)، img (صورة اختيارية بدل الرسم، مثل slide-1.jpg)،
+     art (رسم توضيحي)، l1..l3 والنص p، وزرّان c1/c2 [رابط، نص].
+     يُضاف أو يُحذف أو يُعاد ترتيب الشرائح هنا فقط، وفي APEX من جدول JLSI_SLIDES. */
+  slides: [
+    { active: true, img: "", art: "hero", l1: { ar: "يعلن معهد الدراسات القضائية والقانونية", en: "The Judicial & Legal Studies Institute announces" }, l2: { ar: "الخطة التدريبية 2027", en: "The 2027 Training Plan" }, l3: { ar: "برامج مصنفة لكل فئة من فئات المنظومة العدلية", en: "Programmes for every group in the justice sector" }, p: { ar: "برامج لأعضاء السلطة القضائية والمحامين والمهن القانونية والباحثين والضبطية القضائية، وبرامج توعوية للمجتمع.", en: "Programmes for the judiciary, lawyers, legal professions, researchers and law enforcement, plus public awareness programmes." }, c1: ["#programs/guide", { ar: "دليل الخطة السنوية 2027", en: "2027 Annual Plan Guide" }], c2: ["#programs/open", { ar: "برامج متاحة للتسجيل", en: "Open for registration" }] },
+    { active: true, img: "", art: "community", l1: { ar: "التسجيل مفتوح", en: "Registration is open" }, l2: { ar: "البرنامج التدريبي الأساسي للمحامين", en: "Professional Legal Practice Course" }, l3: { ar: "PLPC · 180 ساعة · يبدأ 14 فبراير 2027", en: "PLPC · 180 hours · starts 14 February 2027" }, p: { ar: "سجّل وادفع الرسوم إلكترونياً من صفحة البرنامج مباشرة، واحصل على رقم مرجعي وتأكيد على بريدك.", en: "Register and pay online on the programme page, and get a reference number and email confirmation." }, c1: ["#program/P-2709/register", { ar: "سجّل الآن", en: "Register now" }], c2: ["#programs/lawyersBasic", { ar: "برامج المحامين", en: "Lawyers' programmes" }] },
+    { active: true, img: "", art: "judiciary", l1: { ar: "التدريب المستمر", en: "Continuous training" }, l2: { ar: "لأعضاء السلطة القضائية", en: "For members of the judiciary" }, l3: { ar: "القضاة · النيابة العامة", en: "Judges · Public Prosecution" }, p: { ar: "برامج تخصصية تُنفَّذ بالتنسيق مع المجلس الأعلى للقضاء والنيابة العامة.", en: "Specialist programmes arranged with the Supreme Judicial Council and the Public Prosecution." }, c1: ["#programs/judiciary", { ar: "استعرض البرامج", en: "Browse programmes" }], c2: ["#about", { ar: "عن المعهد", en: "About the Institute" }] },
+    { active: true, img: "", art: "officers", l1: { ar: "البرامج التوعوية", en: "Awareness programmes" }, l2: { ar: "محاضرات إلكترونية مجانية", en: "Free online lectures" }, l3: { ar: "حماية المستهلك في التجارة الإلكترونية · 12 يناير", en: "Consumer protection in e-commerce · 12 January" }, p: { ar: "محاضرات وندوات مفتوحة للجمهور، ويصلك رابط المحاضرة على بريدك فور التسجيل.", en: "Open lectures and seminars; the lecture link arrives in your inbox as soon as you register." }, c1: ["#program/P-2717/register", { ar: "سجّل حضورك", en: "Register to attend" }], c2: ["#programs/awareness", { ar: "البرامج التوعوية", en: "Awareness programmes" }] }
+  ],
+
   /* ---------- معلومات المعهد ---------- */
   institute: {
     name: { ar: "معهد الدراسات القضائية والقانونية", en: "Judicial & Legal Studies Institute" },
@@ -383,6 +394,19 @@ window.PORTAL_DATA = {
       { role: { ar: "عضو هيئة التحرير", en: "Editorial board member" } }
     ]
   },
+
+  /* ---------- المحاضرات الإلكترونية (المكتبة والإصدارات) ---------- */
+  lecturesPending: true,
+  lectures: [
+    { id: "L-01", date: "2026-11-10", mins: 58, speaker: { ar: "يُزوَّد من المعهد", en: "To be provided" },
+      title: { ar: "الإثبات الإلكتروني أمام المحاكم", en: "Electronic evidence before the courts" } },
+    { id: "L-02", date: "2026-10-14", mins: 45, speaker: { ar: "يُزوَّد من المعهد", en: "To be provided" },
+      title: { ar: "حقوق المستأجر والمؤجر في القانون البحريني", en: "Landlord and tenant rights under Bahraini law" } },
+    { id: "L-03", date: "2026-09-22", mins: 62, speaker: { ar: "يُزوَّد من المعهد", en: "To be provided" },
+      title: { ar: "مبادئ الوساطة في المنازعات المدنية", en: "Principles of mediation in civil disputes" } },
+    { id: "L-04", date: "2026-08-30", mins: 50, speaker: { ar: "يُزوَّد من المعهد", en: "To be provided" },
+      title: { ar: "التوقيع الإلكتروني والعقود عن بُعد", en: "E-signatures and remote contracts" } }
+  ],
 
   /* ---------- المركز الإعلامي ---------- */
   news: [

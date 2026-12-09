@@ -9,8 +9,8 @@
 <meta name="theme-color" content="#192431">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- الخط العربي المعتمد Avenir Next Arabic (مرخّص) يُضاف بملفاته إلى المجلد، وIBM Plex Sans Arabic بديل مؤقت. الخط الإنجليزي Montserrat. -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;700&family=Montserrat:wght@400;700&display=swap">
+<!-- الخط العربي المعتمد: Tajawal (على غرار موقع مجلس الشورى)، والإنجليزي Montserrat -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Montserrat:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -27,12 +27,23 @@
 <header class="site-header" id="top">
   <span class="proto-tag" data-i18n="protoTag">نموذج أولي · شعارات مؤقتة وبيانات افتراضية</span>
   <div class="wrap">
-    <div class="logos">
+    <div class="logos hdr-row">
       <a class="inst" href="#home" aria-label="الصفحة الرئيسية" data-i18n-aria="homeAria">
         <svg class="inst-emb" width="70" height="70" aria-hidden="true"><use href="#emb"/></svg>
         <span class="rule" aria-hidden="true"></span>
         <span class="txt"><b data-i18n="instName">معهد الدراسات القضائية والقانونية</b><span data-i18n="instAlt">JUDICIAL &amp; LEGAL STUDIES INSTITUTE</span></span>
       </a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي" data-i18n-aria="mainNav">
+          <ul id="mainNav">
+            <li><a href="#home" data-route="home" data-i18n="nav.home">الرئيسية</a></li>
+            <li><button type="button" class="nav-btn" data-mega="about" data-route="about" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.about">عن المعهد</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
+            <li><button type="button" class="nav-btn" data-mega="programs" data-route="programs" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.programs">البرامج التدريبية</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
+            <li><button type="button" class="nav-btn" data-mega="library" data-route="library" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.library">المكتبة والإصدارات</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
+            <li><button type="button" class="nav-btn" data-mega="news" data-route="news" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.news">المركز الإعلامي</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
+            <li><a href="#contact" data-route="contact" data-i18n="nav.contact">تواصل معنا</a></li>
+          </ul>
+        </nav>
+      <button class="burger" id="burgerBtn" type="button" aria-controls="drawer" aria-expanded="false" aria-label="القائمة الجانبية" data-i18n-aria="menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="burger-lbl" data-i18n="menuShort">القائمة</span></button>
       <div class="logos-left">
       <div class="tools">
         <button class="icon-btn" id="searchToggle" type="button" aria-controls="searchPanel" aria-expanded="false" aria-label="البحث" data-i18n-aria="search">
@@ -45,21 +56,6 @@
         <span class="txt"><span data-i18n="kingdom">مملكة البحرين</span><small data-i18n="kingdomAlt">KINGDOM OF BAHRAIN</small></span>
         <svg width="58" height="58" aria-hidden="true"><use href="#gov"/></svg>
       </div>
-      </div>
-    </div>
-    <div class="navrow">
-      <div class="nav-right">
-        <button class="burger" id="burgerBtn" type="button" aria-controls="drawer" aria-expanded="false" aria-label="القائمة الجانبية" data-i18n-aria="menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="burger-lbl" data-i18n="menuShort">القائمة</span></button>
-        <nav class="main-nav" aria-label="التنقل الرئيسي" data-i18n-aria="mainNav">
-          <ul id="mainNav">
-            <li><a href="#home" data-route="home" data-i18n="nav.home">الرئيسية</a></li>
-            <li><button type="button" class="nav-btn" data-mega="about" data-route="about" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.about">عن المعهد</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
-            <li><button type="button" class="nav-btn" data-mega="programs" data-route="programs" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.programs">البرامج التدريبية</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
-            <li><button type="button" class="nav-btn" data-mega="library" data-route="library" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.library">المكتبة والإصدارات</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
-            <li><button type="button" class="nav-btn" data-mega="news" data-route="news" aria-expanded="false" aria-controls="mega"><span data-i18n="nav.news">المركز الإعلامي</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
-            <li><a href="#contact" data-route="contact" data-i18n="nav.contact">تواصل معنا</a></li>
-          </ul>
-        </nav>
       </div>
     </div>
   </div>
@@ -152,7 +148,7 @@
       <ul>
         <li><a href="#programs/guide" data-i18n="f.plan">دليل الخطة السنوية 2027</a></li>
         <li><a href="#programs/open" data-i18n="f.open">برامج متاحة للتسجيل</a></li>
-        <li><a href="#library/elibrary" data-i18n="f.elib">المكتبة الإلكترونية</a></li>
+        <li><a href="#library/elibrary" data-i18n="f.elib">مكتبة المعهد</a></li>
         <li><a href="#library/journal" data-i18n="f.journal">المجلة العلمية المحكّمة</a></li>
         <li><a href="#about/legislation" data-i18n="f.laws">التشريعات</a></li>
         <li><a href="#sitemap" data-i18n="f.sitemap">خريطة الموقع</a></li>
@@ -170,7 +166,7 @@
   <div class="legal">
     <div class="wrap">
       <span data-i18n="f.copy">© 2026 معهد الدراسات القضائية والقانونية — نموذج أولي غير رسمي لأغراض العرض</span>
-      <span class="legal-links"><a href="#sitemap" data-i18n="f.sitemap">خريطة الموقع</a> · <a href="#contact/faq" data-i18n="faq">الأسئلة الشائعة</a> · <span data-i18n="f.updated">آخر تحديث: 8 ديسمبر 2026</span></span>
+      <span class="legal-links"><a href="#sitemap" data-i18n="f.sitemap">خريطة الموقع</a> · <a href="#contact/faq" data-i18n="faq">الأسئلة الشائعة</a> · <span data-i18n="f.updated">آخر تحديث: 9 ديسمبر 2026</span></span>
     </div>
   </div>
 </footer>
@@ -183,6 +179,18 @@
   </div>
 </div>
 
+<!-- شريط القوائم الثابت أسفل الشاشة -->
+<nav class="bottom-bar" id="bottomBar" aria-label="قائمة سريعة" data-i18n-aria="bb.label">
+  <div class="bb-inner">
+    <a href="#home" data-bb="home"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span class="l" data-i18n="bb.home">الرئيسية</span></a>
+    <a href="#programs/open" data-bb="programs/open"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><span class="l" data-i18n="bb.open">برامج متاحة للتسجيل</span><span class="s" data-i18n="bb.openS">التسجيل</span></a>
+    <a href="#programs/guide" data-bb="programs/guide" class="bb-wide"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span class="l" data-i18n="bb.guide">دليل الخطة 2027</span></a>
+    <a href="#library/elibrary" data-bb="library/elibrary"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h13"/></svg><span class="l" data-i18n="bb.lib">مكتبة المعهد</span><span class="s" data-i18n="bb.libS">المكتبة</span></a>
+    <a href="#library/lectures" data-bb="library/lectures" class="bb-wide"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg><span class="l" data-i18n="bb.lec">المحاضرات الإلكترونية</span></a>
+    <a href="#contact" data-bb="contact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="l" data-i18n="bb.contact">تواصل معنا</span></a>
+    <button type="button" id="bbMenu" aria-controls="drawer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="l" data-i18n="bb.menu">القائمة</span></button>
+  </div>
+</nav>
 <div class="toast-region" id="toasts" role="status" aria-live="polite"></div>
 
 <script src="data.js"></script>

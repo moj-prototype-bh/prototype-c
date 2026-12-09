@@ -4,16 +4,10 @@
    - الأساسية: الكحلي Blue Whale #192431، الأزرق Dull Blue #60707F، الرصاصي Ironside Grey #5E5C60
    - المساندة: البني Dull Brown #85754E، البيج Silk Beige #C2B39C، الرمادي الفاتح Iron Grey #D1D3D4
    - الثانوية (للنصوص والإبراز فقط وبحدود): الأحمر Cardinal #CE0E2D، العنابي Dark Burgundy #7E1416
-   - الخطوط: Avenir Next Arabic للعربية (Bold للعناوين، Light/Regular للنصوص)،
+   - الخطوط: Tajawal للعربية (على غرار موقع مجلس الشورى؛ Bold للعناوين، Regular للنصوص)،
      وMontserrat للإنجليزية (Bold للعناوين، Regular للنصوص).
    التخطيط مستوحى من بنية بوابات المعاهد القضائية الحكومية.
    ===================================================================== */
-
-/* الخط العربي المعتمد (مرخّص): ضع ملفات الخط في المجلد نفسه بهذه الأسماء ليُستخدم تلقائياً،
-   وإلى حين ذلك يُستخدم IBM Plex Sans Arabic بديلاً مؤقتاً. */
-@font-face { font-family: "Avenir Next Arabic"; font-weight: 300; font-display: swap; src: local("Avenir Next Arabic Light"), local("AvenirNextArabic-Light"), url("AvenirNextArabic-Light.woff2") format("woff2"); }
-@font-face { font-family: "Avenir Next Arabic"; font-weight: 400; font-display: swap; src: local("Avenir Next Arabic"), local("AvenirNextArabic-Regular"), url("AvenirNextArabic-Regular.woff2") format("woff2"); }
-@font-face { font-family: "Avenir Next Arabic"; font-weight: 700; font-display: swap; src: local("Avenir Next Arabic Bold"), local("AvenirNextArabic-Bold"), url("AvenirNextArabic-Bold.woff2") format("woff2"); }
 
 :root {
   /* الألوان الأساسية */
@@ -45,8 +39,8 @@
   --info: #60707F;
   --info-l: #EDF0F3;
   --bad: #7E1416;
-  --font-ar: "Montserrat", "Avenir Next Arabic", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
-  --font-en: "Montserrat", "Avenir Next Arabic", "IBM Plex Sans Arabic", "Segoe UI", system-ui, sans-serif;
+  --font-ar: "Tajawal", "Segoe UI", Tahoma, sans-serif;
+  --font-en: "Montserrat", "Tajawal", "Segoe UI", system-ui, sans-serif;
   --display: var(--font-ar);
   --body: var(--font-ar);
   --scale: 1;
@@ -73,7 +67,7 @@ html.nomotion *, html.nomotion *::before, html.nomotion *::after { animation: no
 
 /* ---------- الأساسيات ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { font-size: calc(16px * var(--scale)); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { font-size: calc(15px * var(--scale)); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; font-family: var(--body); color: var(--ink); background: var(--bg);
   line-height: 1.65; font-size: 1rem; overflow-x: hidden;
@@ -1001,16 +995,164 @@ html.hc .f-engage { background: #000; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 
-/* البانر: إبقاء النقاط وزر الإيقاف فوق خانة البحث البارزة */
-.slide-inner { padding-block: 48px 120px; }
-.hero-dots { bottom: 86px; }
-.hero-pause { bottom: 80px; }
+/* البانر الإعلاني: مسافة للنقاط وزر الإيقاف أسفل الشريحة */
+.slide-inner { padding-block: 44px 76px; }
+.hero-dots { bottom: 26px; }
+.hero-pause { bottom: 22px; }
 @media (max-width: 900px) {
-  .slide-inner { padding-block: 34px 96px; }
-  .hero-dots { bottom: 54px; }
-  .hero-pause { bottom: 48px; }
+  .slide-inner { padding-block: 30px 64px; }
+  .hero-dots { bottom: 20px; }
+  .hero-pause { bottom: 16px; }
 }
 @media (max-width: 640px) {
   .form-grid, .methods, .values, .contact-cards, .sitemap, .footer-grid { grid-template-columns: 1fr; }
 }
 @media (min-width: 641px) { .page-main .contact-cards { grid-template-columns: repeat(2, 1fr); } }
+
+/* =====================================================================
+   تعديلات الجولة الرابعة (9 ديسمبر 2026)
+   ===================================================================== */
+
+/* ---------- 1) أحجام نصوص أصغر (مع خط Tajawal) ---------- */
+body { line-height: 1.7; }
+.slide-copy .l1 { font-size: 1.6rem; }
+.slide-copy .l2 { font-size: 2.7rem; font-weight: 800; }
+.slide-copy .l3 { font-size: 1.3rem; }
+.slide-copy .p { font-size: 1.05rem; }
+.st h2 { font-size: 1.85rem; }
+.st p { font-size: .98rem; }
+.page-head h1 { font-size: 1.85rem; }
+.page-head p { font-size: .98rem; }
+.stats-band h2 { font-size: 1.6rem; }
+.stat b { font-size: 2rem; }
+.strip li a, .strip .contact { font-size: .98rem; }
+.panel h2, .sec-h h2 { font-size: 1.2rem; }
+.card h3 { font-size: 1rem; }
+.nw h3 { font-size: 1rem; }
+.btn { font-size: .9rem; }
+
+/* ---------- 2) الترويسة: القائمة الرئيسية بجانب الشعار في صف واحد، وتثبيتها أعلى الشاشة ---------- */
+.site-header { position: sticky; top: 0; transition: box-shadow .25s ease; }
+body.scrolled .site-header { box-shadow: 0 10px 24px -18px rgba(15, 23, 32, .55); }
+.hdr-row { padding-block: 22px 12px; min-height: 96px; justify-content: flex-start; gap: 22px; }
+.hdr-row .inst { flex: none; }
+.inst-emb { width: 56px; height: 56px; }
+.inst .rule { height: 46px; }
+.inst .txt b { font-size: 1.12rem; }
+.inst .txt span { font-size: .64rem; }
+.hdr-row .main-nav { flex: 1; min-width: 0; padding-inline-start: 22px; border-inline-start: 1px solid var(--line); }
+.main-nav ul { justify-content: flex-start; gap: 26px; max-width: none; }
+.main-nav a, .nav-btn { font-size: .92rem; font-weight: 700; }
+.main-nav a::after, .nav-btn::after { bottom: -2px; height: 3px; }
+.hdr-row .burger { display: none; }
+.hdr-row .logos-left { margin-inline-start: auto; gap: 14px; }
+.gov .txt { font-size: .78rem; }
+.gov svg { width: 48px; height: 48px; }
+.proto-tag { font-size: .68rem; }
+[id^="sec-"], #sec-register { scroll-margin-top: calc(var(--hdr-h, 96px) + 14px); }
+.side-nav, .reg-sum { top: calc(var(--hdr-h, 96px) + 16px); }
+.side-nav { max-height: calc(100vh - var(--hdr-h, 96px) - 110px); overflow-y: auto; }
+
+.site-header > .wrap { max-width: 1480px; }
+.hdr-row .gov .txt { display: none; }
+.main-nav ul { gap: 24px; }
+@media (max-width: 1600px) {
+  .hdr-row .gov-rule { display: none; }
+  .hdr-row { gap: 18px; }
+  .hdr-row .main-nav { padding-inline-start: 18px; }
+  .main-nav ul { gap: 20px; }
+}
+@media (max-width: 1400px) {
+  .hdr-row .inst .txt span { display: none; }
+  .inst .txt b { font-size: 1rem; }
+  .inst-emb { width: 48px; height: 48px; }
+  .main-nav ul { gap: 14px; }
+  .main-nav a, .nav-btn { font-size: .86rem; }
+}
+@media (max-width: 1320px) {
+  .hdr-row { gap: 14px; }
+  .hdr-row .main-nav { padding-inline-start: 14px; }
+  .main-nav ul { gap: 12px; }
+  .main-nav a, .nav-btn { font-size: .84rem; }
+  .hdr-row .logos-left { gap: 8px; }
+  .nav-btn .chev { width: 12px; height: 12px; }
+}
+@media (max-width: 1239px) {
+  .hdr-row .main-nav, .mega { display: none; }
+  .hdr-row .burger { display: inline-flex; }
+}
+@media (max-width: 640px) {
+  .hdr-row { padding-block: 26px 8px; min-height: 0; gap: 10px; }
+  .hdr-row .inst { flex: 0 1 auto; min-width: 0; gap: 8px; }
+  .hdr-row .inst .txt b { white-space: normal; line-height: 1.3; }
+  .hdr-row .logos-left { gap: 2px; }
+  .inst-emb { width: 44px; height: 44px; }
+  .inst .txt b { font-size: .95rem; }
+  .hdr-row .burger { display: none; }      /* القائمة متاحة من الشريط السفلي */
+  .gov svg { width: 38px; height: 38px; }
+}
+
+/* ---------- 3) شريط القوائم الثابت أسفل الشاشة ---------- */
+:root { --bb-h: 58px; }
+body { padding-bottom: calc(var(--bb-h) + env(safe-area-inset-bottom, 0px)); }
+.bottom-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; background: var(--primary); color: #fff;
+  border-top: 3px solid var(--accent); box-shadow: 0 -12px 28px -18px rgba(15, 23, 32, .6);
+  padding-bottom: env(safe-area-inset-bottom, 0px); padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
+.bb-inner { max-width: 1280px; margin: 0 auto; display: flex; justify-content: center; align-items: stretch; height: var(--bb-h); }
+.bottom-bar a, .bottom-bar button { flex: 0 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 0 20px; color: #E4E8EC;
+  background: none; border: 0; border-inline-start: 1px solid rgba(255,255,255,.12); font-family: var(--display); font-weight: 500; font-size: .88rem; cursor: pointer; white-space: nowrap; position: relative; }
+.bottom-bar > .bb-inner > :first-child { border-inline-start: 0; }
+.bottom-bar svg.i { width: 19px; height: 19px; color: var(--accent); }
+.bottom-bar .s { display: none; }
+.bottom-bar a:hover, .bottom-bar button:hover { background: rgba(255,255,255,.07); color: #fff; }
+.bottom-bar [aria-current="page"] { color: #fff; background: rgba(255,255,255,.1); }
+.bottom-bar [aria-current="page"]::before { content: ""; position: absolute; top: -3px; inset-inline: 18%; height: 3px; background: #fff; }
+.bottom-bar :focus-visible { outline-offset: -4px; }
+html.hc .bottom-bar { background: #000; border-top-color: #fff; }
+.totop { bottom: calc(var(--bb-h) + 18px + env(safe-area-inset-bottom, 0px)); }
+.toast-region { bottom: calc(var(--bb-h) + 16px + env(safe-area-inset-bottom, 0px)); }
+@media (max-width: 1100px) {
+  .bottom-bar .bb-wide { display: none; }
+}
+@media (max-width: 760px) {
+  :root { --bb-h: 62px; }
+  .bb-inner { justify-content: space-around; }
+  .bottom-bar a, .bottom-bar button { flex: 1 1 0; flex-direction: column; gap: 3px; padding: 6px 2px; font-size: .7rem; border: 0; min-width: 0; }
+  .bottom-bar .l { overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .bottom-bar a:has(.s) .l { display: none; }
+  .bottom-bar .s { display: block; }
+  .bottom-bar svg.i { width: 21px; height: 21px; }
+}
+@media (max-width: 640px) {
+  .a11y-fab { bottom: calc(var(--bb-h) + 74px + env(safe-area-inset-bottom, 0px)); }
+  .a11y-panel { bottom: calc(var(--bb-h) + 130px + env(safe-area-inset-bottom, 0px)); }
+}
+@media print { .bottom-bar { display: none; } body { padding-bottom: 0; } .site-header { position: static; } }
+
+/* ---------- 4) الرئيسية: الإحصائيات بعد الشريط الإعلاني مباشرة ---------- */
+.hero + .stats-band { border-top: 3px solid var(--accent); padding-block: 40px 34px; }
+.stats-band h2 { margin-bottom: 20px; }
+
+/* ---------- 5) المحاضرات الإلكترونية وهيئة التحرير ضمن المجلة ---------- */
+.sub-sec { margin-top: 30px; padding-top: 6px; border-top: 1px solid var(--line); }
+.lec-list { display: grid; gap: 10px; }
+.lec.up { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); }
+.lec.up:hover { border-color: var(--primary-m); }
+.lec-ic { width: 42px; height: 42px; border-radius: 50%; background: var(--primary-l); color: var(--primary); display: grid; place-items: center; flex: none; }
+.lec-b { flex: 1; min-width: 0; }
+.lec-b b { display: block; font-size: .95rem; }
+.lec-b small { color: var(--muted); font-size: .8rem; }
+.lec-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
+.lec-card { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--bg); }
+.lec-thumb { width: 100%; aspect-ratio: 16 / 9; border: 0; cursor: pointer; display: grid; place-items: center; position: relative; color: #fff;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-m) 100%); }
+.lec-thumb svg.i { width: 38px; height: 38px; padding: 9px; box-sizing: content-box; border-radius: 50%; background: rgba(255,255,255,.14); border: 1.5px solid var(--accent); transition: transform .2s ease; }
+.lec-thumb:hover svg.i { transform: scale(1.08); }
+.lec-thumb .dur { position: absolute; bottom: 8px; inset-inline-end: 8px; background: rgba(0,0,0,.45); font-size: .72rem; padding: 1px 8px; border-radius: 3px; }
+.lec-body { padding: 12px 14px 14px; }
+.lec-body h4 { font-size: .92rem; line-height: 1.5; margin-bottom: 4px; }
+.lec-body small { color: var(--muted); font-size: .78rem; }
+@media (max-width: 640px) { .lec.up { flex-wrap: wrap; } .lec.up .btn { width: 100%; } }
+
+/* التركيز البرمجي على القسم المستهدف لا يرسم إطاراً */
+[tabindex="-1"]:focus { outline: none; }
