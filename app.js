@@ -669,7 +669,13 @@
 
       '<section class="section"><div class="wrap"><div class="st"><h2>' + T("newsTitle") + '</h2></div><div class="news">' + news + '</div><div class="more"><a class="btn btn-outline" href="#news">' + T("allNews") + "</a></div></div></section>";
   };
+  function fitHero() {
+    var sb = $(".hero + .stats-band");
+    if (sb) document.documentElement.style.setProperty("--stats-h", sb.offsetHeight + "px");
+  }
+  window.addEventListener("resize", function () { requestAnimationFrame(fitHero); });
   VIEWS.home.mount = function (main) {
+    fitHero(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHero);
     drawArt(main);
     renderHomeOpen();
     countUp(main);

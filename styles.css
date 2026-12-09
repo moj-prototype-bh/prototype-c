@@ -1169,3 +1169,27 @@ html[lang="en"] .main-nav a, html[lang="en"] .nav-btn { font-size: .8rem; font-w
   .hdr-row .inst { flex: 0 1 auto; min-width: 0; }
   .hdr-row .inst .txt b { white-space: normal; }
 }
+
+/* الشريط الإعلاني أقصر بحيث يظهر «المعهد في أرقام» كاملاً في الشاشة الأولى
+   (--stats-h يقيسه app.js من ارتفاع شريط الإحصائيات الفعلي) */
+@media (min-width: 901px) {
+  .hero { --hero-h: clamp(330px, calc(100vh - var(--hdr-h, 96px) - var(--bb-h, 58px) - 3px - var(--stats-h, 290px) - 4px), 560px); }
+  .slide { min-height: var(--hero-h); height: var(--hero-h); }
+  .slide-inner { padding-block: 24px 54px; }
+  .slide-art { max-width: min(440px, calc(var(--hero-h) - 70px)); }
+  .slide-copy .l1 { font-size: 1.35rem; }
+  .slide-copy .l2 { font-size: 2.35rem; margin: 2px 0; }
+  .slide-copy .l3 { font-size: 1.15rem; }
+  .slide-copy .p { font-size: .98rem; margin-top: 12px; }
+  .slide-copy .ctas { margin-top: 18px; }
+  .hero-dots { bottom: 18px; }
+  .hero-pause { bottom: 14px; }
+  .hero + .stats-band { padding-block: 26px 22px; }
+  .hero + .stats-band h2 { font-size: 1.4rem; margin-bottom: 12px; }
+  .hero + .stats-band .stat { padding-block: 10px; }
+  .hero + .stats-band .stat .ic { width: 42px; height: 42px; }
+  .hero + .stats-band .stat b { font-size: 1.8rem; }
+  .hero + .stats-band .stats-note { margin-top: 10px; }
+}
+/* زر إيقاف العرض في الجهة المقابلة لزر إمكانية الوصول */
+.hero-pause { inset-inline-start: auto; inset-inline-end: 20px; }
