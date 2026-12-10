@@ -1354,3 +1354,7 @@ html.hc .stats-panel, html.hc .ns { background: #000; border: 1px solid #fff; }
   .hdr-row .burger { padding: 0 10px; }
 }
 .site-header.badge-compact .platform-soon .ps-ic { width: 30px; height: 30px; }
+/* أخبار المعهد و«المعهد في أرقام» بعرض الصفحة كاملاً، لكلٍّ منهما نصفها */
+.home-split > .wrap.split-grid { max-width: none; grid-template-columns: 1fr 1fr; gap: 20px; padding-inline: max(28px, env(safe-area-inset-left, 0px)); }
+.home-split .ns-slide { grid-template-columns: 48% 1fr; }
+@media (max-width: 900px) { .home-split > .wrap.split-grid { grid-template-columns: 1fr; padding-inline: 16px; } .home-split .ns-slide { grid-template-columns: 1fr; } }
