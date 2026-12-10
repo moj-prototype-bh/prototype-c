@@ -325,6 +325,7 @@
     chart: '<path d="M3 21h18M6 17V10M11 17V6M16 17v-4M21 17V8"/>',
     link: '<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>',
     instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/>',
+    youtube: '<rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z"/>',
     linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>'
   };
   function icon(n, cls) { return '<svg class="i ' + (cls || "") + '" viewBox="0 0 24 24" aria-hidden="true">' + (IC[n] || IC.info) + "</svg>"; }
@@ -488,7 +489,7 @@
   /* التذييل والشريط الاجتماعي */
   function socialLinks() {
     var s = D.institute.social;
-    return [["instagram", "Instagram", s.instagram], ["linkedin", "LinkedIn", s.linkedin]];
+    return [["instagram", "Instagram", s.instagram], ["youtube", "YouTube", s.youtube], ["linkedin", "LinkedIn", s.linkedin]].filter(function (x) { return x[2]; });
   }
   function renderFooter() {
     var c = D.institute.contact;

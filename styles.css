@@ -1358,3 +1358,10 @@ html.hc .stats-panel, html.hc .ns { background: #000; border: 1px solid #fff; }
 .home-split > .wrap.split-grid { max-width: none; grid-template-columns: 1fr 1fr; gap: 20px; padding-inline: max(28px, env(safe-area-inset-left, 0px)); }
 .home-split .ns-slide { grid-template-columns: 48% 1fr; }
 @media (max-width: 900px) { .home-split > .wrap.split-grid { grid-template-columns: 1fr; padding-inline: 16px; } .home-split .ns-slide { grid-template-columns: 1fr; } }
+/* أيقونات التواصل الاجتماعي الجانبية ظاهرة على الجوال أيضاً */
+@media (max-width: 640px) {
+  .social-bar { display: flex; top: auto; bottom: calc(var(--bb-h) + 128px + env(safe-area-inset-bottom, 0px)); border-radius: 8px 0 0 8px; overflow: hidden; }
+  .social-bar a { width: 38px; height: 36px; }
+  .social-bar svg.i { width: 18px; height: 18px; }
+  .a11y-panel { z-index: 46; }
+}

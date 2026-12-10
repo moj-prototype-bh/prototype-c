@@ -107,9 +107,10 @@ window.PORTAL_DATA = {
       hours: { ar: "الأحد – الخميس (ساعات العمل تُزوَّد من المعهد)", en: "Sunday – Thursday (working hours to be provided)" }
     },
     social: {
-      instagram: "https://www.instagram.com/",
-      linkedin: "https://www.linkedin.com/",
-      pending: true
+      instagram: "https://www.instagram.com/jlsi_bh/?hl=ar",
+      youtube: "https://www.youtube.com/@jlsi_bh",
+      linkedin: "https://www.linkedin.com/in/jlsi/?locale=ar",
+      pending: false
     },
     related: [
       { name: { ar: "المجلس الأعلى للقضاء", en: "Supreme Judicial Council" }, url: "https://www.sjc.bh" },
