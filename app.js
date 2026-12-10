@@ -34,7 +34,7 @@
       social: "حسابات المعهد في التواصل الاجتماعي", toTop: "العودة إلى الأعلى",
       "f.quick": "روابط سريعة", "f.plan": "دليل الخطة السنوية 2027", "f.open": "برامج متاحة للتسجيل", "f.elib": "مكتبة المعهد", "f.journal": "المجلة العلمية المحكّمة",
       "f.laws": "التشريعات", "f.sitemap": "خريطة الموقع", "f.programs": "البرامج التدريبية", "f.related": "جهات ذات صلة",
-      "f.copy": "© 2026 معهد الدراسات القضائية والقانونية — نموذج أولي غير رسمي لأغراض العرض", "f.updated": "آخر تحديث: 9 ديسمبر 2026",
+      "f.copy": "© 2026 معهد الدراسات القضائية والقانونية — نموذج أولي غير رسمي لأغراض العرض", "f.updated": "آخر تحديث: 10 ديسمبر 2026",
       "f.newsletter": "اشترك في القائمة البريدية للمعهد", "f.newsletterP": "تصلك مواعيد البرامج الجديدة والإصدارات والفعاليات على بريدك.", subscribe: "اشتراك", emailPh: "name@example.com",
       subscribed: "تم الاشتراك بنجاح. ستصلك رسالة تأكيد على", "f.survey": "استبيان الرأي", "f.surveyP": "شاركنا رأيك في برامج المعهد وموقعه",
       "f.report": "التقرير السنوي للمعهد", "f.reportP": "حصيلة البرامج والمؤشرات والإنجازات", "f.follow": "تابعونا",
@@ -49,6 +49,8 @@
       guideTitle: "دليل الخطة السنوية لعام 2027", guideP: "الدليل الشامل لبرامج المعهد التدريبية لعام 2027: الفئات المستهدفة، والمواعيد، والرسوم، وشروط الالتحاق.",
       guideBtn: "تحميل الدليل (PDF)", guideSoon: "سيُتاح دليل الخطة السنوية 2027 للتحميل فور تزويد المعهد به.",
       openTitle: "برامج متاحة للتسجيل", openSub: "سجّل وادفع الرسوم إلكترونياً من صفحة البرنامج مباشرة، دون حساب أو كلمة مرور", allCats: "كل الفئات", allOpen: "كل البرامج المتاحة",
+      platform: "المنصة الوطنية للتدريب القضائي والقانوني", platformL1: "المنصة الوطنية", platformL2: "للتدريب القضائي والقانوني", platformNote: "ستُتاح المنصة عند إطلاقها.", soonTag: "قريباً",
+      groupsTitle: "برامج التأهيل والتدريب", groupsSub: "اختر الفئة لعرض برامجها في خطة 2027", nsTitle: "أخبار المعهد", readMore: "اقرأ المزيد", nsPause: "إيقاف الأخبار", nsPlay: "تشغيل الأخبار",
       statsTitle: "المعهد في أرقام", statsNote: "أرقام مؤقتة إلى حين تزويدنا بالإحصائيات الفعلية من المعهد.",
       aboutTitle: "عن المعهد", aboutLead: "جهة وطنية تُعنى بتأهيل وتدريب أعضاء السلطة القضائية والمحامين وأصحاب المهن القانونية، ودعم البحث القانوني، ونشر الثقافة القانونية في المجتمع البحريني.",
       vision: "الرؤية", mission: "الرسالة", moreAbout: "تعرّف على المعهد",
@@ -140,7 +142,7 @@
       social: "Institute social media", toTop: "Back to top",
       "f.quick": "Quick links", "f.plan": "2027 Annual Plan Guide", "f.open": "Programmes open for registration", "f.elib": "Institute Library", "f.journal": "Peer-reviewed journal",
       "f.laws": "Legislation", "f.sitemap": "Sitemap", "f.programs": "Training programmes", "f.related": "Related entities",
-      "f.copy": "© 2026 Judicial & Legal Studies Institute — unofficial prototype for demonstration", "f.updated": "Last updated: 9 December 2026",
+      "f.copy": "© 2026 Judicial & Legal Studies Institute — unofficial prototype for demonstration", "f.updated": "Last updated: 10 December 2026",
       "f.newsletter": "Join the Institute mailing list", "f.newsletterP": "Get new programme dates, publications and events by email.", subscribe: "Subscribe", emailPh: "name@example.com",
       subscribed: "Subscribed. A confirmation email is on its way to", "f.survey": "Feedback survey", "f.surveyP": "Tell us what you think of our programmes and website",
       "f.report": "Institute annual report", "f.reportP": "Programmes, indicators and achievements", "f.follow": "Follow us",
@@ -154,6 +156,8 @@
       guideTitle: "2027 Annual Plan Guide", guideP: "The complete guide to the Institute's 2027 training programmes: target groups, dates, fees and admission requirements.",
       guideBtn: "Download the guide (PDF)", guideSoon: "The 2027 Annual Plan Guide will be available to download once the Institute provides it.",
       openTitle: "Programmes Open for Registration", openSub: "Register and pay online straight from the programme page — no account or password needed", allCats: "All categories", allOpen: "All open programmes",
+      platform: "National Judicial & Legal Training Platform", platformL1: "National Training", platformL2: "Platform", platformNote: "The platform will be available at launch.", soonTag: "Coming soon",
+      groupsTitle: "Qualification & Training Programmes", groupsSub: "Choose a group to see its 2027 programmes", nsTitle: "Institute News", readMore: "Read more", nsPause: "Pause news", nsPlay: "Play news",
       statsTitle: "The Institute in Numbers", statsNote: "Temporary figures until the Institute provides its actual statistics.",
       aboutTitle: "About the Institute", aboutLead: "A national body that trains members of the judiciary, lawyers and legal professionals, supports legal research and spreads legal awareness in Bahraini society.",
       vision: "Vision", mission: "Mission", moreAbout: "Discover the Institute",
@@ -279,6 +283,7 @@
 
   /* أيقونات خطية بسيطة */
   var IC = {
+    laptop: '<rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20M9 9.5l2 2 4-4"/>',
     scale: '<path d="M12 3v18M7 21h10M4 7h16"/><path d="M4 7l-3 6a3.5 3.5 0 0 0 6 0z"/><path d="M20 7l-3 6a3.5 3.5 0 0 0 6 0z"/>',
     award: '<circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/>',
     lightbulb: '<path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/>',
@@ -394,7 +399,8 @@
     return '<aside class="side-nav" aria-label="' + T("sideNav") + '"><details class="sn-wrap" id="snWrap" open><summary class="sn-toggle">' + icon("list") + '<span>' + T("menu") + (curGroup ? ": " + esc(curGroup.t) : "") + '</span></summary><nav class="sn-body">' + groups + "</nav></details></aside>";
   }
   function renderDrawer() {
-    $("#drawerBody").innerHTML = '<section><ul><li><a href="#home">' + T("nav.home") + "</a></li></ul></section>" + siteGroups().map(function (g) {
+    $("#drawerBody").innerHTML = '<div class="drawer-platform" role="note">' + icon("laptop") + "<span><b>" + T("platform") + '</b><em class="soon-tag">' + T("soonTag") + "</em></span></div>" +
+      '<section><ul><li><a href="#home">' + T("nav.home") + "</a></li></ul></section>" + siteGroups().map(function (g) {
       return "<section><h3>" + esc(g.t) + "</h3><ul>" + g.items.map(function (i) { return '<li><a href="#' + i[0] + '">' + esc(i[1]) + "</a></li>"; }).join("") + "</ul></section>";
     }).join("");
   }
@@ -606,10 +612,12 @@
   /* محتوى الشريط الإعلاني يُدار من data.js (slides) — في APEX: جدول JLSI_SLIDES */
   var SLIDES = (D.slides || []).filter(function (s) { return s.active !== false; });
   var slideTimer = null, slidePaused = false, curIdx = 0, SLIDE_MS = 6500;
-  function stopSlides() { if (slideTimer) { clearInterval(slideTimer); slideTimer = null; } }
+  function stopSlides() { if (slideTimer) { clearInterval(slideTimer); slideTimer = null; } if (typeof stopNews === "function") stopNews(); }
   function wavesSvg() {
     return '<svg class="waves" viewBox="0 0 1366 600" preserveAspectRatio="none" aria-hidden="true"><path d="M0 440 C 300 330, 620 610, 1366 400 L1366 600 L0 600Z" fill="#60707F" opacity=".35"/><path d="M0 505 C 380 400, 700 620, 1366 485 L1366 600 L0 600Z" fill="#8794A0" opacity=".28"/><path d="M0 560 C 420 505, 820 650, 1366 560 L1366 600 L0 600Z" fill="#C2B39C" opacity=".25"/></svg>';
   }
+  function groupById(id) { var g = null; (D.groups || []).forEach(function (x) { if (x.id === id) g = x; }); return g; }
+  function groupHref(g) { return g.cats.length === 1 ? "#programs/" + g.cats[0] : "#programs/group/" + g.id; }
   function openPrograms() { return D.programs.filter(canReg).sort(function (a, b) { return a.start < b.start ? -1 : 1; }); }
   VIEWS.home = function () {
     var slides = SLIDES.map(function (s, i) {
@@ -633,6 +641,7 @@
     var openChips = '<button type="button" class="chip" data-home-cat="" aria-pressed="' + (UI.homeCat === "") + '">' + T("allCats") + "</button>" + openCats.map(function (id) { return '<button type="button" class="chip" data-home-cat="' + id + '" aria-pressed="' + (UI.homeCat === id) + '">' + esc(L(cat(id).short)) + "</button>"; }).join("");
     var stats = I.stats.map(function (s) { return '<div class="stat"><span class="ic">' + icon(s.icon) + '</span><b class="num" data-count="' + s.n + '" data-pre="' + s.pre + '">' + s.pre + s.n.toLocaleString("en-US") + "</b><span>" + esc(L(s.t)) + "</span></div>"; }).join("");
     var pubs = D.publications.slice(0, 10).map(pubCard).join("");
+    var nsItems = D.news.slice().sort(function (a, b) { return b.date < a.date ? -1 : 1; }).slice(0, 6);
     var news = D.news.slice().sort(function (a, b) { return b.date < a.date ? -1 : 1; }).filter(function (n) { return n.date <= "2026-12-31"; }).slice(0, 3).map(newsCard).join("");
     
     return '<section class="hero' + (slidePaused || S.nomotion ? " paused" : "") + '" aria-roledescription="carousel" aria-label="' + T("nav.home") + '" style="--slide-ms:' + SLIDE_MS + 'ms">' +
@@ -642,16 +651,29 @@
       '<div class="hero-dots" role="group">' + SLIDES.map(function (s, i) { return '<button type="button" data-dot="' + i + '" aria-label="' + T("slide") + " " + (i + 1) + '"' + (i === curIdx ? ' aria-current="true"' : "") + "></button>"; }).join("") + "</div>" +
       '<button type="button" class="hero-pause" id="slidePause">' + (slidePaused || S.nomotion ? T("play") : T("pause")) + "</button></section>" +
 
-      // الإحصائيات مباشرة بعد الشريط الإعلاني
-      '<section class="stats-band" aria-labelledby="stT"><div class="wrap"><h2 id="stT">' + T("statsTitle") + '</h2><div class="stats">' + stats + '</div><p class="stats-note">' + icon("info") + T("statsNote") + "</p></div></section>" +
+      // أولاً: أخبار المعهد (شاشة متحركة) بجانب «المعهد في أرقام»
+      '<section class="home-split" aria-label="' + T("nsTitle") + " · " + T("statsTitle") + '"><div class="wrap split-grid">' +
+      '<div class="ns" id="newsShow" aria-roledescription="carousel" aria-labelledby="nsT"><div class="ns-head"><h2 id="nsT">' + T("nsTitle") + '</h2><a class="ns-all" href="#news">' + T("allNews") + icon("chevL", "dir") + "</a></div>" +
+      '<div class="ns-stage" tabindex="0">' + nsItems.map(function (n, i) {
+        var d = new Date(n.date + "T00:00:00");
+        return '<article class="ns-slide' + (i === 0 ? " active" : "") + '" role="group" aria-roledescription="slide" aria-label="' + (i + 1) + " / " + nsItems.length + '"' + (i === 0 ? "" : ' aria-hidden="true"') + '>' +
+          '<div class="ns-im"><svg viewBox="0 0 480 300" data-news="' + n.img + '" aria-hidden="true"></svg><span class="ns-date num">' + String(d.getDate()).padStart(2, "0") + "<small>" + fmtDate(n.date, { month: "long", year: "numeric" }) + "</small></span></div>" +
+          '<div class="ns-txt"><span class="ns-kind">' + (n.kind === "event" ? T("kindEvent") : T("kindNews")) + "</span><h3>" + esc(L(n.title)) + "</h3><p>" + esc(L(n.body)) + '</p><button type="button" class="btn-link" data-action="open-news" data-id="' + n.id + '">' + T("readMore") + icon("chevL", "dir") + "</button></div></article>";
+      }).join("") + '<div class="ns-bar" aria-hidden="true"><i></i></div></div>' +
+      '<div class="ns-ctrl"><button type="button" class="icon-btn" data-ns="prev" aria-label="' + T("prev") + '">' + icon("chevR", "dir") + '</button><div class="ns-dots">' + nsItems.map(function (n, i) { return '<button type="button" data-nsdot="' + i + '" aria-label="' + (i + 1) + '"' + (i === 0 ? ' aria-current="true"' : "") + "></button>"; }).join("") + '</div><button type="button" class="icon-btn" data-ns="next" aria-label="' + T("next") + '">' + icon("chevL", "dir") + "</button></div></div>" +
+      '<div class="stats-panel" aria-labelledby="stT"><h2 id="stT">' + T("statsTitle") + '</h2><div class="stats-grid">' + stats + '</div><p class="stats-note">' + icon("info") + T("statsNote") + "</p></div>" +
+      "</div></section>" +
 
-      // برامج متاحة للتسجيل
-      '<section class="section"><div class="wrap"><div class="st"><h2>' + T("openTitle") + "</h2><p>" + T("openSub") + '</p></div><div class="filters" role="group" aria-label="' + T("category") + '">' + openChips + '</div><div class="cards" id="homeOpen"></div>' +
+      // ثانياً: برامج التأهيل والتدريب (أيقونات ثابتة للفئات)
+      '<section class="section groups-sec"><div class="wrap"><div class="st"><h2>' + T("groupsTitle") + "</h2><p>" + T("groupsSub") + '</p></div><div class="grp-grid">' +
+      (D.groups || []).map(function (g) {
+        var n = D.programs.filter(function (p) { return g.cats.indexOf(p.cat) >= 0; }).length;
+        return '<a class="grp" href="' + groupHref(g) + '"><span class="grp-ic">' + icon(g.icon) + "</span><b>" + esc(L(g.t)) + "</b><small>" + n + " " + T("programsN") + "</small></a>";
+      }).join("") + "</div>" + guideCard(true) + "</div></section>" +
+
+      // ثالثاً: برامج متاحة للتسجيل (كما هي، وفق تصنيف برامج المعهد)
+      '<section class="section alt"><div class="wrap"><div class="st"><h2>' + T("openTitle") + "</h2><p>" + T("openSub") + '</p></div><div class="filters" role="group" aria-label="' + T("category") + '">' + openChips + '</div><div class="cards" id="homeOpen"></div>' +
       '<div class="more"><a class="btn btn-outline" href="#programs/open">' + icon("calendar") + T("allOpen") + "</a></div></div></section>" +
-
-      // البرامج التدريبية مصنفة حسب الفئات
-      '<section class="section alt"><div class="wrap"><div class="st"><h2>' + T("progTitle") + "</h2><p>" + T("progSub") + '</p></div><div class="cat-grid">' + catCards + "</div>" +
-      guideCard(true) + "</div></section>" +
 
       '<div class="strip"><div class="wrap"><ul>' +
       '<li><a href="#about/legislation">' + T("strip.laws") + "</a></li>" +
@@ -665,18 +687,53 @@
       '<div class="about-tiles">' + [["about/board", "users", T("board")], ["about/legislation", "scale", T("legislation")], ["about/values", "heart", T("values")], ["about/org", "list", T("org")]].map(function (x) { return '<a class="about-tile" href="#' + x[0] + '"><span class="ic">' + icon(x[1]) + "</span><b>" + esc(x[2]) + "</b>" + icon("chevL", "dir") + "</a>"; }).join("") + "</div></div></div></section>" +
 
       '<section class="section alt"><div class="wrap"><div class="st"><h2>' + T("pubsTitle") + '</h2></div><div class="pubs" id="pubRail" tabindex="0" aria-label="' + T("pubsTitle") + '">' + pubs + "</div>" +
-      '<div class="carousel-nav"><button type="button" class="icon-btn" data-rail="-1" aria-label="' + T("prev") + '">' + icon("chevL") + '</button><a class="btn btn-outline btn-sm" href="#library">' + T("allPubs") + '</a><button type="button" class="icon-btn" data-rail="1" aria-label="' + T("next") + '">' + icon("chevR") + "</button></div></div></section>" +
-
-      '<section class="section"><div class="wrap"><div class="st"><h2>' + T("newsTitle") + '</h2></div><div class="news">' + news + '</div><div class="more"><a class="btn btn-outline" href="#news">' + T("allNews") + "</a></div></div></section>";
+      '<div class="carousel-nav"><button type="button" class="icon-btn" data-rail="-1" aria-label="' + T("prev") + '">' + icon("chevL") + '</button><a class="btn btn-outline btn-sm" href="#library">' + T("allPubs") + '</a><button type="button" class="icon-btn" data-rail="1" aria-label="' + T("next") + '">' + icon("chevR") + "</button></div></div></section>";
   };
+  var nsIdx = 0, nsTimer = null, nsHold = false, NS_MS = 5500;
+  function stopNews() { if (nsTimer) { clearInterval(nsTimer); nsTimer = null; } }
+  function goNews(i, manual) {
+    var box = $("#newsShow"); if (!box) return;
+    var sl = $$(".ns-slide", box), n = sl.length; if (!n) return;
+    i = (i + n) % n;
+    sl.forEach(function (s, k) { var on = k === i; s.classList.toggle("active", on); if (on) s.removeAttribute("aria-hidden"); else s.setAttribute("aria-hidden", "true"); });
+    $$(".ns-dots button", box).forEach(function (b, k) { if (k === i) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
+    var bar = $(".ns-bar i", box); if (bar) { bar.style.animation = "none"; void bar.offsetWidth; bar.style.animation = ""; }
+    nsIdx = i; if (manual) startNews();
+  }
+  function startNews() {
+    stopNews(); var box = $("#newsShow"); if (!box) return;
+    box.classList.toggle("held", !!(nsHold || S.nomotion));
+    if (S.nomotion) return;
+    nsTimer = setInterval(function () { if (!$("#newsShow") || document.hidden || nsHold) return; goNews(nsIdx + 1); }, NS_MS);
+  }
+  function mountNews(main) {
+    var box = $("#newsShow", main); if (!box) return;
+    nsIdx = 0; box.style.setProperty("--ns-ms", NS_MS + "ms");
+    box.addEventListener("mouseenter", function () { nsHold = true; box.classList.add("held"); });
+    box.addEventListener("mouseleave", function () { nsHold = false; box.classList.remove("held"); goNews(nsIdx, true); });
+    box.addEventListener("focusin", function () { nsHold = true; box.classList.add("held"); });
+    box.addEventListener("focusout", function () { nsHold = false; box.classList.remove("held"); });
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-ns]"); if (b) { var fwd = b.getAttribute("data-ns") === "next"; goNews(nsIdx + (fwd ? 1 : -1), true); return; }
+      var d = e.target.closest("[data-nsdot]"); if (d) goNews(+d.getAttribute("data-nsdot"), true);
+    });
+    $(".ns-stage", box).addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); var fwd = (e.key === "ArrowLeft") === (document.documentElement.dir === "rtl"); goNews(nsIdx + (fwd ? 1 : -1), true); }
+    });
+    var sx = null; var st = $(".ns-stage", box);
+    st.addEventListener("pointerdown", function (e) { sx = e.clientX; });
+    st.addEventListener("pointerup", function (e) { if (sx === null) return; var dx = e.clientX - sx; sx = null; if (Math.abs(dx) > 50) { var fwd = (dx > 0) === (document.documentElement.dir === "rtl"); goNews(nsIdx + (fwd ? 1 : -1), true); } });
+    startNews();
+  }
   function fitHero() {
-    var sb = $(".hero + .stats-band");
+    var sb = $(".hero + .home-split");
     if (sb) document.documentElement.style.setProperty("--stats-h", sb.offsetHeight + "px");
   }
   window.addEventListener("resize", function () { requestAnimationFrame(fitHero); });
   VIEWS.home.mount = function (main) {
     fitHero(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHero);
     drawArt(main);
+    mountNews(main);
     renderHomeOpen();
     countUp(main);
     // صورة اختيارية لكل شريحة: الحقل img في data.js، أو slide-1.jpg ... في نفس المجلد
@@ -779,7 +836,9 @@
   var progRoute = { cat: "", sub: "" };
   VIEWS.programs = function (route) {
     var a = route.a;
+    var grp = a === "group" ? groupById(route.b) : null;
     if (a === "open") { UI.progFilter.openOnly = true; progRoute = { cat: "", sub: "" }; }
+    else if (grp) progRoute = { cat: "", sub: "", group: grp.id };
     else if (a && cat(a)) progRoute = { cat: a, sub: route.b };
     else progRoute = { cat: "", sub: "" };
     var f = UI.progFilter, c = cat(progRoute.cat);
@@ -787,8 +846,8 @@
     var catChips = '<a class="chip" href="#programs" aria-pressed="' + (!progRoute.cat) + '">' + T("allCats") + "</a>" + D.categories.map(function (k) { return '<a class="chip" href="#programs/' + k.id + '" aria-pressed="' + (progRoute.cat === k.id) + '">' + esc(L(k.short)) + "</a>"; }).join("");
     var subChips = c && c.subs.length ? '<div class="filters sub-chips" role="group">' + '<a class="chip sm" href="#programs/' + c.id + '" aria-pressed="' + (!progRoute.sub) + '">' + T("all") + "</a>" + c.subs.map(function (s) { return '<a class="chip sm" href="#programs/' + c.id + "/" + s.id + '" aria-pressed="' + (progRoute.sub === s.id) + '">' + esc(L(s.t)) + "</a>"; }).join("") + "</div>" : "";
     var notice = c && c.viewOnly ? '<div class="notice ro">' + icon("eye") + "<div><b>" + T("roNoticeT") + "</b><p>" + T("roNotice") + "</p></div></div>" : "";
-    var title = c ? L(c.t) : T("programsHead");
-    var crumbs = c ? [[T("nav.programs"), "#programs"], [L(c.short)]] : [[T("nav.programs")]];
+    var title = c ? L(c.t) : grp ? L(grp.t) : T("programsHead");
+    var crumbs = c ? [[T("nav.programs"), "#programs"], [L(c.short)]] : grp ? [[T("nav.programs"), "#programs"], [L(grp.t)]] : [[T("nav.programs")]];
     return pageHead(title, T("programsLead"), crumbs) + withSide(route,
       guideCard(false) +
       '<div class="sec-h" id="sec-open"><h2>' + (f.openOnly ? T("openTitle") : T("progTitle")) + "</h2></div>" +
@@ -809,6 +868,7 @@
     var f = UI.progFilter, q = f.q.trim().toLowerCase();
     return D.programs.filter(function (p) {
       if (progRoute.cat && p.cat !== progRoute.cat) return false;
+      if (progRoute.group && groupById(progRoute.group).cats.indexOf(p.cat) < 0) return false;
       if (progRoute.sub && p.sub !== progRoute.sub) return false;
       if (q && (L(p.title) + " " + p.code + " " + L(p.summary)).toLowerCase().indexOf(q) < 0) return false;
       if (f.mode && p.mode !== f.mode) return false;
@@ -1315,7 +1375,7 @@
   function rectsOverlap(a, b) { return a.width && b.width && a.left < b.right - 1 && b.left < a.right - 1; }
   function fitHeader() {
     var hd = $(".site-header"); if (!hd) return;
-    hd.classList.remove("nav-collapsed");
+    hd.classList.remove("nav-collapsed", "badge-compact");
     var nav = $(".hdr-row .main-nav"), ul = $("#mainNav");
     if (nav && ul && getComputedStyle(nav).display !== "none") {
       var nr = ul.getBoundingClientRect();
@@ -1323,7 +1383,12 @@
         rectsOverlap(nr, $(".hdr-row .inst").getBoundingClientRect()) ||
         rectsOverlap(nr, $(".hdr-row .logos-left").getBoundingClientRect()) ||
         $(".hdr-row").scrollWidth > $(".hdr-row").clientWidth + 1;
-      if (tight) { hd.classList.add("nav-collapsed"); closeMega(); }
+      if (tight) {
+        hd.classList.add("badge-compact");
+        nr = ul.getBoundingClientRect();
+        tight = ul.scrollWidth > ul.clientWidth + 1 || rectsOverlap(nr, $(".hdr-row .inst").getBoundingClientRect()) || rectsOverlap(nr, $(".hdr-row .logos-left").getBoundingClientRect()) || $(".hdr-row").scrollWidth > $(".hdr-row").clientWidth + 1;
+        if (tight) { hd.classList.add("nav-collapsed"); closeMega(); }
+      }
     }
     document.documentElement.style.setProperty("--hdr-h", hd.offsetHeight + "px");
   }

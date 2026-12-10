@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- الخط العربي المعتمد: Tajawal (على غرار موقع مجلس الشورى)، والإنجليزي Montserrat -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Montserrat:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 <!-- رموز SVG المشتركة: الشعار المؤقت للمعهد وشعار الجهة الحكومية (placeholders) -->
@@ -28,6 +28,7 @@
   <span class="proto-tag" data-i18n="protoTag">نموذج أولي · شعارات مؤقتة وبيانات افتراضية</span>
   <div class="wrap">
     <div class="logos hdr-row">
+      <button class="burger" id="burgerBtn" type="button" aria-controls="drawer" aria-expanded="false" aria-label="القائمة الجانبية" data-i18n-aria="menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="burger-lbl" data-i18n="menuShort">القائمة</span></button>
       <a class="inst" href="#home" aria-label="الصفحة الرئيسية" data-i18n-aria="homeAria">
         <svg class="inst-emb" width="70" height="70" aria-hidden="true"><use href="#emb"/></svg>
         <span class="rule" aria-hidden="true"></span>
@@ -43,8 +44,12 @@
             <li><a href="#contact" data-route="contact" data-i18n="nav.contact">تواصل معنا</a></li>
           </ul>
         </nav>
-      <button class="burger" id="burgerBtn" type="button" aria-controls="drawer" aria-expanded="false" aria-label="القائمة الجانبية" data-i18n-aria="menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="burger-lbl" data-i18n="menuShort">القائمة</span></button>
       <div class="logos-left">
+      <div class="platform-soon" role="note" tabindex="0" aria-label="المنصة الوطنية للتدريب القضائي والقانوني — قريباً" data-i18n-aria="platform" title="المنصة الوطنية للتدريب القضائي والقانوني — قريباً">
+        <span class="ps-ic" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20M9 9.5l2 2 4-4"/></svg></span>
+        <span class="ps-txt"><b data-i18n="platformL1">المنصة الوطنية</b><span data-i18n="platformL2">للتدريب القضائي والقانوني</span></span>
+        <em class="soon-tag" data-i18n="soonTag">قريباً</em>
+      </div>
       <div class="tools">
         <button class="icon-btn" id="searchToggle" type="button" aria-controls="searchPanel" aria-expanded="false" aria-label="البحث" data-i18n-aria="search">
           <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -166,7 +171,7 @@
   <div class="legal">
     <div class="wrap">
       <span data-i18n="f.copy">© 2026 معهد الدراسات القضائية والقانونية — نموذج أولي غير رسمي لأغراض العرض</span>
-      <span class="legal-links"><a href="#sitemap" data-i18n="f.sitemap">خريطة الموقع</a> · <a href="#contact/faq" data-i18n="faq">الأسئلة الشائعة</a> · <span data-i18n="f.updated">آخر تحديث: 9 ديسمبر 2026</span></span>
+      <span class="legal-links"><a href="#sitemap" data-i18n="f.sitemap">خريطة الموقع</a> · <a href="#contact/faq" data-i18n="faq">الأسئلة الشائعة</a> · <span data-i18n="f.updated">آخر تحديث: 10 ديسمبر 2026</span></span>
     </div>
   </div>
 </footer>
@@ -193,8 +198,8 @@
 </nav>
 <div class="toast-region" id="toasts" role="status" aria-live="polite"></div>
 
-<script src="data.js?v=6"></script>
-<script src="illus.js?v=6"></script>
-<script src="app.js?v=6"></script>
+<script src="data.js?v=7"></script>
+<script src="illus.js?v=7"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

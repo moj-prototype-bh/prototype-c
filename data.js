@@ -151,7 +151,21 @@ window.PORTAL_DATA = {
     { id: "awareness", icon: "megaphone",
       t: { ar: "البرامج التوعوية", en: "Awareness Programmes" },
       short: { ar: "البرامج التوعوية", en: "Awareness" },
-      subs: [ { id: "electures", t: { ar: "المحاضرات الإلكترونية", en: "Online lectures" } }, { id: "seminars", t: { ar: "الندوات التوعوية", en: "Awareness seminars" } } ] }
+      subs: [ { id: "electures", t: { ar: "المحاضرات الإلكترونية", en: "Online lectures" } }, { id: "seminars", t: { ar: "الندوات التوعوية", en: "Awareness seminars" } } ] },
+    { id: "students", icon: "grad",
+      t: { ar: "برامج طلبة كليات القانون", en: "Programmes for Law Students" },
+      short: { ar: "طلبة كليات القانون", en: "Law students" }, subs: [] }
+  ],
+
+  /* ---------- مجموعات «برامج التأهيل والتدريب» في الصفحة الرئيسية (أيقونات ثابتة) ----------
+     كل مجموعة تضم فئة أو أكثر من الفئات أعلاه. */
+  groups: [
+    { id: "judiciary",   icon: "gavel",     cats: ["judiciary"],                 t: { ar: "أعضاء السلطة القضائية", en: "Members of the Judiciary" } },
+    { id: "officers",    icon: "shield",    cats: ["officers"],                  t: { ar: "الضبطية القضائية", en: "Judicial Law Enforcement" } },
+    { id: "lawyers",     icon: "briefcase", cats: ["lawyersBasic", "lawyersCont"], t: { ar: "المحامون", en: "Lawyers" } },
+    { id: "professions", icon: "scale",     cats: ["professions"],               t: { ar: "المهن القانونية", en: "Legal Professions" } },
+    { id: "community",   icon: "users",     cats: ["researchers", "awareness"],  t: { ar: "القانونيون والمجتمع", en: "Legal Practitioners & the Public" } },
+    { id: "students",    icon: "grad",      cats: ["students"],                  t: { ar: "طلبة كليات القانون", en: "Law Students" } }
   ],
 
   modes: {
@@ -284,6 +298,16 @@ window.PORTAL_DATA = {
       duration: { ar: "5 أيام (25 ساعة)", en: "5 days (25 hours)" }, start: "2027-04-11", end: "2027-04-15",
       location: { ar: "مقر المعهد", en: "Institute premises" },
       conditions: [ { ar: "إرفاق خطاب ترشيح من جهة العمل.", en: "Attach a nomination letter from the employer." } ] },
+
+    /* طلبة كليات القانون */
+    { id: "P-2718", code: "ST-010", cat: "students", mode: "onsite", fee: 0, seats: 60, seatsLeft: 41, regOpen: true, deadline: "2027-06-15",
+      title: { ar: "البرنامج الصيفي لطلبة كليات القانون", en: "Summer Programme for Law Students" },
+      summary: { ar: "برنامج تعريفي بالعمل القضائي والمهن القانونية يتضمن محاضرات وزيارات ميدانية للمحاكم (برنامج توضيحي).", en: "An introduction to judicial work and the legal professions, with lectures and court visits (sample programme)." },
+      objectives: [ { ar: "تعريف الطلبة ببيئة العمل القضائي.", en: "Introduce students to the judicial workplace." }, { ar: "ربط الدراسة النظرية بالتطبيق العملي.", en: "Link academic study with practice." } ],
+      axes: [ { ar: "التنظيم القضائي", en: "Court organisation" }, { ar: "مهارات الصياغة", en: "Drafting skills" }, { ar: "زيارات ميدانية", en: "Field visits" } ],
+      duration: { ar: "أسبوعان (40 ساعة)", en: "Two weeks (40 hours)" }, start: "2027-07-04", end: "2027-07-15",
+      location: { ar: "مقر المعهد", en: "Institute premises" },
+      conditions: [ { ar: "طالب في السنة الثالثة أو الرابعة بإحدى كليات القانون.", en: "Third- or fourth-year law student." }, { ar: "إرفاق إفادة من الكلية.", en: "Attach a letter from the faculty." } ] },
 
     /* البرامج التوعوية */
     { id: "P-2715", code: "AW-001", cat: "awareness", sub: "electures", mode: "online", fee: 0, seats: 500, seatsLeft: 312, regOpen: true, deadline: "2027-01-25",
